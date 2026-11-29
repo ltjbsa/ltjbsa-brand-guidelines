@@ -44,7 +44,7 @@ MAP = {
 }
 # CMYK colors that stay as they are, given as the RGB Illustrator shows for them.
 KEEP = {
-    ("cmyk", 31, 24, 25, 0): "#B3B4B3",  # LTJBSA Grey (Lawrence L ribbon)
+    ("cmyk", 31, 24, 25, 0): "#B2B3B2",  # LTJBSA Grey (Lawrence L ribbon)
     ("cmyk", 20, 15, 16, 0): "#CDD1D1",
     ("cmyk", 59, 51, 50, 20): "#6B6E70",
     ("cmyk", 0, 0, 0, 0): "#FFFFFF",
@@ -69,7 +69,8 @@ JOBS = [
     ("snack_word", "Snack Shack Logo.ai", 3, {}),
     ("snack_wf_rw", "Snack Shack Logo.ai", 4, {}),
     ("snack_wf_white", "Snack Shack Logo.ai", 1, {}),
-    ("snack_wf_black", "Snack Shack Logo.ai", 1, {"fill": "black"}),
+    ("snack_wf_kw", "Snack Shack Logo.ai", 5, {}),
+    ("snack_wf_black", "Snack Shack Logo.ai", 6, {}),
     ("storm_main", "Storm Bolt Logo.ai", 21, {}),
     ("storm_alt", "Storm Bolt Logo.ai", 1, {}),
     ("storm_pink_main", "Storm Bolt Logo.ai", 22, {}),

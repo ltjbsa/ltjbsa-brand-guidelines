@@ -18,7 +18,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
 | [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, script alternates, the Est. 1952 logos, Tee Ball, and the official Little League program logo |
-| [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, black, white) and the Word Logo |
+| [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm main and alternate logos and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder main and alternate logos, reverse versions, and three Thunder Wordmarks |
 | [`06-MBC`](logos/06-MBC) | Mercer Baseball Club main, glove, and reverse logos, and Letters and Glove |
@@ -47,7 +47,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Core | Lawrence Black | `#000000` | 0, 0, 0 | 0, 0, 0, 100 |
 | Neutral | Charcoal | `#333333` | 51, 51, 51 | 0, 0, 0, 80 |
 | Neutral | Dugout Grey | `#CCCCCC` | 204, 204, 204 | 0, 0, 0, 20 |
-| Neutral | LTJBSA Grey | `#B3B4B3` | 179, 180, 179 | 31, 24, 25, 0 |
+| Neutral | LTJBSA Grey | `#B2B3B2` | 178, 179, 178 | 31, 24, 25, 0 |
 | Neutral | Aluminum Grey | `#F4F6F8` | 244, 246, 248 | 2, 1, 0, 3 |
 | Accent | Light Blue | `#66CCFF` | 102, 204, 255 | 60, 20, 0, 0 |
 | Accent | Light Purple | `#898293` | 137, 130, 147 | 7, 12, 0, 42 |
@@ -73,7 +73,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, and Cubano) are listed with their tracking on each brand's Colors and Fonts page (pages 14 to 19). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on each brand's Colors and Fonts page (pages 14 to 19). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 

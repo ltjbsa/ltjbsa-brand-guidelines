@@ -15,7 +15,7 @@ PAL = [
     ("Lawrence Black", "#000000", "Core"),
     ("Charcoal", "#333333", "Neutral"),
     ("Dugout Grey", "#CCCCCC", "Neutral"),
-    ("LTJBSA Grey", "#B3B4B3", "Neutral"),
+    ("LTJBSA Grey", "#B2B3B2", "Neutral"),
     ("Aluminum Grey", "#F4F6F8", "Neutral"),
     ("Light Blue", "#66CCFF", "Accent"),
     ("Light Purple", "#898293", "Accent"),
@@ -26,7 +26,7 @@ PAL = [
 ]
 
 
-CMYK = {"#FF0000": "0, 100, 100, 0", "#000000": "0, 0, 0, 100", "#CCCCCC": "0, 0, 0, 20", "#FFFFFF": "0, 0, 0, 0", "#B3B4B3": "31, 24, 25, 0"}
+CMYK = {"#FF0000": "0, 100, 100, 0", "#000000": "0, 0, 0, 100", "#CCCCCC": "0, 0, 0, 20", "#FFFFFF": "0, 0, 0, 0", "#B2B3B2": "31, 24, 25, 0"}
 
 
 def cmyk(h):
@@ -361,9 +361,10 @@ page(f"""
 # ================= SNACK SHACK LOGOS =================
 page(f"""
 {head('Logos', 'Snack Shack Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
-<div class="grid3" style="margin-top:.2in;grid-template-columns:repeat(2,1fr)">
-  {tile(logo('snack_wf_rw', h='3.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='White on red', h='3.2in')}
-  {tile(logo('snack_wf_black', h='2.8in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='Black', h='3.2in')}
+<div class="grid3" style="margin-top:.2in">
+  {tile(logo('snack_wf_rw', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='White on red', h='2.2in')}
+  {tile(logo('snack_wf_kw', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='White on black', h='2.2in')}
+  {tile(logo('snack_wf_black', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='Black. For white backgrounds.', h='2.2in')}
 </div>
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
@@ -372,7 +373,6 @@ page(f"""
 <h2>Rules</h2>
 <ul>
   <li>Snack Shack logos may appear with any other LTJBSA logo, as long as the logos are the same size. Sponsor logos never appear with them.</li>
-  <li>Use these logos as supplied. Never recolor them.</li>
 </ul>
 """)
 
@@ -494,7 +494,7 @@ page(f"""
 <div class="swgrid" style="grid-template-columns:repeat(4,1fr)">
   {sw('Red', '#FF0000', '')}
   {sw('Charcoal', '#333333', '')}
-  {sw('LTJBSA Grey', '#B3B4B3', '')}
+  {sw('LTJBSA Grey', '#B2B3B2', '')}
   {sw('White', '#FFFFFF', '')}
 </div>
 <h2>Logos</h2>
@@ -639,7 +639,7 @@ page(f"""
 
 # ================= SNACK SHACK COLORS AND FONTS =================
 page(f"""
-{head('Logos', 'Snack Shack Colors and Fonts', 'The colors in the Snack Shack logos and the font used for their lettering.')}
+{head('Logos', 'Snack Shack Colors and Fonts', 'The colors in the Snack Shack logos and the fonts used for their lettering.')}
 <h2>Colors</h2>
 <div class="swgrid" style="grid-template-columns:repeat(4,1fr)">
   {sw('Red', '#FF0000', '')}
@@ -649,9 +649,9 @@ page(f"""
 </div>
 <h2>Logos</h2>
 <div class="grid3">
-  {tile(logo('snack_wf_rw', h='1.9in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='2.1in')}
-  {tile(logo('snack_wf_black', h='1.9in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='2.1in')}
-  {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='2.1in')}
+  {tile(logo('snack_wf_rw', h='1.6in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='1.8in')}
+  {tile(logo('snack_wf_black', h='1.6in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='1.8in')}
+  {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='1.8in')}
 </div>
 <h2>Fonts</h2>
 <div class="fontcard">
@@ -659,6 +659,12 @@ page(f"""
   <div class="fn" style="font-family:'Cubano'">Cubano Regular</div>
   <div class="fs" style="font-family:'Cubano'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
   <div class="fd">The lettering in the World-Famous Snack Shack logo.</div>
+</div>
+<div class="fontcard">
+  <div class="fl">WORD LOGO</div>
+  <div class="fn" style="font-family:'Varsity Team'">Varsity Team Bold</div>
+  <div class="fs" style="font-family:'Varsity Team'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
+  <div class="fd">The block lettering in the Snack Shack Word Logo.</div>
 </div>
 """)
 
@@ -964,6 +970,7 @@ CSS = """
 @font-face{font-family:'Boucherie Block Regular';src:url(../../fonts/licensed/BoucherieBlock-Regular.otf)}
 @font-face{font-family:'League Gothic';src:url(../../fonts/league-gothic-latin-400-normal.woff2)}
 @font-face{font-family:'Brush Script Opti';src:url(../../fonts/licensed/BrushScriptOpti-Regular.otf)}
+@font-face{font-family:'Varsity Team';src:url(../../fonts/licensed/VarsityTeam-Bold.otf)}
 @font-face{font-family:'Cubano';src:url(../../fonts/licensed/Cubano-Regular.otf)}
 @font-face{font-family:'Chomsky';src:url(../../fonts/Chomsky-Regular.otf)}
 @font-face{font-family:'Arial Specimen';src:url(../../fonts/LiberationSans-Regular.ttf)}

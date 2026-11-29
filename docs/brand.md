@@ -25,6 +25,7 @@ Last updated: November 29, 2026 (Drive sync added)
 - Use only logo versions Paul supplied or approved. Never invent variants.
 - Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them.
 - Softball always comes before baseball.
+- Snack Shack logos may be recolored. The guide does not say so, and it has no "never recolor" rule for them.
 - Bahnschrift is not used anywhere.
 
 ## Page Order (30 pages)
@@ -69,7 +70,7 @@ Last updated: November 29, 2026 (Drive sync added)
 | Core | Lawrence Black | #000000 | 0, 0, 0, 100 |
 | Neutral | Charcoal | #333333 | 0, 0, 0, 80 |
 | Neutral | Dugout Grey | #CCCCCC | 0, 0, 0, 20 |
-| Neutral | LTJBSA Grey | #B3B4B3 | 31, 24, 25, 0 |
+| Neutral | LTJBSA Grey | #B2B3B2 | 31, 24, 25, 0 |
 | Neutral | Aluminum Grey | #F4F6F8 | 2, 1, 0, 3 |
 | Accent | Light Blue | #66CCFF | 60, 20, 0, 0 |
 | Accent | Light Purple | #898293 | 7, 12, 0, 42 |
@@ -82,7 +83,7 @@ Notes:
 - The CMYK values for Red, Black, and Dugout Grey come from the original Thunder guide, and LTJBSA Grey's comes from the LTJBSA logo file. White is no ink. All other CMYK values are standard conversions.
 - **Charcoal #333333** is the ink inside logo artwork: the Lawrence L, Snack Shack, and the MBC charcoal versions.
 - **Dugout Grey #CCCCCC** is the grey inside the Thunder, Storm, and Little League ring logos.
-- **LTJBSA Grey #B3B4B3** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
+- **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
 - **Aluminum Grey #F4F6F8** is the light approved logo background. In web and email it is the `--surface` token.
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
@@ -110,8 +111,9 @@ Notes:
 | MBC: MERCER | Boucherie Block Regular | Not italic |
 | MBC: BASEBALL CLUB | League Gothic Regular | Tracking +115 |
 | Snack Shack World-Famous | Cubano Regular | |
+| Snack Shack Word Logo | Varsity Team Bold | Juan Miguel Castillo. File: `VarsityTeam-Bold.otf` |
 
-Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
+Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy, Varsity Team) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
 
 ## Special Logos (page 13)
 
@@ -151,7 +153,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | MBC main / glove / reverse | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
-| Snack Shack World-Famous black | Snack Shack Logo.ai | 1, recolored black (a new artboard is listed in the swap PDF) |
+| Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
 
 Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo, the softball and baseball wordmarks, and the We Are graphic.
 

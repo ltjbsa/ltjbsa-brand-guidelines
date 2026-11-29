@@ -81,6 +81,7 @@
     },
     "03-Snack-Shack": {
       "snack_wf_rw": "Snack-Shack_World-Famous_White-on-Red",
+      "snack_wf_kw": "Snack-Shack_World-Famous_White-on-Black",
       "snack_wf_black": "Snack-Shack_World-Famous_Black",
       "snack_wf_white": "Snack-Shack_World-Famous_White",
       "snack_word": "Snack-Shack_Word-Logo"

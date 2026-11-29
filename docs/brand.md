@@ -2,13 +2,13 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 29, 2026 (Drive sync added)
+Last updated: November 29, 2026 (guide reorganized by brand)
 
 ## What Exists
 
 | Deliverable | Description |
 |---|---|
-| `LTJBSA_Brand_Guidelines.pdf` | The 30-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `LTJBSA_Brand_Guidelines.pdf` | The 25-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
 | `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
 | This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
 | `docs/brand.md` | This file. |
@@ -174,7 +174,7 @@ From the repo root:
 
 1. `pip install -r requirements.txt` and install Poppler (for `pdftocairo`) and Chrome.
 2. Put the licensed fonts in `fonts/licensed/` (see `fonts/README.md`).
-3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), the CMYK overrides (`CMYK`), and the contents list (`contents`). Keep `contents` in sync whenever pages move.
+3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), and the CMYK overrides (`CMYK`). The Contents list is built from each page's `toc=` title, so page numbers update on their own.
 4. If logo artwork changed on the Drive, run `python tools/sync_artwork.py`. It copies changed masters into `source-artwork/` (the mapping is in `tools/artwork_sources.json`), re-renders those logos with `tools/render_logos.py` (artboards in `JOBS`, color swaps in `MAP`), refreshes `logos/`, rebuilds the PDF, and writes `docs/color-check.md`.
 5. Run `python tools/build_pdf.py` (add `--swaps` to rebuild the swap list too).
 6. Look at every page. Pages are fixed at 8.5 x 11 in, and anything past the footer is cut off.

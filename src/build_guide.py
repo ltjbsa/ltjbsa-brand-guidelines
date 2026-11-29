@@ -527,8 +527,8 @@ page(f"""
 </div>
 <h2>Logos</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('lll1952', h='1.5in'), bg='#FFFFFF', label='Main logo', h='1.75in')}
-  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Est. 1952 logo', h='1.75in')}
+  {tile(logo('lll1952', h='1.2in'), bg='#FFFFFF', label='Main logo', h='1.4in')}
+  {tile(logo('ll52_red', w='80%'), bg='#FFFFFF', label='Est. 1952 logo', h='1.4in')}
 </div>
 <h2>Fonts</h2>
 <div class="fontcard">
@@ -542,6 +542,12 @@ page(f"""
   <div class="fn" style="font-family:'Brush Script Opti'">Brush Script Opti Regular</div>
   <div class="fs" style="font-family:'Brush Script Opti'">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890</div>
   <div class="fd">The Lawrence lettering in the script logos.</div>
+</div>
+<div class="fontcard">
+  <div class="fl">ALL-STARS LETTERING</div>
+  <div class="fn" style="font-family:'Arial Specimen';font-weight:700;font-style:italic">Arial Bold Italic</div>
+  <div class="fs" style="font-family:'Arial Specimen';font-weight:700;font-style:italic">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
+  <div class="fd">The ALL-STARS lettering in the All-Stars script logo.</div>
 </div>
 """)
 
@@ -961,6 +967,7 @@ CSS = """
 @font-face{font-family:'Cubano';src:url(../../fonts/licensed/Cubano-Regular.otf)}
 @font-face{font-family:'Chomsky';src:url(../../fonts/Chomsky-Regular.otf)}
 @font-face{font-family:'Arial Specimen';src:url(../../fonts/LiberationSans-Regular.ttf)}
+@font-face{font-family:'Arial Specimen';font-weight:700;font-style:italic;src:url(../../fonts/LiberationSans-BoldItalic.ttf)}
 @font-face{font-family:'Lato';font-weight:400;src:url(../../fonts/lato-latin-400-normal.woff2)}
 @font-face{font-family:'Lato';font-weight:700;src:url(../../fonts/lato-latin-700-normal.woff2)}
 @font-face{font-family:'Lato';font-weight:900;src:url(../../fonts/lato-latin-900-normal.woff2)}

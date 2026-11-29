@@ -8,20 +8,14 @@ Structural fixes (such as the Est. 1952 outline) are not detected here; see `col
 
 ## Lawrence L Logo.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| CMYK 69, 63, 62, 58 | Charcoal #333333 | 2, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
-| CMYK 0, 99, 100, 0 | Red #FF0000 | 2, 3, 4, 6, 12, 13, 14, 15, 16, 17, 18 |
-| CMYK 75, 68, 67, 90 | Black #000000 | 5, 10, 11, 19, 20 |
+All brand colors.
 
 ## Snack Shack Logo.ai
 
 | Change from | Change to | Artboards |
 |---|---|---|
-| CMYK 0, 91, 82, 0 | Red #FF0000 | 2, 3 |
-| CMYK 75, 68, 67, 90 | Black #000000 | 2 |
-| CMYK 70, 67, 64, 74 | Charcoal #333333 | 2, 3 |
-| CMYK 0, 99, 100, 0 | Red #FF0000 | 4 |
+| #EE3C39 | Red #FF0000 | 2, 3 |
+| #221F1F | Charcoal #333333 | 2, 3 |
 
 ## LLL 52 Logo.ai
 
@@ -33,18 +27,11 @@ All brand colors.
 
 ## LLL Script.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| #231F20 | Black #000000 | 1, 2 |
-| #EC1E24 | Red #FF0000 | 4 |
+All brand colors.
 
 ## Storm Bolt Logo.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| #999999 | Dugout Grey #CCCCCC | 5, 8, 19, 21, 22 |
-| #FF0099 | Storm Pink #FF1493 | 9, 10, 11, 19, 22 |
-| #EA80B0 | Storm Pink #FF1493 | 17, 18 |
+All brand colors.
 
 ## Storm-Script.ai
 
@@ -58,18 +45,11 @@ Special Logo file. Not checked.
 
 ## LT Thumderman.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| #C4C7C9 | Dugout Grey #CCCCCC | 4, 8 |
+All brand colors.
 
 ## LT Wordmark.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| #C3C5C7 | Dugout Grey #CCCCCC | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
-| #CCCBCB | Dugout Grey #CCCCCC | 2 |
-| #ED2024 | Red #FF0000 | 4, 8, 9 |
-| #EC1E24 | Red #FF0000 | 5 |
+All brand colors.
 
 ## LT_Logo_beach.ai
 

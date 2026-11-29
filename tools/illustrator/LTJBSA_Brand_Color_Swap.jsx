@@ -26,9 +26,9 @@
     var SWAPS = {
         // Reds -> Lawrence Red
         "C:0,91,82,0": "Red", "C:0,99,100,0": "Red",
-        "R:204,0,51": "Red", "R:236,30,36": "Red", "R:237,32,36": "Red",
+        "R:204,0,51": "Red", "R:236,30,36": "Red", "R:237,32,36": "Red", "R:238,60,57": "Red",
         // Charcoals -> Charcoal
-        "C:69,64,64,66": "Charcoal", "C:69,63,62,58": "Charcoal", "C:70,67,64,74": "Charcoal",
+        "C:69,64,64,66": "Charcoal", "C:69,63,62,58": "Charcoal", "C:70,67,64,74": "Charcoal", "R:34,31,31": "Charcoal",
         // Rich blacks -> Black
         "C:75,68,67,90": "Black", "R:35,31,32": "Black",
         // Greys -> Dugout Grey

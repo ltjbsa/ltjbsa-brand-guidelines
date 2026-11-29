@@ -12,6 +12,7 @@ These are open-licensed, so they can be shared freely.
 | `open-sans-latin-800-normal.woff2` | Open Sans ExtraBold (Storm: LAWRENCE) | SIL Open Font License 1.1 |
 | `Chomsky-Regular.otf` | Chomsky (the Lawrence L) | SIL Open Font License 1.1 |
 | `LiberationSans-Regular.ttf` | Liberation Sans, a stand-in with the same metrics as Arial for the guide's Arial samples | SIL Open Font License 1.1 |
+| `LiberationSans-BoldItalic.ttf` | Liberation Sans Bold Italic, the same stand-in for the Arial Bold Italic sample | SIL Open Font License 1.1 |
 
 Desktop versions of the Google fonts: [League Spartan](https://fonts.google.com/specimen/League+Spartan), [Lato](https://fonts.google.com/specimen/Lato), [League Gothic](https://fonts.google.com/specimen/League+Gothic), [Open Sans](https://fonts.google.com/specimen/Open+Sans).
 

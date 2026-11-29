@@ -107,8 +107,8 @@ TOK = [
 pages = []
 
 
-def page(inner, cls="", footer=True, style=""):
-    pages.append((inner, cls, footer, style))
+def page(inner, cls="", footer=True, style="", toc=None):
+    pages.append((inner, cls, footer, style, toc))
 
 
 def head(kicker, title, intro=""):
@@ -151,46 +151,13 @@ page(f"""
 """, cls="coverpage", footer=False)
 
 # ================= PAGE 2: ABOUT + CONTENTS =================
-contents = [
-    ("Who We Are", 3),
-    ("Logo Suite", 4),
-    ("LTJBSA Logo", 5),
-    ("Lawrence Little League Logos", 6),
-    ("Little League Est. 1952 Logos", 7),
-    ("Using Little League Marks", 8),
-    ("Snack Shack Logos", 9),
-    ("Competitive Travel Logos", 10),
-    ("Competitive Travel Alternate Logos", 11),
-    ("Using Competitive Travel Marks", 12),
-    ("Special Logos", 13),
-    ("LTJBSA Colors and Fonts", 14),
-    ("Lawrence Little League Colors and Fonts", 15),
-    ("Lawrence Storm Colors and Fonts", 16),
-    ("Lawrence Thunder Colors and Fonts", 17),
-    ("Mercer Baseball Club Colors and Fonts", 18),
-    ("Snack Shack Colors and Fonts", 19),
-    ("Placement, Size, and Clear Space", 20),
-    ("Logo Misuse", 21),
-    ("Content Standards for Our Marks", 22),
-    ("Photography", 23),
-    ("Social Media Graphics", 24),
-    ("Brand Colors", 25),
-    ("Color Contrast", 26),
-    ("Web and Email Color System", 27),
-    ("Typography", 28),
-    ("Softball Before Baseball", 29),
-    ("Emoji Reference", 30),
-]
-toc = "".join(
-    f'<div class="tocrow"><span>{t}</span><i></i><span>{n}</span></div>' for t, n in contents
-)
 page(f"""
 {head('About This Guide', 'Brand Guidelines for Designers',
       'This guide covers the three things a designer needs to produce LTJBSA material that looks right: logos, colors, and fonts.')}
 <div class="two">
   <div>
     <h2>Contents</h2>
-    {toc}
+    %%TOC%%
   </div>
   <div>
     <h2>Naming the Organization</h2>
@@ -224,15 +191,15 @@ page(f"""
   </div>
   <div class="whoimg"><img src="logos/we_are.png" alt=""></div>
 </div>
-""")
+""", toc="Who We Are")
 
-# ================= PAGE 3: LOGO SUITE =================
+# ================= LOGO SUITE =================
 def mini(img, label, sub, bg="#FFFFFF", border=True, h="1.15in"):
     return tile(logo(img, h="1.0in"), bg=bg, label=label, sub=sub, h=h, border=border)
 
 
 page(f"""
-{head('Logos', 'The Logo Suite', 'The main logos and key alternates, grouped by who they represent. Every version is on the pages that follow. Use only approved logos, exactly as supplied.')}
+{head('Logos', 'The Logo Suite', 'The main logos, grouped by who they represent. Every version is on the pages that follow. Use only approved logos, exactly as supplied.')}
 <h2>LTJBSA</h2>
 <div class="grid4">
   {mini('lcity','LTJBSA','The Lawrence L. The default.')}
@@ -255,227 +222,173 @@ page(f"""
       {tile(logo('snack_wf_black', h='.8in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='1.0in')}
       {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='1.0in')}
     </div>
-""")
+""", toc="Logo Suite")
 
-# ================= PAGE 4: LTJBSA LOGO =================
+
+# Palette chips shown under each group of logos. Names and values come from PAL.
+PALHEX = {n: h for n, h, g in PAL}
+
+
+def chips(*names):
+    out = '<div class="chips"><span class="chl">Colors</span>'
+    for n in names:
+        hx = PALHEX[n]
+        bd = "border:1px solid #D9DEE4;" if hx.upper() in ("#FFFFFF", "#F4F6F8") else ""
+        out += f'<div class="chip"><i style="background:{hx};{bd}"></i><div><b>{n}</b><span>{hx}</span></div></div>'
+    return out + "</div>"
+
+
+NAVY = "#0A2340"  # display field for Special Logos with a white outline
+
+# ================= LTJBSA =================
 page(f"""
-{head('Logos', 'The LTJBSA Logo', 'The LTJBSA logo, also called "The Lawrence L," is the default for anything from the league as a whole, and it is the logo in every email header.')}
+{head('Logos', 'LTJBSA Primary Logos', 'The LTJBSA logo, also called "The Lawrence L," is the default for anything from the league as a whole.')}
 <div class="hero">{logo('lcity', h='3.1in')}</div>
+{chips('Lawrence Red', 'Charcoal', 'LTJBSA Grey', 'Lawrence White')}
 <h2>Approved Backgrounds</h2>
-<p>The LTJBSA logo sits only on these three backgrounds.</p>
 <div class="grid3">
-  {tile(logo('lcity', h='1.3in'), bg='#FFFFFF', label='White', sub='#FFFFFF', h='1.6in')}
+  {tile(logo('lcity', h='1.3in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.6in')}
   {tile(logo('lcity', h='1.3in'), bg='#F4F6F8', label='Aluminum Grey', sub='#F4F6F8', h='1.6in')}
-  {tile(logo('lcity', h='1.3in'), bg='#000000', label='Black', sub='#000000', h='1.6in', border=False)}
+  {tile(logo('lcity', h='1.3in'), bg='#000000', label='Lawrence Black', sub='#000000', h='1.6in', border=False)}
 </div>
-<h2>Rules</h2>
-<ul>
-  <li>The LTJBSA logo may appear with any other LTJBSA logo, as long as the logos are the same size. Sponsor logos never appear with it.</li>
-  <li>Never recolor or alter it. Set the width and let the height scale to keep proportions.</li>
-  <li>The logo artwork has its own colors. Do not change them to match a palette color.</li>
-</ul>
-""")
+""", toc="LTJBSA Primary Logos")
 
-# ================= PAGE 5: LITTLE LEAGUE =================
 page(f"""
-{head('Logos', 'Lawrence Little League Logos', 'Use these logos for Little League program content. See the next page for the rules on Little League marks.')}
-<div class="hero" style="margin:.05in 0">{logo('lll1952', h='2.0in')}</div>
-<div class="cap" style="text-align:center"><b>Main logo (LLL1952)</b><span>The primary Lawrence Little League logo.</span></div>
-<h2>Approved Alternates</h2>
-<div class="grid4">
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script, red field', sub='Red field, white lettering', h='1.55in', border=False)}
-  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script, black', sub='For white backgrounds', h='1.55in')}
-  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars script, black', sub='For white backgrounds', h='1.55in')}
-  {tile(logo('teeball', h='1.4in'), bg='#FFFFFF', label='Tee Ball', sub='White and red. Keep it intact.', h='1.55in')}
+{head('Logos', 'LTJBSA Special Edition Logos', 'Special Edition logos need LTJBSA approval and are for a themed tournament or special event, one time only.')}
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);margin-top:.15in">
+  {tile(logo('flag_ltjbsa', h='2.2in'), bg=NAVY, label='LTJBSA Flag', sub='The Lawrence L', h='2.6in', border=False)}
 </div>
+""", toc="LTJBSA Special Edition Logos")
+
+# ================= LAWRENCE LITTLE LEAGUE =================
+page(f"""
+{head('Logos', 'Lawrence Little League Primary Logos', 'The main Lawrence Little League logo, for Little League program content.')}
+<div class="hero" style="margin:.05in 0">{logo('lll1952', h='2.4in')}</div>
+{chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
 <h2>Approved Backgrounds for the Main Logo</h2>
 <div class="grid4">
-  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='White', sub='#FFFFFF', h='1.25in')}
+  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.25in')}
   {tile(logo('lll1952', h='1.0in'), bg='#F4F6F8', label='Aluminum Grey', sub='#F4F6F8', h='1.25in')}
-  {tile(logo('lll1952', h='1.0in'), bg='#000000', label='Black', sub='#000000', h='1.25in', border=False)}
+  {tile(logo('lll1952', h='1.0in'), bg='#000000', label='Lawrence Black', sub='#000000', h='1.25in', border=False)}
   {tile(logo('lll1952', h='1.0in'), bg='#FF0000', label='Lawrence Red', sub='#FF0000', h='1.25in', border=False)}
 </div>
-<h2>Rules</h2>
-<ul>
-  <li>Lawrence Little League logos may appear with any other LTJBSA logo, as long as the logos are the same size. Sponsor logos never appear with them.</li>
-  <li>The ring text must stay legible, so the main logo is never smaller than 80 px wide.</li>
-</ul>
-""")
+""", toc="Lawrence Little League Primary Logos")
 
-# ================= LL EST 1952 =================
 page(f"""
-{head('Logos', 'Little League Est. 1952 Logos', 'The Established 1952 version of the Lawrence Little League logo comes in three colorways.')}
-<div class="grid3" style="margin-top:.2in">
-  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Red', sub='For white backgrounds', h='1.7in')}
-  {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', sub='For white backgrounds', h='1.7in')}
-  {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', sub='For dark backgrounds', h='1.7in', border=False)}
+{head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, script, and Tee Ball versions of the Lawrence Little League logo.')}
+<h2>Est. 1952</h2>
+<div class="grid3">
+  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Red', h='1.45in')}
+  {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', h='1.45in')}
+  {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.45in', border=False)}
 </div>
-<h2>Rules</h2>
-<ul>
-  <li>Lawrence Little League logos may appear with any other LTJBSA logo, as long as the logos are the same size. Sponsor logos never appear with them.</li>
-  <li>Use these three colorways as supplied. Never recolor them.</li>
-</ul>
-""")
-
-# ================= LL MARKS =================
-page(f"""
-{head('Logos', 'Using Little League Marks', 'Little League marks belong to Little League Baseball, Incorporated, and LTJBSA may use them only under its charter. This page summarizes the rules from Little League for designers.')}
-<div class="two" style="align-items:center">
-  <div class="hero" style="margin:0;padding:.25in">{logo('ll_official', w='3.0in')}</div>
-  <div>
-    <p>Little League is a federally chartered corporation. Under 36 U.S.C. 130506, it has the exclusive right to use, and to authorize others to use, the names "Little League" and "Little Leaguer," the official emblem, and its other trademarked logos and marks.</p>
-    <p class="note">Official Little League program logo, shown unaltered.</p>
-  </div>
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
+<h2>Script</h2>
+<div class="grid3">
+  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='Red field', h='1.3in', border=False)}
+  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', sub='Black', h='1.3in')}
+  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', sub='Black', h='1.3in')}
 </div>
-<div class="two">
-  <div>
-    <h2>What Is Allowed</h2>
-    <ul>
-      <li>Use the marks for authorized Little League activities, and only while the league remains chartered.</li>
-      <li>Use "Little League" as part of the local league name, such as Lawrence Little League.</li>
-      <li>Never edit or alter a mark, and follow Little League's logo usage guidelines.</li>
-      <li>Always capitalize the marks, and use them only for Little League activities.</li>
-    </ul>
-  </div>
-  <div>
-    <h2>What Is Not Allowed</h2>
-    <ul>
-      <li>Using the marks for any other activity or program, or in a combined name that covers unrelated programs.</li>
-      <li>Placing the marks on the websites, flyers, ads, social posts, or press releases of other sports organizations, businesses, or commercial enterprises.</li>
-      <li>Using the marks on any business product or service, or giving a third party the right to use them, even in return for a donation.</li>
-      <li>Implying that Little League endorses a company or product.</li>
-      <li>Using the marks as a generic term for all youth sports programs.</li>
-    </ul>
-  </div>
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
+<h2>Tee Ball</h2>
+<div class="grid3">
+  {tile(logo('teeball', h='1.2in'), bg='#FFFFFF', label='Tee Ball', h='1.35in')}
 </div>
-<h2>Sponsors and Fundraising</h2>
-<ul>
-  <li>Present sponsors as donors to the local league. Their business gain should not be the focus.</li>
-  <li>Do not use the marks to raise funds for activities other than Little League activities.</li>
-  <li>Using the marks to exploit the program, a league, a team, or a player for financial or other benefit can put a league's charter at risk.</li>
-</ul>
-<p class="note">Use by anyone who is not chartered by Little League, or in an unauthorized way, infringes Little League's trademark rights.</p>
-""")
-
-# ================= SNACK SHACK LOGOS =================
-page(f"""
-{head('Logos', 'Snack Shack Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
-<div class="grid3" style="margin-top:.2in">
-  {tile(logo('snack_wf_rw', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='White on red', h='2.2in')}
-  {tile(logo('snack_wf_kw', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='White on black', h='2.2in')}
-  {tile(logo('snack_wf_black', h='2.0in'), bg='#FFFFFF', label='World-Famous Snack Shack', sub='Black. For white backgrounds.', h='2.2in')}
-</div>
-<h2>Word Logo</h2>
-<div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('snack_word', w='88%'), bg='#FFFFFF', label='Snack Shack Word Logo', sub='For white backgrounds', h='1.2in')}
-</div>
-<h2>Rules</h2>
-<ul>
-  <li>Snack Shack logos may appear with any other LTJBSA logo, as long as the logos are the same size. Sponsor logos never appear with them.</li>
-</ul>
-""")
+{chips('Lawrence Red', 'Lawrence White')}
+""", toc="Lawrence Little League Secondary Logos")
 
 # ================= COMPETITIVE TRAVEL =================
-TEAMNOTE = "Each team logo is for that team's content."
 page(f"""
-{head('Logos', 'Competitive Travel Logos', 'Lawrence Thunder, Lawrence Storm, and Mercer Baseball Club form the competitive travel family. ' + TEAMNOTE)}
-<h2>Main Logos</h2>
-<div class="grid4" style="grid-template-columns:repeat(3,1fr)">
-  {tile(logo('storm_main', h='1.2in'), bg='#FFFFFF', label='Lawrence Storm', sub='Main logo', h='1.4in')}
-  {tile(logo('thunder_main_l', h='1.3in'), bg='#FFFFFF', label='Lawrence Thunder', sub='Main logo', h='1.4in')}
-  {tile(logo('mbc_full', h='1.3in'), bg='#FFFFFF', label='Mercer Baseball Club', sub='Main logo', h='1.4in')}
-</div>
-<h2>Alternate Logos</h2>
-<div class="grid4" style="grid-template-columns:repeat(3,1fr)">
-  {tile(logo('storm_alt', h='.9in'), bg='#FFFFFF', label='Lawrence Storm', sub='Alternate, no text', h='1.1in')}
-  {tile(logo('thunder_alt_l', h='1.1in'), bg='#FFFFFF', label='Lawrence Thunder', sub='Alternate, no text', h='1.1in')}
-  {tile(logo('mbc_glove', h='1.1in'), bg='#FFFFFF', label='Mercer Baseball Club', sub='Alternate, glove only', h='1.1in')}
-</div>
-<h2>Reverse Logos (Black Field)</h2>
-<div class="grid4" style="grid-template-columns:repeat(3,1fr)">
-  {tile(logo('thunder_main', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Lawrence Thunder', sub='Reverse, main logo', h='1.1in', border=False)}
-  {tile(logo('thunder_alt', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Lawrence Thunder', sub='Reverse, no text', h='1.1in', border=False)}
-  {tile(logo('mbc_reverse', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Mercer Baseball Club', sub='Reverse, white tagline', h='1.1in', border=False)}
-</div>
-<h2>Rules</h2>
-<ul>
-  <li><b>Together:</b> any logo may appear with the others, as long as the logos are the same size.</li>
-  <li><b>Backgrounds:</b> Lawrence Thunder and Lawrence Storm sit on White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000.</li>
-  <li><b>Mercer Baseball Club:</b> the version with the black tagline goes on White #FFFFFF. The reverse version, with the white tagline, is supplied on a black field.</li>
-  <li><b>Lettering:</b> Thunder uses Boucherie Block Bold Italic and Franklin Gothic Heavy Italic. Mercer Baseball Club uses Boucherie Block and League Gothic. See each brand's Colors and Fonts page.</li>
-</ul>
-""")
-
-# ================= COMPETITIVE TRAVEL ALTERNATE LOGOS =================
-page(f"""
-{head('Logos', 'Competitive Travel Alternate Logos', 'Wordmark alternates for the competitive travel program. ' + TEAMNOTE)}
+{head('Logos', 'Competitive Travel Primary Logos', 'The main logos for Lawrence Storm, Lawrence Thunder, and Mercer Baseball Club. Each team logo is for that team&#8217;s content.')}
 <h2>Lawrence Storm</h2>
 <div class="grid3">
-  {tile(logo('storm_script_red', w='85%'), bg='#FFFFFF', label='Storm Script', sub='Red', h='.85in')}
-  {tile(logo('storm_script_black', w='85%'), bg='#FFFFFF', label='Storm Script', sub='Black', h='.85in')}
-  {tile(logo('storm_script_purple', w='85%'), bg='#FFFFFF', label='Storm Script', sub='Light Purple #898293', h='.85in')}
+  {tile(logo('storm_main', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
 </div>
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
 <h2>Lawrence Thunder</h2>
 <div class="grid3">
-  {tile(logo('thunder_wm2', w='92%'), bg='#FFFFFF', label='Thunder Wordmark', sub='Black and red. Grey shadow', h='.95in')}
-  {tile(logo('thunder_wm5_c', w='92%'), bg='#000000', border=False, label='Thunder Wordmark', sub='Red. Black field', h='.95in')}
-  {tile(logo('thunder_wm9_c', w='92%'), bg='#FF0000', border=False, label='Thunder Wordmark', sub='Black and red. Red field', h='.95in')}
+  {tile(logo('thunder_main_l', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
+  {tile(logo('thunder_main', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
 </div>
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey')}
 <h2>Mercer Baseball Club</h2>
 <div class="grid3">
-  {tile(logo('mbc_lg_r', w='92%'), bg='#FFFFFF', label='MBC Letters and Glove', sub='Red', h='.85in')}
-  {tile(logo('mbc_lg_k', w='92%'), bg='#FFFFFF', label='MBC Letters and Glove', sub='Black', h='.85in')}
-  {tile(logo('mbc_lg_w', w='92%'), bg='#000000', label='MBC Letters and Glove', sub='White', h='.85in', border=False)}
+  {tile(logo('mbc_full', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
+  {tile(logo('mbc_reverse', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
 </div>
-""")
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
+""", toc="Competitive Travel Primary Logos")
 
-# ================= COMPETITIVE TRAVEL MARKS =================
 page(f"""
-{head('Logos', 'Using Competitive Travel Marks', 'As a non-profit, LTJBSA may use the Lawrence Thunder, Lawrence Storm, and Mercer Baseball Club (MBC) names and logos, even though professional entities own them. These rules keep that use safe.')}
-<div class="grid4" style="grid-template-columns:repeat(3,1fr);margin:.1in 0">
-  {tile(logo('storm_main', h='1.3in'), bg='#FFFFFF', label='Lawrence Storm', h='1.6in')}
-  {tile(logo('thunder_main_l', h='1.4in'), bg='#FFFFFF', label='Lawrence Thunder', h='1.6in')}
-  {tile(logo('mbc_full', h='1.4in'), bg='#FFFFFF', label='Mercer Baseball Club', h='1.6in')}
+{head('Logos', 'Competitive Travel Secondary Logos', 'Icon and wordmark versions of the team logos. Each team logo is for that team&#8217;s content.')}
+<h2>Lawrence Storm</h2>
+<div class="grid4">
+  {tile(logo('storm_alt', h='.8in'), bg='#FFFFFF', label='No Text', h='.95in')}
+  {tile(logo('storm_script_red', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Red', h='.95in')}
+  {tile(logo('storm_script_black', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Black', h='.95in')}
+  {tile(logo('storm_script_pink', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Storm Pink', h='.95in')}
 </div>
-<h2>Usage Guidelines</h2>
-<ul class="big2">
-  <li><b>No paid services or sponsorships.</b> Never use the marks in connection with any paid service or sponsorship, whether actual or implied. In practice, that means no sponsor logos, ads, or offers on or beside these logos.</li>
-  <li><b>Never use the owners' colors.</b> Do not use the marks in the colors of their for-profit trademark owners. Use the approved artwork exactly as supplied.</li>
-  <li><b>Do not claim the marks.</b> Do not claim trademark rights over the words or graphics, including with trademark symbols.</li>
-</ul>
-<h2>Where This Applies</h2>
-<p>These rules cover every use of the Lawrence Thunder, Lawrence Storm, and Mercer Baseball Club names and logos, including uniforms, gear, graphics, and social media.</p>
-""")
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Storm Pink', 'Lawrence White')}
+<h2>Lawrence Thunder</h2>
+<div class="grid5">
+  {tile(logo('thunder_alt_l', h='.85in'), bg='#FFFFFF', label='No Text', h='.95in')}
+  {tile(logo('thunder_alt', h='.85in', extra='display:block;margin:0 auto;'), bg='#000000', label='No Text', sub='Black field', h='.95in', border=False)}
+  {tile(logo('thunder_wm2', w='92%'), bg='#FFFFFF', label='Wordmark', sub='Grey shadow', h='.95in')}
+  {tile(logo('thunder_wm5_c', w='92%'), bg='#000000', border=False, label='Wordmark', sub='Black field', h='.95in')}
+  {tile(logo('thunder_wm9_c', w='92%'), bg='#FF0000', border=False, label='Wordmark', sub='Red field', h='.95in')}
+</div>
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey')}
+<h2>Mercer Baseball Club</h2>
+<div class="grid4">
+  {tile(logo('mbc_glove', h='.85in'), bg='#FFFFFF', label='Glove', h='.95in')}
+  {tile(logo('mbc_lg_r', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Red', h='.95in')}
+  {tile(logo('mbc_lg_k', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Black', h='.95in')}
+  {tile(logo('mbc_lg_w', w='92%'), bg='#000000', label='Letters and Glove', sub='White', h='.95in', border=False)}
+</div>
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
+""", toc="Competitive Travel Secondary Logos")
 
-# ================= SUMMERTIME LOGOS =================
 page(f"""
-{head('Logos', 'Special Logos', 'Special edition logos for a themed tournament or special event. They are alternates, not replacements for the main logos.')}
-<p class="note">Logos are grouped by type: Flag, Beach, Pink, and Wave. Logos with a white outline are shown on navy so the outline is visible.</p>
-<div class="grid4" style="margin-top:.08in">
-  {tile(logo('flag_ltjbsa', h='1.0in'), bg='#0A2340', label='LTJBSA Flag', sub='The Lawrence L', h='1.1in', border=False)}
-  {tile(logo('flag_hat', w='90%'), bg='#0A2340', label='Lawrence Thunder Flag Hat', h='1.1in', border=False)}
-  {tile(logo('flag_mbc', h='1.0in'), bg='#0A2340', label='Mercer Baseball Club Flag', h='1.1in', border=False)}
-  {tile(logo('flag_mbc_outline', h='1.0in'), bg='#FFFFFF', label='Mercer Baseball Club Flag', sub='Outline version', h='1.1in')}
+{head('Logos', 'Competitive Travel Special Edition Logos', 'Special Edition logos need LTJBSA approval and are for a themed tournament or special event, one time only.')}
+<h2>Lawrence Storm</h2>
+<div class="grid4">
+  {tile(logo('storm_pink_main', w='88%'), bg='#FFFFFF', label='Storm Pink', h='1.1in')}
+  {tile(logo('storm_pink_alt', w='80%'), bg='#FFFFFF', label='Storm Pink', sub='No text', h='1.1in')}
 </div>
-<div class="grid4" style="margin-top:.12in">
-  {tile(logo('beach_main', w='88%'), bg='#FFFFFF', label='Thunder Beach', sub='Main', h='1.1in')}
-  {tile(logo('beach_script', w='92%'), bg='#FFFFFF', label='Thunder Beach', sub='Script', h='1.1in')}
-  {tile(logo('storm_pink_main', w='88%'), bg='#FFFFFF', label='Storm Pink', sub='Main', h='1.1in')}
-  {tile(logo('storm_pink_alt', w='80%'), bg='#FFFFFF', label='Storm Pink', sub='Alternate, no text', h='1.1in')}
+<h2>Lawrence Thunder</h2>
+<div class="grid4">
+  {tile(logo('flag_hat', w='90%'), bg=NAVY, label='Flag Hat', h='1.1in', border=False)}
+  {tile(logo('beach_main', w='88%'), bg='#FFFFFF', label='Beach', h='1.1in')}
+  {tile(logo('beach_script', w='92%'), bg='#FFFFFF', label='Beach Script', h='1.1in')}
 </div>
-<div class="grid4" style="margin-top:.12in">
-  {tile(logo('wave_blue', h='1.0in'), bg='#0A2340', label='Mercer Baseball Club Wave', sub='Blue', h='1.1in', border=False)}
-  {tile(logo('wave_pink', h='1.0in'), bg='#0A2340', label='Mercer Baseball Club Wave', sub='Pink', h='1.1in', border=False)}
+<h2>Mercer Baseball Club</h2>
+<div class="grid4">
+  {tile(logo('flag_mbc', h='1.0in'), bg=NAVY, label='Flag', h='1.1in', border=False)}
+  {tile(logo('flag_mbc_outline', h='1.0in'), bg='#FFFFFF', label='Flag', sub='Outline', h='1.1in')}
+  {tile(logo('wave_blue', h='1.0in'), bg=NAVY, label='Wave', sub='Blue', h='1.1in', border=False)}
+  {tile(logo('wave_pink', h='1.0in'), bg=NAVY, label='Wave', sub='Pink', h='1.1in', border=False)}
 </div>
-<h2>Rules</h2>
-<ul>
-  <li><b>LTJBSA approval is required.</b> Get approval before using any Special Logo.</li>
-  <li>Use a Special Logo for a themed tournament or special event, one time only. It never replaces a team's main logo.</li>
-  <li>Use only the versions shown here, as supplied. Never recolor them.</li>
-  <li>Each team's Special Logo is for that team's content. Logos shown together must be the same size, and sponsor logos never appear with them.</li>
-  <li>The Usage Guidelines for Lawrence Thunder, Lawrence Storm, and Mercer Baseball Club marks on page 12 apply to their Special Logos.</li>
-</ul>
-""")
+""", toc="Competitive Travel Special Edition Logos")
+
+# ================= SNACK SHACK =================
+page(f"""
+{head('Logos', 'Snack Shack Primary Logos', 'The World-Famous Snack Shack logo, for Snack Shack signs, menus, and communications.')}
+<div class="grid3" style="margin-top:.2in">
+  {tile(logo('snack_wf_rw', h='2.0in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='2.2in')}
+  {tile(logo('snack_wf_kw', h='2.0in'), bg='#FFFFFF', label='World-Famous', sub='White on black', h='2.2in')}
+  {tile(logo('snack_wf_black', h='2.0in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='2.2in')}
+</div>
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
+""", toc="Snack Shack Primary Logos")
+
+page(f"""
+{head('Logos', 'Snack Shack Secondary Logos', 'The Snack Shack Word Logo.')}
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);margin-top:.2in">
+  {tile(logo('snack_word', w='88%'), bg='#FFFFFF', label='Word Logo', h='1.4in')}
+</div>
+{chips('Lawrence Red', 'Charcoal', 'Lawrence White')}
+""", toc="Snack Shack Secondary Logos")
+
 
 def sw(name, hx, grp):
     r, g, b = rgb(hx)
@@ -485,187 +398,6 @@ def sw(name, hx, grp):
     return f"""<div class="sw"><div class="swc" style="background:{hx};color:{ic};{bd}"><span>{name}</span></div>
     <div class="swt"><b>{hx}</b><span>RGB {r}, {g}, {b}</span>{cm}</div></div>"""
 
-
-# ================= LTJBSA COLORS =================
-page(f"""
-{head('Logos', 'LTJBSA Colors and Fonts', 'The colors in the LTJBSA logo, also called The Lawrence L, and the fonts used for its lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(4,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Charcoal', '#333333', '')}
-  {sw('LTJBSA Grey', '#B2B3B2', '')}
-  {sw('White', '#FFFFFF', '')}
-</div>
-<h2>Logos</h2>
-<div class="hero" style="margin:.1in 0">{logo('lcity', h='1.9in')}</div>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">THE LAWRENCE L</div>
-  <div class="fn" style="font-family:'Chomsky'">Chomsky Regular</div>
-  <div class="fs" style="font-family:'Chomsky';font-size:40pt;line-height:1.1">L</div>
-  <div class="fd">The L in the LTJBSA logo is based on Chomsky Regular.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">RIBBON LETTERING</div>
-  <div class="fn" style="font-family:'Arial Specimen'">Arial</div>
-  <div class="fs" style="font-family:'Arial Specimen'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The LAWRENCE lettering on the ribbon.</div>
-</div>
-""")
-
-# ================= LAWRENCE LITTLE LEAGUE COLORS AND FONTS =================
-page(f"""
-{head('Logos', 'Lawrence Little League Colors and Fonts', 'The colors in the Lawrence Little League logos and the fonts used for their lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(5,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Charcoal', '#333333', '')}
-  {sw('Black', '#000000', '')}
-  {sw('Dugout Grey', '#CCCCCC', '')}
-  {sw('White', '#FFFFFF', '')}
-</div>
-<h2>Logos</h2>
-<div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('lll1952', h='1.2in'), bg='#FFFFFF', label='Main logo', h='1.4in')}
-  {tile(logo('ll52_red', w='80%'), bg='#FFFFFF', label='Est. 1952 logo', h='1.4in')}
-</div>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">RING AND EST. 1952 LETTERING</div>
-  <div class="fn" style="font-family:'Boucherie Block Bold'">Boucherie Block Bold</div>
-  <div class="fs" style="font-family:'Boucherie Block Bold'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The lettering in the main logo and the Est. 1952 logos.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">LAWRENCE SCRIPT</div>
-  <div class="fn" style="font-family:'Brush Script Opti'">Brush Script Opti Regular</div>
-  <div class="fs" style="font-family:'Brush Script Opti'">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890</div>
-  <div class="fd">The Lawrence lettering in the script logos.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">ALL-STARS LETTERING</div>
-  <div class="fn" style="font-family:'Arial Specimen';font-weight:700;font-style:italic">Arial Bold Italic</div>
-  <div class="fs" style="font-family:'Arial Specimen';font-weight:700;font-style:italic">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The ALL-STARS lettering in the All-Stars script logo.</div>
-</div>
-""")
-
-# ================= LAWRENCE STORM COLORS AND FONTS =================
-page(f"""
-{head('Logos', 'Lawrence Storm Colors and Fonts', 'The colors in the Lawrence Storm logos and the font used for their lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(5,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Black', '#000000', '')}
-  {sw('Dugout Grey', '#CCCCCC', '')}
-  {sw('White', '#FFFFFF', '')}
-  {sw('Storm Pink', '#FF1493', '')}
-</div>
-<h2>Logos</h2>
-<div class="grid4" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('storm_main', h='1.2in'), bg='#FFFFFF', label='Main', h='1.5in')}
-  {tile(logo('storm_alt', h='1.2in'), bg='#FFFFFF', label='Alternate', sub='No text', h='1.5in')}
-</div>
-<p class="note">Storm Pink #FF1493 appears only in the pink Special Logos on page 13.</p>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">LAWRENCE</div>
-  <div class="fn" style="font-family:'Open Sans ExtraBold'">Open Sans ExtraBold</div>
-  <div class="fs" style="font-family:'Open Sans ExtraBold'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The LAWRENCE text in the Lawrence Storm logo artwork.</div>
-</div>
-<p class="note">The word STORM in the logo is custom art and not a font.</p>
-""")
-
-# ================= LAWRENCE THUNDER COLORS AND FONTS =================
-page(f"""
-{head('Logos', 'Lawrence Thunder Colors and Fonts', 'The three colors in the Lawrence Thunder logo and the fonts used for its lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(3,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Black', '#000000', '')}
-  {sw('Dugout Grey', '#CCCCCC', '')}
-</div>
-<h2>Logos</h2>
-<div class="grid4" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('thunder_main_l', h='1.2in'), bg='#FFFFFF', label='Main', h='1.5in')}
-  {tile(logo('thunder_alt_l', h='1.2in'), bg='#FFFFFF', label='Alternate', sub='No text', h='1.5in')}
-</div>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">THUNDER</div>
-  <div class="fn" style="font-family:'Boucherie Block';letter-spacing:-.025em">Boucherie Block Bold Italic</div>
-  <div class="fs" style="font-family:'Boucherie Block';letter-spacing:-.025em">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">Tracking -25. No stroke.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">LAWRENCE</div>
-  <div class="fn" style="font-family:'Franklin Gothic Heavy Italic'">Franklin Gothic Heavy Italic</div>
-  <div class="fs" style="font-family:'Franklin Gothic Heavy Italic';letter-spacing:.1em">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">Tracking +100. Stroke 1 pt.</div>
-</div>
-""")
-
-# ================= MERCER BASEBALL CLUB COLORS =================
-page(f"""
-{head('Logos', 'Mercer Baseball Club Colors and Fonts', 'The colors in the Mercer Baseball Club logos and the fonts used for their lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(3,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Black', '#000000', '')}
-  {sw('White', '#FFFFFF', '')}
-</div>
-<h2>Logos</h2>
-<div class="grid3">
-  {tile(logo('mbc_full', h='1.7in'), bg='#FFFFFF', label='Main', h='2.0in')}
-  {tile(logo('mbc_glove', h='1.7in'), bg='#FFFFFF', label='Alternate', sub='Glove only', h='2.0in')}
-  {tile(logo('mbc_reverse', h='1.7in', extra='display:block;margin:0 auto;'), bg='#000000', label='Reverse', sub='Black field', h='2.0in', border=False)}
-</div>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">MERCER</div>
-  <div class="fn" style="font-family:'Boucherie Block Regular'">Boucherie Block Regular</div>
-  <div class="fs" style="font-family:'Boucherie Block Regular'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">Not italic.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">BASEBALL CLUB</div>
-  <div class="fn" style="font-family:'League Gothic'">League Gothic Regular</div>
-  <div class="fs" style="font-family:'League Gothic';letter-spacing:.115em">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">Tracking +115.</div>
-</div>
-""")
-
-# ================= SNACK SHACK COLORS AND FONTS =================
-page(f"""
-{head('Logos', 'Snack Shack Colors and Fonts', 'The colors in the Snack Shack logos and the fonts used for their lettering.')}
-<h2>Colors</h2>
-<div class="swgrid" style="grid-template-columns:repeat(4,1fr)">
-  {sw('Red', '#FF0000', '')}
-  {sw('Charcoal', '#333333', '')}
-  {sw('Black', '#000000', '')}
-  {sw('White', '#FFFFFF', '')}
-</div>
-<h2>Logos</h2>
-<div class="grid3">
-  {tile(logo('snack_wf_rw', h='1.6in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='1.8in')}
-  {tile(logo('snack_wf_black', h='1.6in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='1.8in')}
-  {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='1.8in')}
-</div>
-<h2>Fonts</h2>
-<div class="fontcard">
-  <div class="fl">WORLD-FAMOUS</div>
-  <div class="fn" style="font-family:'Cubano'">Cubano Regular</div>
-  <div class="fs" style="font-family:'Cubano'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The lettering in the World-Famous Snack Shack logo.</div>
-</div>
-<div class="fontcard">
-  <div class="fl">WORD LOGO</div>
-  <div class="fn" style="font-family:'Varsity Team'">Varsity Team Bold</div>
-  <div class="fs" style="font-family:'Varsity Team'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
-  <div class="fd">The block lettering in the Snack Shack Word Logo.</div>
-</div>
-""")
 
 # ================= PAGE 7: PLACEMENT / SIZE / CLEAR SPACE =================
 page(f"""
@@ -710,7 +442,7 @@ page(f"""
   <li>Use only the logos shown in this guide. A logo that is not in this guide is not used.</li>
   <li>Never recolor, rotate, crop, stretch, add shadows to, or change the opacity of any logo.</li>
 </ul>
-""")
+""", toc="Placement, Size, and Clear Space")
 
 # ================= PAGE 8: MISUSE =================
 def dont(inner, label, bg="#FFFFFF", border=True):
@@ -741,7 +473,7 @@ page(f"""
   <li>Is there at least 16 px of clear space, and is it at least 80 px wide?</li>
   <li>If it appears with other logos, are they all the same size?</li>
 </ul>
-""")
+""", toc="Logo Misuse")
 
 # ================= CONTENT STANDARDS =================
 page(f"""
@@ -760,7 +492,7 @@ page(f"""
   <li>This applies to any piece that carries an LTJBSA, Lawrence Little League, Lawrence Thunder, Lawrence Storm, or Mercer Baseball Club logo.</li>
   <li>If you are unsure whether a message or image fits, ask before using it with a logo.</li>
 </ul>
-""")
+""", toc="Content Standards for Our Marks")
 
 # ================= PHOTOGRAPHY =================
 page(f"""
@@ -793,7 +525,7 @@ page(f"""
   <img src="photos/p3.jpg" alt=""><img src="photos/p2.jpg" alt=""><img src="photos/p6.jpg" alt="">
   <img src="photos/p4.jpg" alt=""><img src="photos/p1.jpg" alt=""><img src="photos/p5.jpg" alt="">
 </div>
-""")
+""", toc="Photography")
 
 # ================= SOCIAL MEDIA GRAPHICS =================
 page(f"""
@@ -828,7 +560,7 @@ page(f"""
     </ul>
   </div>
 </div>
-""")
+""", toc="Social Media Graphics")
 
 # ================= PAGE 9: BRAND COLORS =================
 def group(title, g, cols=5):
@@ -840,7 +572,7 @@ page(f"""
 {group('Core', 'Core')}
 {group('Neutrals', 'Neutral', 4)}
 {group('Accents', 'Accent', 6)}
-""")
+""", toc="Brand Colors")
 
 # ================= PAGE 10: CONTRAST =================
 rows = ""
@@ -857,7 +589,7 @@ page(f"""
 {rows}
 </table>
 <p class="note" style="margin-top:.12in">Lawrence Red #FF0000 measures 4.00:1 against white, so it is a mark color (rules, stripes, edges, dividers), not a text color on white. For red text or red button fills on white, use the web and email red #CC0000 on the next page.</p>
-""")
+""", toc="Color Contrast")
 
 # ================= PAGE 11: DIGITAL COLOR SYSTEM =================
 def trow(t):
@@ -873,11 +605,11 @@ page(f"""
 <tr><th>Token</th><th>Hex</th><th>Used For</th></tr>
 {''.join(trow(t) for t in TOK)}
 </table>
-""")
+""", toc="Web and Email Color System")
 
-# ================= PAGE 12: TYPOGRAPHY =================
+# ================= FONTS =================
 page(f"""
-{head('Type', 'Typography', 'Headlines, body text, and logo lettering each have an assigned font.')}
+{head('Fonts', 'Fonts', 'Headlines, body text, and logo lettering each have an assigned font. The logo fonts are on the next page.')}
 <div class="fontcard">
   <div class="fl">Headlines</div>
   <div class="fn" style="font-family:'League Spartan';font-weight:800">League Spartan</div>
@@ -892,13 +624,6 @@ page(f"""
   <div class="fg" style="font-family:'Lato'">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
   <div class="fd">Lato is the font for body text.</div>
 </div>
-<div class="fontcard">
-  <div class="fl">Thunder Logo</div>
-  <div class="fn" style="font-family:'Boucherie Block'">Boucherie Block Bold Italic</div>
-  <div class="fs" style="font-family:'Boucherie Block'">Lawrence Thunder</div>
-  <div class="fg" style="font-family:'Boucherie Block'">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
-  <div class="fd">The THUNDER lettering in the Lawrence Thunder logo. The other logo fonts are on each brand's Colors and Fonts page.</div>
-</div>
 <h2>Web and Email</h2>
 <p>Web pages and emails built from the design system use Arial, in these sizes.</p>
 <table class="tbl sm">
@@ -911,7 +636,47 @@ page(f"""
   <tr><td>Small text</td><td>14 px</td><td>Meta lines and captions</td></tr>
   <tr><td>Pill</td><td>12 px</td><td>800</td></tr>
 </table>
-""")
+""", toc="Fonts")
+
+
+def lf(label, name, style, specimen, desc):
+    """A compact logo-font card."""
+    return f"""<div class="fontcard lfc">
+  <div class="fl">{label}</div>
+  <div class="fn" style="{style}">{name}</div>
+  <div class="fs" style="{style}">{specimen}</div>
+  <div class="fd">{desc}</div>
+</div>"""
+
+
+AZ = "ABCDEFGHIJKLM 12345"
+page(f"""
+{head('Fonts', 'Logo Fonts', 'The fonts used for the lettering in each logo, grouped by brand.')}
+<h2>LTJBSA</h2>
+<div class="lfgrid">
+  {lf('The Lawrence L', 'Chomsky Regular', "font-family:'Chomsky'", 'L', 'The L in the LTJBSA logo is based on Chomsky Regular.')}
+  {lf('Ribbon Lettering', 'Arial', "font-family:'Arial Specimen'", AZ, 'The LAWRENCE lettering on the ribbon.')}
+</div>
+<h2>Lawrence Little League</h2>
+<div class="lfgrid">
+  {lf('Ring and Est. 1952 Lettering', 'Boucherie Block Bold', "font-family:'Boucherie Block Bold'", AZ, 'The lettering in the main logo and the Est. 1952 logos.')}
+  {lf('Lawrence Script', 'Brush Script Opti Regular', "font-family:'Brush Script Opti'", 'Lawrence Little League', 'The Lawrence lettering in the script logos.')}
+  {lf('All-Stars Lettering', 'Arial Bold Italic', "font-family:'Arial Specimen';font-weight:700;font-style:italic", AZ, 'The ALL-STARS lettering in the All-Stars script logo.')}
+</div>
+<h2>Competitive Travel</h2>
+<div class="lfgrid">
+  {lf('Storm: LAWRENCE', 'Open Sans ExtraBold', "font-family:'Open Sans ExtraBold'", AZ, 'The word STORM in the logo is custom art and not a font.')}
+  {lf('Thunder: THUNDER', 'Boucherie Block Bold Italic', "font-family:'Boucherie Block';letter-spacing:-.025em", AZ, 'Tracking -25. No stroke.')}
+  {lf('Thunder: LAWRENCE', 'Franklin Gothic Heavy Italic', "font-family:'Franklin Gothic Heavy Italic';letter-spacing:.1em", AZ, 'Tracking +100. Stroke 1 pt.')}
+  {lf('MBC: MERCER', 'Boucherie Block Regular', "font-family:'Boucherie Block Regular'", AZ, 'Not italic.')}
+  {lf('MBC: BASEBALL CLUB', 'League Gothic Regular', "font-family:'League Gothic';letter-spacing:.115em", AZ, 'Tracking +115.')}
+</div>
+<h2>Snack Shack</h2>
+<div class="lfgrid">
+  {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", AZ, 'The lettering in the World-Famous Snack Shack logo.')}
+  {lf('Word Logo', 'Varsity Team Bold', "font-family:'Varsity Team'", AZ, 'The block lettering in the Snack Shack Word Logo.')}
+</div>
+""", toc="Logo Fonts")
 
 # ================= SOFTBALL BEFORE BASEBALL =================
 page(f"""
@@ -926,7 +691,7 @@ page(f"""
 <h2>The One Exception</h2>
 <p>The association's legal name keeps its own order, exactly as written:</p>
 <p class="callout"><b>Lawrence Township Junior Baseball Softball Association</b></p>
-""")
+""", toc="Softball Before Baseball")
 
 # ================= EMOJI REFERENCE =================
 page(f"""
@@ -953,7 +718,7 @@ page(f"""
   <div><table class="em"><tr class="cat"><td colspan="2">Programs</td></tr><tr><td class="g1">⚾</td><td>Baseball program. Not a generic sport anchor.</td></tr><tr><td class="g1">🥎</td><td>Softball program. Not a generic sport anchor.</td></tr><tr><td class="g1">⚡</td><td>Tee Ball program. Never 'energy', 'fast' or 'power'.</td></tr><tr class="cat"><td colspan="2">Callouts</td></tr><tr><td class="g1">🔴</td><td>Status: Not complete (checklists only). Otherwise a callout.</td></tr><tr><td class="g1">🔵</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟢</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟡</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟣</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">⚪</td><td>Status: Not applicable (checklists only). Otherwise a callout.</td></tr><tr class="cat"><td colspan="2">Status</td></tr><tr><td class="g1">✅</td><td>Status: Complete (checklists).</td></tr><tr><td class="g1">❌</td><td>Not permitted, or cancelled.</td></tr><tr><td class="g1">⚠️</td><td>Alert. The required Status Card anchor on web pages.</td></tr><tr class="cat"><td colspan="2">Documents</td></tr><tr><td class="g1">📄</td><td>A document.</td></tr><tr><td class="g1">📋</td><td>A form or checklist.</td></tr><tr><td class="g1">📝</td><td>Registration or sign-up.</td></tr><tr><td class="g1">📑</td><td>A multi-document archive.</td></tr></table></div>
   <div><table class="em"><tr class="cat"><td colspan="2">Payment</td></tr><tr><td class="g1">💳</td><td>Online payment.</td></tr><tr><td class="g1">💵</td><td>Cash, or a fee amount.</td></tr><tr><td class="g1">🧾</td><td>Receipt or invoice.</td></tr><tr class="cat"><td colspan="2">Volunteers</td></tr><tr><td class="g1">🧢</td><td>Volunteer or coach.</td></tr><tr><td class="g1">🧤</td><td>Equipment. Winter gloves: Unicode has no baseball glove.</td></tr><tr><td class="g1">🤝</td><td>Sponsor or partnership.</td></tr><tr class="cat"><td colspan="2">Snack Shack</td></tr><tr><td class="g1">🌭</td><td>Snack Shack food.</td></tr><tr><td class="g1">🍿</td><td>Snack Shack snacks.</td></tr><tr><td class="g1">🥤</td><td>Snack Shack drinks.</td></tr><tr><td class="g1">🍦</td><td>Snack Shack treats.</td></tr><tr class="cat"><td colspan="2">Places and dates</td></tr><tr><td class="g1">📍</td><td>A specific field or address.</td></tr><tr><td class="g1">🗺️</td><td>Directions or division finder.</td></tr><tr><td class="g1">📅</td><td>A date or schedule.</td></tr><tr><td class="g1">🏟️</td><td>A field or complex.</td></tr><tr><td class="g1">⛳</td><td>An outdoor venue that is not a diamond.</td></tr><tr class="cat"><td colspan="2">Contact</td></tr><tr><td class="g1">📧</td><td>Email contact.</td></tr><tr><td class="g1">📢</td><td>Announcement.</td></tr><tr><td class="g1">🔗</td><td>External link.</td></tr></table></div>
 </div>
-""")
+""", toc="Emoji Reference")
 
 
 # ================= RENDER =================
@@ -996,6 +761,18 @@ ul.tight li{margin-bottom:.02in}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.35in}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.18in}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:.16in}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:.12in}
+.chips{display:flex;align-items:center;gap:.16in;margin:.1in 0 .02in;padding:.07in .12in;background:#F4F6F8;border-radius:6px}
+.chl{font-family:'League Spartan';font-weight:700;font-size:8.5pt;color:#CC0000;margin-right:.04in}
+.chip{display:flex;align-items:center;gap:.06in;font-size:8pt;line-height:1.15}
+.chip i{display:block;width:.3in;height:.3in;border-radius:4px;flex:none}
+.chip b{display:block;color:#000000;font-size:8.5pt;white-space:nowrap}
+.chip span{display:block;font-family:Consolas,monospace;color:#5A616B;font-size:7.5pt}
+.lfgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.1in .12in}
+.lfc{margin-bottom:0;padding:.06in .13in}
+.lfc .fn{font-size:12pt;line-height:1.2}
+.lfc .fs{font-size:10.5pt;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.lfc .fd{font-size:8.5pt}
 .tile{display:flex;align-items:center;justify-content:center;border-radius:6px;position:relative;overflow:hidden}
 .tile img{max-width:96%;max-height:96%;object-fit:contain}
 .cap{font-size:8.5pt;line-height:1.25;margin-top:.05in}
@@ -1065,7 +842,12 @@ ul.big li{font-size:13pt;font-weight:700;color:#000000;margin-bottom:.07in}
 """
 
 out = ['<!doctype html><html><head><meta charset="utf-8"><title>LTJBSA Brand Guidelines</title><style>' + CSS + "</style></head><body>"]
-for i, (inner, cls, footer, style) in enumerate(pages, start=1):
+toc = "".join(
+    f'<div class="tocrow"><span>{t}</span><i></i><span>{n}</span></div>'
+    for n, (_, _, _, _, t) in enumerate(pages, start=1) if t
+)
+for i, (inner, cls, footer, style, _) in enumerate(pages, start=1):
+    inner = inner.replace("%%TOC%%", toc)
     f = ""
     if footer:
         f = f'<div class="pf"><span>Lawrence Township Junior Baseball Softball Association (LTJBSA) &middot; Brand Guidelines</span><span>{i}</span></div>'

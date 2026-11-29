@@ -22,20 +22,20 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm main and alternate logos and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder main and alternate logos, reverse versions, and three Thunder Wordmarks |
 | [`06-MBC`](logos/06-MBC) | Mercer Baseball Club main, glove, and reverse logos, and Letters and Glove |
-| [`07-Special-Logos`](logos/07-Special-Logos) | Flag, Beach, Storm Pink, and Wave logos. **These need LTJBSA approval before use.** |
+| [`07-Special-Logos`](logos/07-Special-Logos) | Special Edition logos: Flag, Beach, Storm Pink, and Wave. **These need LTJBSA approval before use.** |
 | [`08-Program-Graphics`](logos/08-Program-Graphics) | The "We Are" graphic and the Softball and Baseball wordmarks |
 
 File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` or `LLL_Est-1952_White.png`. If you need a format or size that isn't here, ask us.
 
 ## The Rules That Matter Most
 
-1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 21.
+1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 15.
 2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them.**
-3. **Use approved backgrounds only:** White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000. Each logo page in the guide lists its approved backgrounds.
+3. **Use approved backgrounds only:** White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000. The LTJBSA and Little League Primary Logos pages show their approved backgrounds.
 4. **Softball comes before baseball,** in every list, headline, and graphic.
 5. **Special Logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
-6. **Little League marks follow Little League's rules** (page 8). Competitive travel marks follow the Usage Guidelines (page 12).
-7. **Content standards** (page 22): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
+6. **Little League marks follow Little League's rules.**
+7. **Content standards** (page 16): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
 8. **Write the name exactly:** Lawrence Township Junior Baseball Softball Association. Never use an ampersand or "and" between Baseball and Softball. The short form is LTJBSA.
 
 ## Colors
@@ -73,7 +73,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on each brand's Colors and Fonts page (pages 14 to 19). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 23). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 

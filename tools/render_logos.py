@@ -77,7 +77,7 @@ JOBS = [
     ("storm_pink_alt", "Storm Bolt Logo.ai", 10, {}),
     ("storm_script_red", "Storm-Script.ai", 2, {}),
     ("storm_script_black", "Storm-Script.ai", 1, {}),
-    ("storm_script_purple", "Storm-Script.ai", 1, {"fill": "#898293", "teal": True}),
+    ("storm_script_pink", "Storm-Script.ai", 3, {}),
     ("thunder_main_l", "LT Thumderman.ai", 7, {}),
     ("thunder_alt_l", "LT Thumderman.ai", 5, {}),
     ("thunder_main", "LT Thumderman.ai", 10, {}),

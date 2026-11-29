@@ -33,7 +33,7 @@ Last updated: November 29, 2026 (Drive sync added)
 1. Cover
 2. About this guide and Contents (includes "LTJBSA Programs")
 3. Who We Are
-4. Logo Suite: LTJBSA (alone on its row), Lawrence Little League, Competitive Travel (main logos only), Snack Shack
+4. Logo Suite: LTJBSA (alone on its row); Lawrence Little League (Main, Est. 1952 red, Script on red field); Competitive Travel (main logos only); Snack Shack
 5. LTJBSA Logo
 6. Lawrence Little League Logos (main, script alternates, Tee Ball)
 7. Little League Est. 1952 Logos (red, black, white; none has an outline)
@@ -143,7 +143,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | LTJBSA logo (The Lawrence L) | Lawrence L Logo.ai (was LTJBSA.ai) | 12 |
 | Little League main | LLL Circle Patch.ai | 1 |
 | Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
-| Est. 1952 red / black / white | LLL 52 Logo.ai | 1 with the outline removed / 3 recolored black / 3 recolored white |
+| Est. 1952 red / white / black | LLL 52 Logo.ai (in the LLL 1952 Logo folder) | 1 / 2 / 3 |
 | Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
 | Thunder reverse main / reverse alternate | LT Thumderman.ai | 10 / 8 |
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
@@ -170,7 +170,7 @@ The full list is in `docs/LTJBSA_Illustrator_Color_Swaps.pdf`. What is still ope
 | #EA80B0 | Storm Pink #FF1493 | Storm Bolt |
 
 Other changes:
-- **LLL 52 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black.
+- **LLL 52 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black. (done)
 - **Storm-Script.ai:** delete the stray teal line.
 - **Snack Shack Logo.ai:** add a black World-Famous artboard (done: artboards 5 and 6).
 

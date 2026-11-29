@@ -14,6 +14,7 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 | Storm Bolt Logo.ai | Done, including Storm Pink #FF1493 and Dugout Grey #CCCCCC. |
 | LT Thumderman.ai | Done. |
 | LT Wordmark.ai | Done. |
+| LLL 52 Logo.ai | Done: red, white, and black versions with no outline. Moved to `03 LLL/Logos & Icons/LLL 1952 Logo/`. |
 
 ## Still to Do
 
@@ -21,9 +22,6 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 |---|---|---|---|
 | Snack Shack Logo.ai | #EE3C39 (the old red, converted to RGB) | Red #FF0000 | 2, 3 |
 | Snack Shack Logo.ai | #221F1F (the old charcoal, converted to RGB) | Charcoal #333333 | 2, 3 |
-| LLL 52 Logo.ai | 2 pt #333333 outline on the lettering | Remove | 1 |
-| LLL 52 Logo.ai | White version with red outline | Solid white, no outline | 2 |
-| LLL 52 Logo.ai | #333333 | Black #000000 | 3 |
 | Storm-Script.ai | CMYK 75, 68, 67, 90 (rich black) | Black #000000 | 1 |
 
 No changes needed: LT Flag Hat, LT_Logo_beach, MBC Letters and Glove, MBC Logo Flag, MBC Logo Main, MBC Logo Pastel. Special Logos keep their own colors.

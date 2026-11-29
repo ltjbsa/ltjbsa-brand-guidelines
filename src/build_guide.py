@@ -238,11 +238,10 @@ page(f"""
   {mini('lcity','LTJBSA','The Lawrence L. The default.')}
 </div>
 <h2>Lawrence Little League</h2>
-<div class="grid4">
-  {mini('lll1952','Main Logo','Lawrence Little League, est. 1952')}
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Alternate: Script', sub='On red field', h='1.15in', border=False)}
-  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Alternate: Script', sub='Black', h='1.15in')}
-  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Alternate: All-Stars', sub='Black', h='1.15in')}
+<div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">
+  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Main Logo', sub='Lawrence Little League, est. 1952', h='1.15in')}
+  {tile(logo('ll52_red', w='88%'), bg='#FFFFFF', label='Est. 1952', sub='Red', h='1.15in')}
+  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='On red field', h='1.15in', border=False)}
 </div>
 <h2>Competitive Travel Family</h2>
 <div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">

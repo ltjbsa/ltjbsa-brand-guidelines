@@ -14,7 +14,7 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 | Storm Bolt Logo.ai | Done, including Storm Pink #FF1493 and Dugout Grey #CCCCCC. |
 | LT Thumderman.ai | Done. |
 | LT Wordmark.ai | Done. |
-| LLL 52 Logo.ai | Done: red, white, and black versions with no outline. Moved to `03 LLL/Logos & Icons/LLL 1952 Logo/`. |
+| LLL 1952 Logo.ai | Done: red, white, and black versions with no outline. Renamed `LLL 1952 Logo.ai` and moved to `03 LLL/Logos & Icons/LLL 1952 Logo/`. |
 
 ## Still to Do
 

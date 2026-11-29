@@ -17,7 +17,7 @@ All brand colors.
 | #EE3C39 | Red #FF0000 | 2, 3 |
 | #221F1F | Charcoal #333333 | 2, 3 |
 
-## LLL 52 Logo.ai
+## LLL 1952 Logo.ai
 
 All brand colors.
 

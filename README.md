@@ -103,40 +103,104 @@ tools/
   ai_artboards.py                Reads artboard names from an .ai file
 ```
 
-## For Maintainers: Rebuilding the Guide
+## For Maintainers: How to Run Everything
 
-The guide is generated, not laid out by hand. Every page is defined in `src/build_guide.py` and printed to PDF with Chrome.
+The guide is generated, not laid out by hand. Every page is defined in `src/build_guide.py` and printed to PDF with Chrome. The Illustrator masters live on the Google shared drive, and `source-artwork/` holds copies of them.
 
-**One-time setup**
+All commands below are for Windows PowerShell, run from the repo folder:
 
-- Python 3.9 or newer: `pip install -r requirements.txt`
-- Google Chrome or Microsoft Edge. Set `CHROME` to its path if it isn't found automatically.
-- Poppler, for `pdftocairo`. Only needed to re-render logos. On Windows: `winget install oschwartz10612.Poppler`. On macOS: `brew install poppler`.
-- The licensed fonts, in `fonts/licensed/`. See [`fonts/README.md`](fonts/README.md). Without them the PDF still builds, but the logo-font samples fall back to a default font.
+```powershell
+cd D:\Code\ltjbsa_brand_guidelines
+```
 
-**Change text, colors, or page layout**
+### 1. One-Time Setup
 
-1. Edit `src/build_guide.py`. The palette is `PAL`, the CMYK overrides are `CMYK`, and the table of contents is `contents`. Update `contents` whenever pages move.
-2. Run `python tools/build_pdf.py`.
-3. Open the PDF and check every page you touched. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off.
+| What | Command or step | Why |
+|---|---|---|
+| Python 3.9 or newer | Install from [python.org](https://www.python.org/downloads/) | Runs the scripts |
+| Python packages | `pip install -r requirements.txt` | Reads Illustrator files and renders images |
+| Poppler | `winget install oschwartz10612.Poppler`, then open a new PowerShell window | Provides `pdftocairo`, which renders logos |
+| Chrome or Edge | Usually already installed. If not found, set it: `$env:CHROME = "C:\Program Files\Google\Chrome\Application\chrome.exe"` | Prints the guide to PDF |
+| Licensed fonts | Copy them into `fonts\licensed\` (see [`fonts/README.md`](fonts/README.md)) | Correct logo-font samples in the PDF. Without them the PDF still builds with a default font. |
+| Clone the repo | `git clone https://github.com/czaradio/ltjbsa_brand_guidelines.git` | Only on a new computer |
 
-**Logo artwork changed: sync from the shared drive**
+A pip message saying a newer pip version is available is only a notice, not an error.
 
-The Illustrator masters live on the Google shared drive (`G:\Shared drives\Branding and Artwork`). `source-artwork/` holds copies, so the repo has a history and designers get the files. Always edit the masters on the Drive, never the copies here.
+### 2. Before You Start Any Work
 
-1. Save your changes to the master on the Drive, with **Create PDF Compatible File** turned on.
-2. From the repo root, run `python tools/sync_artwork.py`. It:
-   - copies only the masters whose contents changed (dates are ignored, so Drive re-syncs don't count),
-   - re-renders the guide logos from the changed files, refreshes `logos/`, and rebuilds the PDF,
-   - writes `docs/color-check.md`, listing the off-brand colors still in each file,
-   - warns about any master it can't find.
-3. Review with `git status`, open the PDF, then `git add -A`, `git commit`, and `git push`.
+Get the latest version from GitHub:
 
-Options: `--dry-run` reports what would change and touches nothing. `--no-build` copies the .ai files only. `--rebuild` rebuilds everything even if nothing changed. `--drive-root "<path>"` is for when the shared drive has a different letter.
+```powershell
+git pull
+```
 
-If a master is renamed or moved on the Drive, the script reports it as MISSING. Update its line in `tools/artwork_sources.json`. If you add or reorder artboards, update the artboard numbers in `JOBS` in `tools/render_logos.py`. For a brand-new logo, add a line to both files and to `logo_exports` in `artwork_sources.json`.
+### 3. Logo Artwork Changed on the Drive
 
-**The color-swap list:** edit `docs/swap-list-src/index.html`, run `python tools/build_pdf.py --swaps`, and update `docs/color-swap-status.md`.
+Always edit the masters on the Drive (`G:\Shared drives\Branding and Artwork`), never the copies in `source-artwork/`. Save with **Create PDF Compatible File** turned on.
+
+```powershell
+python tools/sync_artwork.py --dry-run     # 1. preview: which files changed or are missing
+python tools/sync_artwork.py               # 2. copy them, re-render logos, rebuild the PDF
+git status                                 # 3. review what changed
+start LTJBSA_Brand_Guidelines.pdf          # 4. check the pages
+git add -A                                 # 5. save it to GitHub
+git commit -m "Update Storm Bolt logo colors"
+git push
+```
+
+What `sync_artwork.py` does:
+
+- copies only the masters whose contents changed (dates are ignored, so Drive re-syncs don't count),
+- re-renders the guide logos from the changed files, refreshes `logos/`, and rebuilds the PDF,
+- writes `docs/color-check.md`, listing the off-brand colors still in each file,
+- warns about any master it can't find. It never commits or pushes on its own.
+
+| Option | Use it when |
+|---|---|
+| `--dry-run` | You want to see what would change without touching anything |
+| `--no-build` | You only want the .ai files copied |
+| `--rebuild` | You want every logo re-rendered and the PDF rebuilt, even with no changes |
+| `--drive-root "H:\Shared drives\Branding and Artwork"` | The shared drive has a different letter on this computer |
+
+### 4. Guide Text, Colors, or Page Layout Changed
+
+```powershell
+python tools/build_pdf.py                  # rebuild the PDF after editing src/build_guide.py
+start LTJBSA_Brand_Guidelines.pdf
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
+In `src/build_guide.py`, the palette is `PAL`, the CMYK overrides are `CMYK`, and the table of contents is `contents`. Update `contents` whenever pages move. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off, so check every page you touched.
+
+### 5. The Illustrator Color-Swap List Changed
+
+```powershell
+python tools/build_pdf.py --swaps          # rebuilds docs/LTJBSA_Illustrator_Color_Swaps.pdf
+```
+
+Edit `docs/swap-list-src/index.html` first, and update `docs/color-swap-status.md` by hand.
+
+### 6. When Something Goes Wrong
+
+| Message | Fix |
+|---|---|
+| `There is no tracking information for the current branch` | `git branch --set-upstream-to=origin/main main`, then `git pull` |
+| `MISSING` next to a file | The master was renamed or moved on the Drive. Fix its line in `tools/artwork_sources.json`. |
+| `NOT LISTED` next to a file | A file is in `source-artwork/` with no master. Add it to `tools/artwork_sources.json`, or delete it. |
+| `Shared drive not found` | Start Google Drive for desktop, or pass `--drive-root` |
+| `pdftocairo not found` | Install Poppler (step 1), open a new PowerShell window, then run `python tools/sync_artwork.py --rebuild` |
+| `Chrome not found` | Set `$env:CHROME` to your browser's path (step 1) |
+| A logo renders wrong after you edited artboards | Artboard numbers changed. Update `JOBS` in `tools/render_logos.py`, then run `python tools/sync_artwork.py --rebuild`. |
+
+### Adding a Brand-New Logo
+
+1. Add its master to `artwork` in `tools/artwork_sources.json`.
+2. Add a render line to `JOBS` in `tools/render_logos.py` (key, file name, artboard number).
+3. Add the key and a descriptive file name to `logo_exports` in `tools/artwork_sources.json`.
+4. Add it to the right page in `src/build_guide.py`.
+5. Run `python tools/sync_artwork.py --rebuild`, check the PDF, and commit.
 
 `docs/brand.md` holds the full history of decisions (why each color and logo is what it is). Read it before changing anything.
 

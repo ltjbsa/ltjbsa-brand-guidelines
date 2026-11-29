@@ -516,7 +516,7 @@ page(f"""
 
 # ================= LAWRENCE LITTLE LEAGUE COLORS AND FONTS =================
 page(f"""
-{head('Logos', 'Lawrence Little League Colors and Fonts', 'The colors in the Lawrence Little League logos and the font used for their lettering.')}
+{head('Logos', 'Lawrence Little League Colors and Fonts', 'The colors in the Lawrence Little League logos and the fonts used for their lettering.')}
 <h2>Colors</h2>
 <div class="swgrid" style="grid-template-columns:repeat(5,1fr)">
   {sw('Red', '#FF0000', '')}
@@ -527,8 +527,8 @@ page(f"""
 </div>
 <h2>Logos</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('lll1952', h='2.0in'), bg='#FFFFFF', label='Main logo', h='2.3in')}
-  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Est. 1952 logo', h='2.3in')}
+  {tile(logo('lll1952', h='1.5in'), bg='#FFFFFF', label='Main logo', h='1.75in')}
+  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Est. 1952 logo', h='1.75in')}
 </div>
 <h2>Fonts</h2>
 <div class="fontcard">
@@ -536,6 +536,12 @@ page(f"""
   <div class="fn" style="font-family:'Boucherie Block Bold'">Boucherie Block Bold</div>
   <div class="fs" style="font-family:'Boucherie Block Bold'">ABCDEFGHIJKLMNOPQRSTUVWXYZ 1234567890</div>
   <div class="fd">The lettering in the main logo and the Est. 1952 logos.</div>
+</div>
+<div class="fontcard">
+  <div class="fl">LAWRENCE SCRIPT</div>
+  <div class="fn" style="font-family:'Brush Script Opti'">Brush Script Opti Regular</div>
+  <div class="fs" style="font-family:'Brush Script Opti'">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 1234567890</div>
+  <div class="fd">The Lawrence lettering in the script logos.</div>
 </div>
 """)
 
@@ -951,6 +957,7 @@ CSS = """
 @font-face{font-family:'Open Sans ExtraBold';src:url(../../fonts/open-sans-latin-800-normal.woff2)}
 @font-face{font-family:'Boucherie Block Regular';src:url(../../fonts/licensed/BoucherieBlock-Regular.otf)}
 @font-face{font-family:'League Gothic';src:url(../../fonts/league-gothic-latin-400-normal.woff2)}
+@font-face{font-family:'Brush Script Opti';src:url(../../fonts/licensed/BrushScriptOpti-Regular.otf)}
 @font-face{font-family:'Cubano';src:url(../../fonts/licensed/Cubano-Regular.otf)}
 @font-face{font-family:'Chomsky';src:url(../../fonts/Chomsky-Regular.otf)}
 @font-face{font-family:'Arial Specimen';src:url(../../fonts/LiberationSans-Regular.ttf)}

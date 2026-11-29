@@ -103,6 +103,7 @@ Notes:
 | The Lawrence L | Chomsky Regular | The L is based on it |
 | LTJBSA ribbon | Arial | |
 | Little League ring and Est. 1952 | Boucherie Block Bold | |
+| Little League Lawrence script | Brush Script Opti Regular | Castcraft Software (Optifont). File: `BrushScriptOpti-Regular.otf` |
 | Thunder: THUNDER | Boucherie Block Bold Italic | Tracking -25, no stroke |
 | Thunder: LAWRENCE | Franklin Gothic Heavy Italic | Tracking +100, 1 pt stroke. Regular is not used. |
 | Storm: LAWRENCE | Open Sans ExtraBold | The word STORM is custom art, not a font |
@@ -110,7 +111,7 @@ Notes:
 | MBC: BASEBALL CLUB | League Gothic Regular | Tracking +115 |
 | Snack Shack World-Famous | Cubano Regular | |
 
-Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Cubano, Franklin Gothic Heavy) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
+Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
 
 ## Special Logos (page 13)
 

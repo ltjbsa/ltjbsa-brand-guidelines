@@ -27,6 +27,7 @@ These are commercial fonts. Their licenses don't allow sharing the files, so `.g
 | `FranklinGothicHeavy-Italic.ttf` | ITC Franklin Gothic Heavy Italic | Thunder: LAWRENCE | Monotype / ITC |
 | `FranklinGothicHeavy-Regular.ttf`, `FRAHV.TTF` | ITC Franklin Gothic Heavy | The Thunder guide's specimen | Monotype / ITC |
 | `Cubano-Regular.otf` | Cubano | Snack Shack World-Famous | Adobe Fonts |
+| `BrushScriptOpti-Regular.otf` | Brush Script Opti Regular | Little League Lawrence script | Castcraft Software (Optifont). Commercial; buy a license from a font reseller. |
 
 To rebuild the PDF with the right specimens, put these files in `fonts/licensed/` with the names above. Without them the PDF still builds, but those specimens fall back to a default font.
 

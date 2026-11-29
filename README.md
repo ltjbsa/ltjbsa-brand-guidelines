@@ -99,6 +99,7 @@ tools/
   artwork_sources.json           Which Drive master feeds which repo file
   render_logos.py                Renders guide logos from source-artwork/
   build_pdf.py                   Builds the PDFs with headless Chrome
+  illustrator/LTJBSA_Brand_Color_Swap.jsx   Applies the brand color swaps inside Illustrator
   ai_colors.py                   Lists the colors on each artboard of an .ai file
   ai_artboards.py                Reads artboard names from an .ai file
 ```
@@ -161,6 +162,19 @@ What `sync_artwork.py` does:
 | `--no-build` | You only want the .ai files copied |
 | `--rebuild` | You want every logo re-rendered and the PDF rebuilt, even with no changes |
 | `--drive-root "H:\Shared drives\Branding and Artwork"` | The shared drive has a different letter on this computer |
+
+### 3a. Fixing Off-Brand Colors in an Illustrator Master
+
+`docs/color-check.md` lists the off-brand colors still in each master. A script applies the fixes inside Illustrator: `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx`.
+
+1. Open one master .ai file from the Drive in Illustrator.
+2. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
+3. It lists every color it would change and asks first. Click **Yes** to apply.
+4. Check the artwork. To undo everything before saving, use **File > Revert**.
+5. Save, with **Create PDF Compatible File** on.
+6. Run `python tools/sync_artwork.py`. The file should show "All brand colors." in `docs/color-check.md`.
+
+The script changes fills and strokes on paths, live text, and process swatches. It leaves Special Logo files, gradients, and placed images alone. Layout fixes (the Est. 1952 outline and white version, the new black World-Famous artboard) are still done by hand; see `docs/color-swap-status.md`. Its swap table matches `MAP` in `tools/render_logos.py`, so update both together.
 
 ### 4. Guide Text, Colors, or Page Layout Changed
 

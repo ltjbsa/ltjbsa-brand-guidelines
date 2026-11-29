@@ -1,0 +1,18 @@
+# Commercial fonts: licensed per user, never committed
+fonts/licensed/*
+!fonts/licensed/.gitkeep
+
+# Build by-products
+src/build/index.html
+docs/swap-list-src/*.pdf
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*

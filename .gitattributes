@@ -1,0 +1,10 @@
+# Keep binary design files out of text diffs and line-ending conversion
+*.ai     binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.otf    binary
+*.ttf    binary
+*.TTF    binary
+*.woff2  binary
+* text=auto

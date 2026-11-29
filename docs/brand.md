@@ -1,0 +1,192 @@
+# LTJBSA Brand Guidelines: Onboarding Notes
+
+Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
+
+Last updated: November 29, 2026
+
+## What Exists
+
+| Deliverable | Description |
+|---|---|
+| `LTJBSA_Brand_Guidelines.pdf` | The 30-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
+| This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
+| `docs/brand.md` | This file. |
+| `docs/color-swap-status.md` | Which swaps are still to be made in the current Illustrator files. |
+
+- **Owner:** Paul, LTJBSA President.
+- **Organization name:** exactly "Lawrence Township Junior Baseball Softball Association." No ampersand and no "and." The abbreviation is LTJBSA.
+
+## Ground Rules for the Guide
+
+- Never mention vector files. Paul gives them to designers on request.
+- Never use the text "L-City." The LTJBSA logo is "The LTJBSA logo," also called "The Lawrence L."
+- No Quick Reference page and no design-system version number in the guide.
+- Use only logo versions Paul supplied or approved. Never invent variants.
+- Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them.
+- Softball always comes before baseball.
+- Bahnschrift is not used anywhere.
+
+## Page Order (30 pages)
+
+1. Cover
+2. About this guide and Contents (includes "LTJBSA Programs")
+3. Who We Are
+4. Logo Suite: LTJBSA (alone on its row), Lawrence Little League, Competitive Travel (main logos only), Snack Shack
+5. LTJBSA Logo
+6. Lawrence Little League Logos (main, script alternates, Tee Ball)
+7. Little League Est. 1952 Logos (red, black, white; none has an outline)
+8. Using Little League Marks
+9. Snack Shack Logos
+10. Competitive Travel Logos (main, alternate, reverse; order is Storm, Thunder, MBC)
+11. Competitive Travel Alternate Logos: Storm Script (red, black, Light Purple); Thunder Wordmark (grey shadow, red on black field, black and red on red field); MBC Letters and Glove (red, black, white)
+12. Using Competitive Travel Marks (titled "Usage Guidelines"; there is no Sponsors section)
+13. Special Logos
+14. LTJBSA Colors and Fonts
+15. Lawrence Little League Colors and Fonts
+16. Lawrence Storm Colors and Fonts
+17. Lawrence Thunder Colors and Fonts
+18. Mercer Baseball Club Colors and Fonts
+19. Snack Shack Colors and Fonts
+20. Placement, Size, and Clear Space
+21. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+22. Content Standards for Our Marks
+23. Photography
+24. Social Media Graphics
+25. Brand Colors
+26. Color Contrast
+27. Web and Email Color System
+28. Typography
+29. Softball Before Baseball
+30. Emoji Reference
+
+## Brand Palette
+
+| Group | Name | Hex | CMYK |
+|---|---|---|---|
+| Core | Lawrence Red | #FF0000 | 0, 100, 100, 0 |
+| Core | Lawrence White | #FFFFFF | 0, 0, 0, 0 |
+| Core | Lawrence Black | #000000 | 0, 0, 0, 100 |
+| Neutral | Charcoal | #333333 | 0, 0, 0, 80 |
+| Neutral | Dugout Grey | #CCCCCC | 0, 0, 0, 20 |
+| Neutral | LTJBSA Grey | #B3B4B3 | 31, 24, 25, 0 |
+| Neutral | Aluminum Grey | #F4F6F8 | 2, 1, 0, 3 |
+| Accent | Light Blue | #66CCFF | 60, 20, 0, 0 |
+| Accent | Light Purple | #898293 | 7, 12, 0, 42 |
+| Accent | Softball Yellow | #EAE71C | 0, 1, 88, 8 |
+| Accent | Ewing Blue | #2B3073 | 63, 58, 0, 55 |
+| Accent | Carroll Green | #2F4A53 | 43, 11, 0, 67 |
+| Accent | Storm Pink | #FF1493 | 0, 92, 42, 0 |
+
+Notes:
+- The CMYK values for Red, Black, and Dugout Grey come from the original Thunder guide, and LTJBSA Grey's comes from the LTJBSA logo file. White is no ink. All other CMYK values are standard conversions.
+- **Charcoal #333333** is the ink inside logo artwork: the Lawrence L, Snack Shack, and the MBC charcoal versions.
+- **Dugout Grey #CCCCCC** is the grey inside the Thunder, Storm, and Little League ring logos.
+- **LTJBSA Grey #B3B4B3** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
+- **Aluminum Grey #F4F6F8** is the light approved logo background. In web and email it is the `--surface` token.
+- **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
+- **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
+
+### Approved Logo Backgrounds
+
+- **LTJBSA and Little League main logo:** White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000. The Little League main logo may also sit on Lawrence Red.
+- **Thunder and Storm:** White, Aluminum Grey, or Black.
+- **MBC:** the black-tagline version goes on white. The reverse version comes on a black field.
+
+## Fonts
+
+| Use | Font | Notes |
+|---|---|---|
+| Headlines | League Spartan | Futura is also approved |
+| Body text | Lato | |
+| Web and email | Arial | Sizes are on the Typography page |
+| The Lawrence L | Chomsky Regular | The L is based on it |
+| LTJBSA ribbon | Arial | |
+| Little League ring and Est. 1952 | Boucherie Block Bold | |
+| Thunder: THUNDER | Boucherie Block Bold Italic | Tracking -25, no stroke |
+| Thunder: LAWRENCE | Franklin Gothic Heavy Italic | Tracking +100, 1 pt stroke. Regular is not used. |
+| Storm: LAWRENCE | Open Sans ExtraBold | The word STORM is custom art, not a font |
+| MBC: MERCER | Boucherie Block Regular | Not italic |
+| MBC: BASEBALL CLUB | League Gothic Regular | Tracking +115 |
+| Snack Shack World-Famous | Cubano Regular | |
+
+Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Cubano, Franklin Gothic Heavy) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
+
+## Special Logos (page 13)
+
+**Rules:**
+- LTJBSA approval is required.
+- Use one only for a themed tournament or special event, one time only.
+- A Special Logo never replaces a main logo, and it is never recolored.
+- The same-size rule and the no-sponsor rule apply.
+- The competitive travel Usage Guidelines also apply.
+
+**Logos on the page:** they are grouped by type, with no headings: Flag, then Beach and Pink, then Wave.
+- **Flag:** LTJBSA Flag (Lawrence L Logo.ai artboard 21), Thunder Flag Hat (LT Flag Hat.ai), MBC Flag (MBC Logo Flag.ai artboard 1), and the MBC Flag outline version (artboard 3).
+- **Beach:** Thunder Beach main and script (LT_Logo_beach.ai artboards 1 and 2).
+- **Pink:** Storm Pink main and alternate.
+- **Wave:** MBC Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
+
+**Display:** logos with a white outline sit on navy #0A2340, a display color only and not in the palette.
+
+**Still open:** the Thunder and LTJBSA Flag outline versions don't exist in the files yet. Paul is to create the artboards, and then they get added.
+
+## Logo Source Map
+
+The originals live in `source-artwork/` in this repo. The working copies are in the shared drive `G:\Shared drives\Branding and Artwork\<brand>\Logos & Icons\`. Artboard numbers follow the Illustrator Artboards panel order. Name suffixes: K or B = black, R = red, W = white, G = grey, T = transparent background.
+
+| Guide image | File | Artboard |
+|---|---|---|
+| LTJBSA logo (The Lawrence L) | Lawrence L Logo.ai (was LTJBSA.ai) | 12 |
+| Little League main | LLL Circle Patch.ai | 1 |
+| Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
+| Est. 1952 red / black / white | LLL 52 Logo.ai | 1 with the outline removed / 3 recolored black / 3 recolored white |
+| Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
+| Thunder reverse main / reverse alternate | LT Thumderman.ai | 10 / 8 |
+| Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
+| Storm main / alternate | Storm Bolt Logo.ai | 21 / 1 |
+| Storm Pink main / alternate | Storm Bolt Logo.ai | 22 / 10 |
+| Storm Script (red, black, Light Purple) | Storm-Script.ai | 1, recolored and with the stray teal line removed |
+| MBC main / glove / reverse | MBC Logo Main.ai | 45 / 25 / 40 |
+| MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
+| Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
+| Snack Shack World-Famous black | Snack Shack Logo.ai | 1, recolored black (a new artboard is listed in the swap PDF) |
+
+Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo, the softball and baseball wordmarks, and the We Are graphic.
+
+## Illustrator Color Swaps (summary)
+
+The full list is in `docs/LTJBSA_Illustrator_Color_Swaps.pdf`. What is still open as of November 29, 2026 is in `docs/color-swap-status.md`.
+
+| Old color | New color | Files |
+|---|---|---|
+| Off reds: CMYK 0, 91, 82, 0; CMYK 0, 99, 100, 0; #CC0033; #EC1E24 | Red #FF0000 | LTJBSA, LLL Circle Patch, LLL Script, Snack Shack, LT Wordmark |
+| Old charcoals | Charcoal #333333 | LTJBSA, Snack Shack |
+| Rich black CMYK 75, 68, 67, 90 | Black #000000 | All files that use it |
+| #999999, #C4C7C9, #C3C5C7, #CCCBCB | Dugout Grey #CCCCCC | Storm Bolt, LT Thumderman, LT Wordmark |
+| #EA80B0 | Storm Pink #FF1493 | Storm Bolt |
+
+Other changes:
+- **LLL 52 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black.
+- **Storm-Script.ai:** delete the stray teal line.
+- **Snack Shack Logo.ai:** add a black World-Famous artboard.
+
+The guide's images were already recolored to these values, so they show the target colors before Paul updates his files.
+
+## How to Rebuild the PDF
+
+From the repo root:
+
+1. `pip install -r requirements.txt` and install Poppler (for `pdftocairo`) and Chrome.
+2. Put the licensed fonts in `fonts/licensed/` (see `fonts/README.md`).
+3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), the CMYK overrides (`CMYK`), and the contents list (`contents`). Keep `contents` in sync whenever pages move.
+4. If logo artwork changed, run `python tools/render_logos.py`. It renders each artboard listed in `JOBS`, swaps off-brand colors using `MAP`, and writes `src/build/logos/`.
+5. Run `python tools/build_pdf.py` (add `--swaps` to rebuild the swap list too).
+6. Look at every page. Pages are fixed at 8.5 x 11 in, and anything past the footer is cut off.
+
+Other tools: `tools/ai_colors.py` lists the colors on each artboard, and `tools/ai_artboards.py` reads artboard names from an Illustrator file.
+
+## Related
+
+- **LTJBSA Design System:** the web and email spec, packaged as the `ltjbsa-designer` skill. The Web and Email Color System, Typography (web sizes), and Emoji Reference pages come from it.
+- **Competitive travel marks:** owned by professional entities. As a non-profit, LTJBSA may use them with no paid services or sponsorships, never in the owners' colors, and with no trademark claims.

@@ -37,7 +37,7 @@ All brand colors.
 
 | Change from | Change to | Artboards |
 |---|---|---|
-| CMYK 75, 68, 67, 90 | Black #000000 | 1 |
+| #FF0099 | Storm Pink #FF1493 | 3 |
 
 ## LT Flag Hat.ai
 

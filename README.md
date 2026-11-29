@@ -109,7 +109,7 @@ The guide is generated, not laid out by hand. Every page is defined in `src/buil
 
 **One-time setup**
 
-- Python 3.10 or newer: `pip install -r requirements.txt`
+- Python 3.9 or newer: `pip install -r requirements.txt`
 - Google Chrome or Microsoft Edge. Set `CHROME` to its path if it isn't found automatically.
 - Poppler, for `pdftocairo`. Only needed to re-render logos. On Windows: `winget install oschwartz10612.Poppler`. On macOS: `brew install poppler`.
 - The licensed fonts, in `fonts/licensed/`. See [`fonts/README.md`](fonts/README.md). Without them the PDF still builds, but the logo-font samples fall back to a default font.

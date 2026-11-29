@@ -82,18 +82,21 @@ The fonts used inside each logo (Boucherie Block, Franklin Gothic Heavy Italic, 
 ```
 LTJBSA_Brand_Guidelines.pdf      The guide (start here)
 logos/                           Approved logos, transparent PNG, by brand
-source-artwork/                  Illustrator source files, by brand
+source-artwork/                  Illustrator source files, by brand (copies of the Drive masters)
 fonts/                           Open-licensed fonts used by the guide
   licensed/                      Commercial fonts: local only, not committed
 docs/
   brand.md                       Full decision log and maintainer notes
   LTJBSA_Illustrator_Color_Swaps.pdf   Color fixes for the source files
-  color-swap-status.md           Which of those fixes are still open
+  color-swap-status.md           Which of those fixes are still open (hand-written)
+  color-check.md                 Off-brand colors still in each file (generated)
   swap-list-src/                 Source for the swap-list PDF
 src/
   build_guide.py                 Generates every page of the guide (HTML)
   build/                         Logo renders and photos used by the guide
 tools/
+  sync_artwork.py                Pulls changed masters from the shared drive and rebuilds
+  artwork_sources.json           Which Drive master feeds which repo file
   render_logos.py                Renders guide logos from source-artwork/
   build_pdf.py                   Builds the PDFs with headless Chrome
   ai_colors.py                   Lists the colors on each artboard of an .ai file
@@ -117,12 +120,21 @@ The guide is generated, not laid out by hand. Every page is defined in `src/buil
 2. Run `python tools/build_pdf.py`.
 3. Open the PDF and check every page you touched. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off.
 
-**Logo artwork changed**
+**Logo artwork changed: sync from the shared drive**
 
-1. Copy the updated `.ai` file into the right `source-artwork/` folder, keeping the file name. The files must be saved with **Create PDF Compatible File** turned on.
-2. Run `python tools/render_logos.py`. It renders each artboard listed in `JOBS`, swaps off-brand colors for brand colors using `MAP`, and writes `src/build/logos/`. If you added or reordered artboards, update the artboard numbers in `JOBS`.
-3. Copy any changed renders into `logos/` under their descriptive names.
-4. Run `python tools/build_pdf.py`.
+The Illustrator masters live on the Google shared drive (`G:\Shared drives\Branding and Artwork`). `source-artwork/` holds copies, so the repo has a history and designers get the files. Always edit the masters on the Drive, never the copies here.
+
+1. Save your changes to the master on the Drive, with **Create PDF Compatible File** turned on.
+2. From the repo root, run `python tools/sync_artwork.py`. It:
+   - copies only the masters whose contents changed (dates are ignored, so Drive re-syncs don't count),
+   - re-renders the guide logos from the changed files, refreshes `logos/`, and rebuilds the PDF,
+   - writes `docs/color-check.md`, listing the off-brand colors still in each file,
+   - warns about any master it can't find.
+3. Review with `git status`, open the PDF, then `git add -A`, `git commit`, and `git push`.
+
+Options: `--dry-run` reports what would change and touches nothing. `--no-build` copies the .ai files only. `--rebuild` rebuilds everything even if nothing changed. `--drive-root "<path>"` is for when the shared drive has a different letter.
+
+If a master is renamed or moved on the Drive, the script reports it as MISSING. Update its line in `tools/artwork_sources.json`. If you add or reorder artboards, update the artboard numbers in `JOBS` in `tools/render_logos.py`. For a brand-new logo, add a line to both files and to `logo_exports` in `artwork_sources.json`.
 
 **The color-swap list:** edit `docs/swap-list-src/index.html`, run `python tools/build_pdf.py --swaps`, and update `docs/color-swap-status.md`.
 

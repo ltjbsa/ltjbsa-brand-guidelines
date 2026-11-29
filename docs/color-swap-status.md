@@ -41,7 +41,7 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 
 No changes needed: LT Flag Hat, LT_Logo_beach, MBC Letters and Glove, MBC Logo Flag, MBC Logo Main, MBC Logo Pastel. Special Logos keep their own colors.
 
-To recheck after editing, copy the updated files into `source-artwork/` and run:
+To recheck after editing, run `python tools/sync_artwork.py`. It copies the updated masters from the Drive and regenerates `docs/color-check.md`, which lists every off-brand color still present. To check a single file instead:
 
 ```
 python tools/ai_colors.py "source-artwork/04-Storm/Storm Bolt Logo.ai"

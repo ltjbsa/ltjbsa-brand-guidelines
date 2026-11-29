@@ -1,0 +1,130 @@
+{
+  "_comment": "Masters live on the shared drive. 'drive' paths are relative to drive_root; 'repo' paths are relative to source-artwork/. Edit a line here when a master is renamed or moved.",
+  "drive_root": "G:\\Shared drives\\Branding and Artwork",
+  "artwork": [
+    {
+      "drive": "01 LTJBSA/Logos & Icons/Lawrence L Logo/Lawrence L Logo.ai",
+      "repo": "01-LTJBSA/Lawrence L Logo.ai"
+    },
+    {
+      "drive": "02 Snack Shack/Logos & Icons/Snack Shack Logo/Snack Shack Logo.ai",
+      "repo": "02-Snack-Shack/Snack Shack Logo.ai"
+    },
+    {
+      "drive": "03 LLL/Logos & Icons/LLL 52 Logo/LLL 52 Logo.ai",
+      "repo": "03-LLL/LLL 52 Logo.ai"
+    },
+    {
+      "drive": "03 LLL/Logos & Icons/LLL Circle Patch/LLL Circle Patch.ai",
+      "repo": "03-LLL/LLL Circle Patch.ai"
+    },
+    {
+      "drive": "03 LLL/Logos & Icons/LLL Script/LLL Script.ai",
+      "repo": "03-LLL/LLL Script.ai"
+    },
+    {
+      "drive": "04 Storm/Logos & Icons/Storm Bolt Logo/Storm Bolt Logo.ai",
+      "repo": "04-Storm/Storm Bolt Logo.ai"
+    },
+    {
+      "drive": "04 Storm/Logos & Icons/Storm-Script/Storm-Script.ai",
+      "repo": "04-Storm/Storm-Script.ai"
+    },
+    {
+      "drive": "05 Thunder/Logos & Icons/LT Flag Hat/LT Flag Hat.ai",
+      "repo": "05-Thunder/LT Flag Hat.ai"
+    },
+    {
+      "drive": "05 Thunder/Logos & Icons/LT Thunderman/LT Thumderman.ai",
+      "repo": "05-Thunder/LT Thumderman.ai"
+    },
+    {
+      "drive": "05 Thunder/Logos & Icons/LT Wordmark/LT Wordmark.ai",
+      "repo": "05-Thunder/LT Wordmark.ai"
+    },
+    {
+      "drive": "05 Thunder/Logos & Icons/LT_Logo_beach_Folder/LT_Logo_beach.ai",
+      "repo": "05-Thunder/LT_Logo_beach.ai"
+    },
+    {
+      "drive": "06 MBC/Logos & Icons/MBC Letters and Glove/MBC Letters and Glove.ai",
+      "repo": "06-MBC/MBC Letters and Glove.ai"
+    },
+    {
+      "drive": "06 MBC/Logos & Icons/MBC Logo Flag/MBC Logo Flag.ai",
+      "repo": "06-MBC/MBC Logo Flag.ai"
+    },
+    {
+      "drive": "06 MBC/Logos & Icons/MBC Logo Main/MBC Logo Main.ai",
+      "repo": "06-MBC/MBC Logo Main.ai"
+    },
+    {
+      "drive": "06 MBC/Logos & Icons/MBC Logo Pastel/MBC Logo Pastel.ai",
+      "repo": "06-MBC/MBC Logo Pastel.ai"
+    }
+  ],
+  "logo_exports": {
+    "_comment": "Guide render key (src/build/logos/<key>.png) -> designer file (logos/<folder>/<name>.png)",
+    "01-LTJBSA": {
+      "lcity": "LTJBSA_Lawrence-L_Main"
+    },
+    "02-Little-League": {
+      "lll1952": "LLL_Main",
+      "lllscript": "LLL_Script_Red-Field",
+      "script_thin": "LLL_Script_Black",
+      "script_allstars": "LLL_Script_All-Stars_Black",
+      "ll52_red": "LLL_Est-1952_Red",
+      "ll52_black": "LLL_Est-1952_Black",
+      "ll52_white": "LLL_Est-1952_White",
+      "teeball": "LLL_Tee-Ball",
+      "ll_official": "Little-League-Official_Program-Logo"
+    },
+    "03-Snack-Shack": {
+      "snack_wf_rw": "Snack-Shack_World-Famous_White-on-Red",
+      "snack_wf_black": "Snack-Shack_World-Famous_Black",
+      "snack_wf_white": "Snack-Shack_World-Famous_White",
+      "snack_word": "Snack-Shack_Word-Logo"
+    },
+    "04-Storm": {
+      "storm_main": "Storm_Main",
+      "storm_alt": "Storm_Alternate",
+      "storm_script_red": "Storm_Script_Red",
+      "storm_script_black": "Storm_Script_Black",
+      "storm_script_purple": "Storm_Script_Light-Purple"
+    },
+    "05-Thunder": {
+      "thunder_main_l": "Thunder_Main",
+      "thunder_alt_l": "Thunder_Alternate",
+      "thunder_main": "Thunder_Main_Reverse",
+      "thunder_alt": "Thunder_Alternate_Reverse",
+      "thunder_wm2": "Thunder_Wordmark_Grey-Shadow",
+      "thunder_wm5_c": "Thunder_Wordmark_Black-Field",
+      "thunder_wm9_c": "Thunder_Wordmark_Red-Field"
+    },
+    "06-MBC": {
+      "mbc_full": "MBC_Main",
+      "mbc_glove": "MBC_Glove",
+      "mbc_reverse": "MBC_Reverse",
+      "mbc_lg_r": "MBC_Letters-and-Glove_Red",
+      "mbc_lg_k": "MBC_Letters-and-Glove_Black",
+      "mbc_lg_w": "MBC_Letters-and-Glove_White"
+    },
+    "07-Special-Logos": {
+      "flag_ltjbsa": "LTJBSA_Flag",
+      "flag_hat": "Thunder_Flag-Hat",
+      "flag_mbc": "MBC_Flag",
+      "flag_mbc_outline": "MBC_Flag_Outline",
+      "beach_main": "Thunder_Beach_Main",
+      "beach_script": "Thunder_Beach_Script",
+      "storm_pink_main": "Storm_Pink_Main",
+      "storm_pink_alt": "Storm_Pink_Alternate",
+      "wave_blue": "MBC_Wave_Blue",
+      "wave_pink": "MBC_Wave_Pink"
+    },
+    "08-Program-Graphics": {
+      "we_are": "We-Are_Graphic",
+      "sb_softball": "Softball_Wordmark",
+      "sb_baseball": "Baseball_Wordmark"
+    }
+  }
+}

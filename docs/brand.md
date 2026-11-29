@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 29, 2026
+Last updated: November 29, 2026 (Drive sync added)
 
 ## What Exists
 
@@ -180,7 +180,7 @@ From the repo root:
 1. `pip install -r requirements.txt` and install Poppler (for `pdftocairo`) and Chrome.
 2. Put the licensed fonts in `fonts/licensed/` (see `fonts/README.md`).
 3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), the CMYK overrides (`CMYK`), and the contents list (`contents`). Keep `contents` in sync whenever pages move.
-4. If logo artwork changed, run `python tools/render_logos.py`. It renders each artboard listed in `JOBS`, swaps off-brand colors using `MAP`, and writes `src/build/logos/`.
+4. If logo artwork changed on the Drive, run `python tools/sync_artwork.py`. It copies changed masters into `source-artwork/` (the mapping is in `tools/artwork_sources.json`), re-renders those logos with `tools/render_logos.py` (artboards in `JOBS`, color swaps in `MAP`), refreshes `logos/`, rebuilds the PDF, and writes `docs/color-check.md`.
 5. Run `python tools/build_pdf.py` (add `--swaps` to rebuild the swap list too).
 6. Look at every page. Pages are fixed at 8.5 x 11 in, and anything past the footer is cut off.
 

@@ -172,7 +172,7 @@ The full list is in `docs/LTJBSA_Illustrator_Color_Swaps.pdf`. What is still ope
 Other changes:
 - **LLL 52 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black.
 - **Storm-Script.ai:** delete the stray teal line.
-- **Snack Shack Logo.ai:** add a black World-Famous artboard.
+- **Snack Shack Logo.ai:** add a black World-Famous artboard (done: artboards 5 and 6).
 
 The guide's images were already recolored to these values, so they show the target colors before Paul updates his files.
 

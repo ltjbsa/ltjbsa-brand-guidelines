@@ -243,8 +243,8 @@ NAVY = "#0A2340"  # display field for Special Logos with a white outline
 # ================= LTJBSA =================
 page(f"""
 {head('Logos', 'LTJBSA Primary Logos', 'The LTJBSA logo, also called "The Lawrence L," is the default for anything from the league as a whole.')}
-<div class="hero">{logo('lcity', h='3.1in')}</div>
 {chips('Lawrence Red', 'Charcoal', 'LTJBSA Grey', 'Lawrence White')}
+<div class="hero">{logo('lcity', h='3.1in')}</div>
 <h2>Approved Backgrounds</h2>
 <div class="grid3">
   {tile(logo('lcity', h='1.3in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.6in')}
@@ -263,8 +263,8 @@ page(f"""
 # ================= LAWRENCE LITTLE LEAGUE =================
 page(f"""
 {head('Logos', 'Lawrence Little League Primary Logos', 'The main Lawrence Little League logo, for Little League program content.')}
-<div class="hero" style="margin:.05in 0">{logo('lll1952', h='2.4in')}</div>
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
+<div class="hero" style="margin:.05in 0">{logo('lll1952', h='2.4in')}</div>
 <h2>Approved Backgrounds for the Main Logo</h2>
 <div class="grid4">
   {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.25in')}
@@ -276,76 +276,70 @@ page(f"""
 
 page(f"""
 {head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, script, and Tee Ball versions of the Lawrence Little League logo.')}
+{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Est. 1952</h2>
 <div class="grid3">
   {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Red', h='1.45in')}
   {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', h='1.45in')}
   {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.45in', border=False)}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Script</h2>
 <div class="grid3">
   {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='Red field', h='1.3in', border=False)}
   {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', sub='Black', h='1.3in')}
   {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', sub='Black', h='1.3in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Tee Ball</h2>
 <div class="grid3">
   {tile(logo('teeball', h='1.2in'), bg='#FFFFFF', label='Tee Ball', h='1.35in')}
 </div>
-{chips('Lawrence Red', 'Lawrence White')}
 """, toc="Lawrence Little League Secondary Logos")
 
 # ================= COMPETITIVE TRAVEL =================
 page(f"""
 {head('Logos', 'Competitive Travel Primary Logos', 'The main logos for Lawrence Storm, Lawrence Thunder, and Mercer Baseball Club. Each team logo is for that team&#8217;s content.')}
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
 <h2>Lawrence Storm</h2>
 <div class="grid3">
   {tile(logo('storm_main', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
   {tile(logo('storm_reverse', h='1.3in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
   {tile(logo('storm_alt', h='1.1in'), bg='#FFFFFF', label='No Text', h='1.3in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
 <h2>Lawrence Thunder</h2>
 <div class="grid3">
   {tile(logo('thunder_main_l', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
   {tile(logo('thunder_main', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
   {tile(logo('thunder_alt_l', h='1.1in'), bg='#FFFFFF', label='No Text', h='1.3in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey')}
 <h2>Mercer Baseball Club</h2>
 <div class="grid3">
   {tile(logo('mbc_full', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
   {tile(logo('mbc_reverse', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
   {tile(logo('mbc_glove', h='1.1in'), bg='#FFFFFF', label='Glove', sub='No text', h='1.3in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 """, toc="Competitive Travel Primary Logos")
 
 page(f"""
 {head('Logos', 'Competitive Travel Secondary Logos', 'Script and wordmark versions of the team logos. Each team logo is for that team&#8217;s content.')}
+{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Storm Pink', 'Lawrence White')}
 <h2>Lawrence Storm</h2>
 <div class="grid3">
   {tile(logo('storm_script_red', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Red', h='1.2in')}
   {tile(logo('storm_script_black', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Black', h='1.2in')}
   {tile(logo('storm_script_pink', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Storm Pink', h='1.2in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Storm Pink')}
 <h2>Lawrence Thunder</h2>
 <div class="grid3">
   {tile(logo('thunder_wm2', w='92%'), bg='#FFFFFF', label='Wordmark', sub='Grey shadow', h='1.2in')}
   {tile(logo('thunder_wm5_c', w='92%'), bg='#000000', border=False, label='Wordmark', sub='Black field', h='1.2in')}
   {tile(logo('thunder_wm9_c', w='92%'), bg='#FF0000', border=False, label='Wordmark', sub='Red field', h='1.2in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey')}
 <h2>Mercer Baseball Club</h2>
 <div class="grid3">
   {tile(logo('mbc_lg_r', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Red', h='1.2in')}
   {tile(logo('mbc_lg_k', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Black', h='1.2in')}
   {tile(logo('mbc_lg_w', w='92%'), bg='#000000', label='Letters and Glove', sub='White', h='1.2in', border=False)}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 """, toc="Competitive Travel Secondary Logos")
 
 page(f"""
@@ -373,18 +367,17 @@ page(f"""
 # ================= SNACK SHACK =================
 page(f"""
 {head('Logos', 'Snack Shack Primary Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
+{chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
 <h2>World-Famous</h2>
 <div class="grid3">
   {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='2.0in')}
   {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='White on black', h='2.0in')}
   {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='2.0in')}
 </div>
-{chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
   {tile(logo('snack_word', w='88%'), bg='#FFFFFF', label='Word Logo', h='1.4in')}
 </div>
-{chips('Lawrence Red', 'Charcoal', 'Lawrence White')}
 """, toc="Snack Shack Primary Logos")
 
 

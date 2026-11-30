@@ -30,7 +30,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 
 ## Page Order (24 pages)
 
-Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Under each group of logos is a "Colors" strip of the palette colors in that logo. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
+Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
 1. Cover
 2. About this guide and Contents (includes "LTJBSA Programs")
@@ -119,7 +119,6 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 
 - **LTJBSA (page 7):** LTJBSA Flag (Lawrence L Logo.ai artboard 21).
 - **Competitive Travel (page 12):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
-- No color strip: Special Edition logos keep their own colors.
 
 **Display:** logos with a white outline sit on navy #0A2340, a display color only and not in the palette.
 

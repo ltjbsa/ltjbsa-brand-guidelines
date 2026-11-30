@@ -207,19 +207,19 @@ page(f"""
 <h2>Lawrence Little League</h2>
 <div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">
   {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Main Logo', sub='Lawrence Little League, est. 1952', h='1.15in')}
-  {tile(logo('ll52_red', w='88%'), bg='#FFFFFF', label='Est. 1952', sub='Red', h='1.15in')}
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='On red field', h='1.15in', border=False)}
+  {tile(logo('ll52_red', w='88%'), bg='#FFFFFF', label='Est. 1952', h='1.15in')}
+  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', h='1.15in', border=False)}
 </div>
 <h2>Competitive Travel Family</h2>
 <div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">
-  {tile(logo('storm_main', h='.95in'), bg='#FFFFFF', label='Lawrence Storm', sub='Main', h='1.1in')}
-  {tile(logo('thunder_main_l', h='1.0in'), bg='#FFFFFF', label='Lawrence Thunder', sub='Main', h='1.1in')}
-  {tile(logo('mbc_full', h='.95in'), bg='#FFFFFF', label='Mercer Baseball Club', sub='Main', h='1.1in')}
+  {tile(logo('storm_main', h='.95in'), bg='#FFFFFF', label='Lawrence Storm', sub='Bolt', h='1.1in')}
+  {tile(logo('thunder_main_l', h='1.0in'), bg='#FFFFFF', label='Lawrence Thunder', sub='Thunderman', h='1.1in')}
+  {tile(logo('mbc_full', h='.95in'), bg='#FFFFFF', label='Mercer Baseball Club', sub='Glove', h='1.1in')}
 </div>
 <h2>Snack Shack</h2>
 <div class="grid3" style="gap:.15in">
-      {tile(logo('snack_wf_rw', h='.8in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='1.0in')}
-      {tile(logo('snack_wf_black', h='.8in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='1.0in')}
+      {tile(logo('snack_wf_rw', h='.8in'), bg='#FFFFFF', label='World-Famous', h='1.0in')}
+      {tile(logo('snack_wf_black', h='.8in'), bg='#FFFFFF', label='World-Famous', h='1.0in')}
       {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='1.0in')}
     </div>
 """, toc="Logo Suite")
@@ -274,20 +274,20 @@ page(f"""
 <div class="grid4">
   {tile(logo('ll_wm_red', w='92%'), bg='#FFFFFF', label='Red', h='1.0in')}
   {tile(logo('ll_wm_black', w='92%'), bg='#FFFFFF', label='Black', h='1.0in')}
-  {tile(logo('ll_wm_red_w', w='92%'), bg='#000000', label='Red', sub='White outline', h='1.0in', border=False)}
+  {tile(logo('ll_wm_red_w', w='92%'), bg='#000000', label='Red', h='1.0in', border=False)}
   {tile(logo('ll_wm_white', w='92%'), bg='#000000', label='White', h='1.0in', border=False)}
 </div>
 <h2>Script</h2>
 <div class="grid3">
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='Red field', h='1.3in', border=False)}
-  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', sub='Black', h='1.3in')}
-  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', sub='Black', h='1.3in')}
+  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', h='1.3in', border=False)}
+  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', h='1.3in')}
+  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', h='1.3in')}
 </div>
 """, toc="Lawrence Little League Secondary Logos")
 
 # ================= LL UNIFORMS =================
-def uni(img, label, sub):
-    return tile(f'<img src="uniforms/{img}.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label=label, sub=sub, h='1.75in')
+def uni(img, label, sub, h='1.75in'):
+    return tile(f'<img src="uniforms/{img}.png">', bg='#FFFFFF', label=label, sub=sub, h=h)
 
 
 page(f"""
@@ -306,7 +306,7 @@ page(f"""
 <div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in;margin-top:.1in;align-items:start">
   <div>
     <h2 style="margin-top:0">Lawrence City Connect</h2>
-    {uni('uni_city', 'Lawrence City Connect', 'Red, white, and ice')}
+    {uni('uni_city', 'Lawrence City Connect', '')}
   </div>
   <div>
     <h2 style="margin-top:0">Placement and Size</h2>
@@ -371,21 +371,21 @@ page(f"""
 {chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
 <h2>Lawrence Storm</h2>
 <div class="grid3">
-  {tile(logo('storm_main', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
-  {tile(logo('storm_reverse', h='1.3in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
-  {tile(logo('storm_alt', h='1.1in'), bg='#FFFFFF', label='No Text', h='1.3in')}
+  {tile(logo('storm_main', h='1.1in'), bg='#FFFFFF', label='Bolt', h='1.3in')}
+  {tile(logo('storm_reverse', h='1.3in', extra='display:block;margin:0 auto;'), bg='#000000', label='Bolt', h='1.3in', border=False)}
+  {tile(logo('storm_alt', h='1.1in'), bg='#FFFFFF', label='Bolt No Text', h='1.3in')}
 </div>
 <h2>Lawrence Thunder</h2>
 <div class="grid3">
-  {tile(logo('thunder_main_l', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
-  {tile(logo('thunder_main', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
-  {tile(logo('thunder_alt_l', h='1.1in'), bg='#FFFFFF', label='No Text', h='1.3in')}
+  {tile(logo('thunder_main_l', h='1.1in'), bg='#FFFFFF', label='Thunderman', h='1.3in')}
+  {tile(logo('thunder_main', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Thunderman', h='1.3in', border=False)}
+  {tile(logo('thunder_alt_l', h='1.1in'), bg='#FFFFFF', label='Thunderman No Text', h='1.3in')}
 </div>
 <h2>Mercer Baseball Club</h2>
 <div class="grid3">
-  {tile(logo('mbc_full', h='1.1in'), bg='#FFFFFF', label='Main', h='1.3in')}
-  {tile(logo('mbc_reverse', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Main', sub='Black field', h='1.3in', border=False)}
-  {tile(logo('mbc_glove', h='1.1in'), bg='#FFFFFF', label='Glove', sub='No text', h='1.3in')}
+  {tile(logo('mbc_full', h='1.1in'), bg='#FFFFFF', label='Glove', h='1.3in')}
+  {tile(logo('mbc_reverse', h='1.1in', extra='display:block;margin:0 auto;'), bg='#000000', label='Glove', h='1.3in', border=False)}
+  {tile(logo('mbc_glove', h='1.1in'), bg='#FFFFFF', label='Glove No Text', h='1.3in')}
 </div>
 """, toc="Competitive Travel Primary Logos")
 
@@ -394,21 +394,21 @@ page(f"""
 {chips('Lawrence Red', 'Lawrence Black', 'Dugout Grey', 'Storm Pink', 'Lawrence White')}
 <h2>Lawrence Storm</h2>
 <div class="grid3">
-  {tile(logo('storm_script_red', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Red', h='1.2in')}
-  {tile(logo('storm_script_black', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Black', h='1.2in')}
-  {tile(logo('storm_script_pink', w='88%'), bg='#FFFFFF', label='Storm Script', sub='Storm Pink', h='1.2in')}
+  {tile(logo('storm_script_red', w='88%'), bg='#FFFFFF', label='Storm Script', h='1.2in')}
+  {tile(logo('storm_script_black', w='88%'), bg='#FFFFFF', label='Storm Script', h='1.2in')}
+  {tile(logo('storm_script_pink', w='88%'), bg='#FFFFFF', label='Storm Script', h='1.2in')}
 </div>
 <h2>Lawrence Thunder</h2>
 <div class="grid3">
-  {tile(logo('thunder_wm2', w='92%'), bg='#FFFFFF', label='Wordmark', sub='Grey shadow', h='1.2in')}
-  {tile(logo('thunder_wm5_c', w='92%'), bg='#000000', border=False, label='Wordmark', sub='Black field', h='1.2in')}
-  {tile(logo('thunder_wm9_c', w='92%'), bg='#FF0000', border=False, label='Wordmark', sub='Red field', h='1.2in')}
+  {tile(logo('thunder_wm2', w='92%'), bg='#FFFFFF', label='Wordmark', h='1.2in')}
+  {tile(logo('thunder_wm5_c', w='92%'), bg='#000000', border=False, label='Wordmark', h='1.2in')}
+  {tile(logo('thunder_wm9_c', w='92%'), bg='#FF0000', border=False, label='Wordmark', h='1.2in')}
 </div>
 <h2>Mercer Baseball Club</h2>
 <div class="grid3">
-  {tile(logo('mbc_lg_r', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Red', h='1.2in')}
-  {tile(logo('mbc_lg_k', w='92%'), bg='#FFFFFF', label='Letters and Glove', sub='Black', h='1.2in')}
-  {tile(logo('mbc_lg_w', w='92%'), bg='#000000', label='Letters and Glove', sub='White', h='1.2in', border=False)}
+  {tile(logo('mbc_lg_r', w='92%'), bg='#FFFFFF', label='Letters and Glove', h='1.2in')}
+  {tile(logo('mbc_lg_k', w='92%'), bg='#FFFFFF', label='Letters and Glove', h='1.2in')}
+  {tile(logo('mbc_lg_w', w='92%'), bg='#000000', label='Letters and Glove', h='1.2in', border=False)}
 </div>
 """, toc="Competitive Travel Secondary Logos")
 
@@ -429,8 +429,8 @@ page(f"""
 <div class="grid4">
   {tile(logo('flag_mbc', h='1.0in'), bg=NAVY, label='Flag', h='1.1in', border=False)}
   {tile(logo('flag_mbc_outline', h='1.0in'), bg='#FFFFFF', label='Flag', sub='Outline', h='1.1in')}
-  {tile(logo('wave_blue', h='1.0in'), bg=NAVY, label='Wave', sub='Blue', h='1.1in', border=False)}
-  {tile(logo('wave_pink', h='1.0in'), bg=NAVY, label='Wave', sub='Pink', h='1.1in', border=False)}
+  {tile(logo('wave_blue', h='1.0in'), bg=NAVY, label='Wave', h='1.1in', border=False)}
+  {tile(logo('wave_pink', h='1.0in'), bg=NAVY, label='Wave', h='1.1in', border=False)}
 </div>
 """, toc="Competitive Travel Special Edition Logos")
 
@@ -438,15 +438,15 @@ page(f"""
 page(f"""
 {head('Logos', 'Competitive Travel Uniforms', 'How the team logos are used on competitive travel uniforms and caps. Each uniform is shown front and back.')}
 <div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
-  {uni('tu_storm', 'Lawrence Storm', '')}
-  {uni('tu_thunder', 'Lawrence Thunder', '')}
-  {uni('tu_mbc', 'Mercer Baseball Club', '')}
-  {uni('tu_beach', 'Thunder Beach', 'Special Edition')}
+  {uni('tu_storm', '', '', h='2.0in')}
+  {uni('tu_thunder', '', '', h='2.0in')}
+  {uni('tu_mbc', '', '', h='2.0in')}
+  {uni('tu_beach', '', '', h='2.0in')}
 </div>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in;margin-top:.1in;align-items:start">
   <div>
     <h2 style="margin-top:0">Cap</h2>
-    {uni('tu_hat', 'Mercer Baseball Club Cap', 'Front and back')}
+    {uni('tu_hat', '', '', h='1.75in')}
   </div>
   <div>
     <h2 style="margin-top:0">Placement and Size</h2>
@@ -471,9 +471,9 @@ page(f"""
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
 <h2>World-Famous</h2>
 <div class="grid3">
-  {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='White on red', h='2.0in')}
-  {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='White on black', h='2.0in')}
-  {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', label='World-Famous', sub='Black', h='2.0in')}
+  {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
+  {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
+  {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
 </div>
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
@@ -968,7 +968,8 @@ ORDER = [
     "Snack Shack Primary Logos",
     "Placement, Size, and Clear Space", "Content Standards for Our Marks",
     "Softball Before Baseball", "Logo Misuse",
-    "Fonts", "Logo Fonts", "Color Contrast", "Web and Email Color System", "Emoji Reference",
+    "Fonts", "Logo Fonts", "Color Contrast", "Photography", "Web and Email Color System",
+    "Social Media Graphics", "Emoji Reference",
 ]
 _titled = {pg[4]: pg for pg in pages if pg[4]}
 assert all(t in _titled for t in ORDER), [t for t in ORDER if t not in _titled]

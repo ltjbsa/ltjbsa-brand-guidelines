@@ -30,7 +30,7 @@ Last updated: November 30, 2026 (Little League and Competitive Travel Uniforms p
 
 ## Page Order (27 pages)
 
-Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
+Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. Tile captions carry no color or field subtext ("Black field", "Red", "White on red", and so on were removed November 30, 2026); the Logo Suite's travel subtext reads Bolt, Thunderman, and Glove. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
 1. Cover
 2. About this guide and Contents (includes "LTJBSA Programs")
@@ -43,7 +43,7 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark red, black, red with white outline, white; Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
 10. Lawrence Little League Uniforms (added November 30, 2026; see Uniforms below)
 11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
-12. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
+12. Competitive Travel Primary Logos. Labels (Paul, November 30, 2026): Storm "Bolt", "Bolt" (black field), "Bolt No Text"; Thunder "Thunderman", "Thunderman" (black field), "Thunderman No Text"; MBC "Glove", "Glove" (black field), "Glove No Text".
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
 14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
@@ -55,10 +55,10 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 21. Fonts (headlines, body, web and email sizes)
 22. Logo Fonts (grouped by brand)
 23. Color Contrast
-24. Web and Email Color System
-25. Emoji Reference
-26. Photography
-27. Social Media Graphics
+24. Photography
+25. Web and Email Color System
+26. Social Media Graphics
+27. Emoji Reference
 
 Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Competitive Travel Marks, all rules lists on logo pages, and the approved-background rule (the Approved Backgrounds rows, the misuse example, and the checklist line; the misuse example is now "Don't add an outline"). "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 
@@ -143,7 +143,7 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 - **Cap:** Mercer Baseball Club cap, front and back views only (no side views), from the Richardson `CUSTOM ULTRA ON-FIELD TECH PACK` proof: black, red eyelets and button, glove logo front, US flag back.
 - **Cleanup:** the ProLook back views had the design tool's selection handles (close, rotate, move, resize) on them. These were removed by mirroring the matching patch from the other side of the jersey, and the Thunder back's "A" was rebuilt from its own left half. The images are in `src/build/uniforms/` (`tu_*.png`).
 - **Placement and Size table:** jersey sizes from the Thunder Beach mockup (team logo upper front 6 in, front number lower left 4 in, sleeve logos 3 in, player name upper back 2 in, back number center back 8 in); cap sizes from the Richardson proof (front 3D embroidery 2.36 x 2.36 in, back flag flat embroidery 1.41 x 0.89 in). The ProLook mockups had no size data.
-- **No rules text** on this page; Paul gave none for travel uniforms.
+- **No rules text and no captions** on this page; Paul gave no rules for travel uniforms and asked for the team-name captions to be removed (November 30, 2026).
 
 ## Logo Source Map
 

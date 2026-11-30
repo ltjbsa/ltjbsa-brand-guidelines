@@ -28,35 +28,34 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 - Snack Shack logos may be recolored. The guide does not say so, and it has no "never recolor" rule for them.
 - Bahnschrift is not used anywhere.
 
-## Page Order (25 pages)
+## Page Order (24 pages)
 
-Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Under each group of logos is a "Colors" strip of the palette colors in that logo. The Contents list is generated from the page titles.
+Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Under each group of logos is a "Colors" strip of the palette colors in that logo. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
 1. Cover
 2. About this guide and Contents (includes "LTJBSA Programs")
 3. Who We Are
-4. Logo Suite: LTJBSA (alone on its row); Lawrence Little League (Main, Est. 1952 red, Script on red field); Competitive Travel (main logos only); Snack Shack
-5. LTJBSA Primary Logos (the Lawrence L; Approved Backgrounds)
-6. LTJBSA Special Edition Logos (LTJBSA Flag)
-7. Lawrence Little League Primary Logos (main; Approved Backgrounds for the Main Logo)
-8. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Script red field, Script black, All-Stars Script; Tee Ball)
-9. Competitive Travel Primary Logos (Storm main; Thunder main and black field; MBC main and black field)
-10. Competitive Travel Secondary Logos (Storm no text, Storm Script red, black, Storm Pink; Thunder no text, no text black field, Wordmark grey shadow, black field, red field; MBC glove, Letters and Glove red, black, white)
-11. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
-12. Snack Shack Primary Logos (World-Famous white on red, white on black, black)
-13. Snack Shack Secondary Logos (Word Logo)
+4. Brand Colors
+5. Logo Suite: LTJBSA (alone on its row); Lawrence Little League (Main, Est. 1952 red, Script on red field); Competitive Travel (main logos only); Snack Shack
+6. LTJBSA Primary Logos (the Lawrence L; Approved Backgrounds)
+7. LTJBSA Special Edition Logos (LTJBSA Flag)
+8. Lawrence Little League Primary Logos (main; Approved Backgrounds for the Main Logo)
+9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Script red field, Script black, All-Stars Script; Tee Ball)
+10. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
+11. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
+12. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
+13. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
 14. Placement, Size, and Clear Space
-15. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
-16. Content Standards for Our Marks
-17. Photography
-18. Social Media Graphics
-19. Brand Colors
-20. Color Contrast
-21. Web and Email Color System
-22. Fonts (headlines, body, web and email sizes)
-23. Logo Fonts (grouped by brand)
+15. Content Standards for Our Marks
+16. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+17. Fonts (headlines, body, web and email sizes)
+18. Logo Fonts (grouped by brand)
+19. Color Contrast
+20. Web and Email Color System
+21. Emoji Reference
+22. Photography
+23. Social Media Graphics
 24. Softball Before Baseball
-25. Emoji Reference
 
 Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Little League Marks, Using Competitive Travel Marks, and all rules lists on logo pages. "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 
@@ -114,12 +113,12 @@ Notes:
 
 Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy, Varsity Team) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
 
-## Special Edition Logos (pages 6 and 11)
+## Special Edition Logos (pages 7 and 12)
 
 **Intro line on both pages:** Special Edition logos need LTJBSA approval and are for a themed tournament or special event, one time only.
 
-- **LTJBSA (page 6):** LTJBSA Flag (Lawrence L Logo.ai artboard 21).
-- **Competitive Travel (page 11):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
+- **LTJBSA (page 7):** LTJBSA Flag (Lawrence L Logo.ai artboard 21).
+- **Competitive Travel (page 12):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
 - No color strip: Special Edition logos keep their own colors.
 
 **Display:** logos with a white outline sit on navy #0A2340, a display color only and not in the palette.
@@ -137,9 +136,9 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
 | Est. 1952 red / white / black | LLL 1952 Logo.ai | 1 / 2 / 3 |
 | Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
-| Thunder reverse main / reverse alternate | LT Thumderman.ai | 10 / 8 |
+| Thunder main on black field / no text on black field (not in the guide) | LT Thumderman.ai | 10 / 8 |
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
-| Storm main / alternate | Storm Bolt Logo.ai | 21 / 1 |
+| Storm main / no text / main on black field | Storm Bolt Logo.ai | 21 / 1 / 8 (STORM_Icon_Word_Reverse_BWGR) |
 | Storm Pink main / alternate | Storm Bolt Logo.ai | 22 / 10 |
 | Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3, as supplied (#FF0099 renders as Storm Pink #FF1493) |
 | MBC main / glove / reverse | MBC Logo Main.ai | 45 / 25 / 40 |

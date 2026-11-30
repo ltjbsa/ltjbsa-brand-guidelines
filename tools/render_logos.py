@@ -73,6 +73,7 @@ JOBS = [
     ("snack_wf_black", "Snack Shack Logo.ai", 6, {}),
     ("storm_main", "Storm Bolt Logo.ai", 21, {}),
     ("storm_alt", "Storm Bolt Logo.ai", 1, {}),
+    ("storm_reverse", "Storm Bolt Logo.ai", 8, {}),
     ("storm_pink_main", "Storm Bolt Logo.ai", 22, {}),
     ("storm_pink_alt", "Storm Bolt Logo.ai", 10, {}),
     ("storm_script_red", "Storm-Script.ai", 2, {}),

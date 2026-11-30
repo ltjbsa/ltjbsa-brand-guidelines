@@ -89,6 +89,7 @@
     "04-Storm": {
       "storm_main": "Storm_Main",
       "storm_alt": "Storm_Alternate",
+      "storm_reverse": "Storm_Main_Reverse",
       "storm_script_red": "Storm_Script_Red",
       "storm_script_black": "Storm_Script_Black",
       "storm_script_pink": "Storm_Script_Storm-Pink"

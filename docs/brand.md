@@ -8,7 +8,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 
 | Deliverable | Description |
 |---|---|
-| `LTJBSA_Brand_Guidelines.pdf` | The 25-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `LTJBSA_Brand_Guidelines.pdf` | The 26-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
 | `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
 | This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
 | `docs/brand.md` | This file. |
@@ -28,7 +28,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 - Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026).
 - Bahnschrift is not used anywhere.
 
-## Page Order (25 pages)
+## Page Order (26 pages)
 
 Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
@@ -40,23 +40,24 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 6. LTJBSA Primary Logos (the Lawrence L)
 7. LTJBSA Special Edition Logos (LTJBSA Flag)
 8. Lawrence Little League Primary Logos (main logo)
-9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Script red field, Script black, All-Stars Script; Tee Ball)
-10. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
-11. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
-12. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
-13. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
-14. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
-15. Placement, Size, and Clear Space
-16. Content Standards for Our Marks
-17. Softball Before Baseball
-18. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
-19. Fonts (headlines, body, web and email sizes)
-20. Logo Fonts (grouped by brand)
-21. Color Contrast
-22. Web and Email Color System
-23. Emoji Reference
-24. Photography
-25. Social Media Graphics
+9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark red, black, red with white outline, white; Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
+10. Lawrence Little League Uniforms (added November 30, 2026; see Uniforms below)
+11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
+12. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
+13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
+14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
+15. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
+16. Placement, Size, and Clear Space
+17. Content Standards for Our Marks
+18. Softball Before Baseball
+19. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+20. Fonts (headlines, body, web and email sizes)
+21. Logo Fonts (grouped by brand)
+22. Color Contrast
+23. Web and Email Color System
+24. Emoji Reference
+25. Photography
+26. Social Media Graphics
 
 Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Competitive Travel Marks, all rules lists on logo pages, and the approved-background rule (the Approved Backgrounds rows, the misuse example, and the checklist line; the misuse example is now "Don't add an outline"). "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 
@@ -115,16 +116,22 @@ There is no approved-background rule. Paul removed it from the guide on November
 
 Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy, Varsity Team) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
 
-## Special Edition Logos (pages 7 and 12)
+## Special Edition Logos (pages 7 and 14)
 
 **Intro line on both pages:** Special Edition logos need LTJBSA approval and are for a themed tournament or special event, one time only.
 
 - **LTJBSA (page 7):** LTJBSA Flag (Lawrence L Logo.ai artboard 21).
-- **Competitive Travel (page 12):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
+- **Competitive Travel (page 14):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
 
 **Display:** logos with a white outline sit on navy #0A2340, a display color only and not in the palette.
 
 **Still open:** the Thunder and LTJBSA Flag outline versions don't exist in the files yet. Paul is to create the artboards, and then they get added.
+
+## Lawrence Little League Uniforms (page 10)
+
+- **Paul's rules on the page:** uniforms are two colors, in any colors; every uniform has the LLL Circle Patch on the left sleeve; a sponsor name may appear on the back.
+- **Examples:** front and back mockups from Alleson (the vendor), taken from two PDFs Paul supplied on November 30, 2026 (`2025 LLB Minors AAA-2` and `City Connect Jersey`). The images are in `src/build/uniforms/`. Shown: Scarlet and White (Chick-fil-A Lawrenceville on the back), Electric Green and Navy (Pickup Power Washing logo on the back), Royal and Vintage White (Children's Hospital of Philadelphia logo on the back), Charcoal and Electric Blue (Kampus Klothes on the back), and the Lawrence City Connect jersey (red, white, and ice; script front, player name on the back). The Gorecki Construction logo is on the right sleeve of the four standard mockups.
+- **Duplicates skipped:** the AAA-2 PDF has seven pages but five colorways; pages 1 and 4 (Scarlet), 2 and 5 (Green), and 3 and 7 (Royal) repeat. Page 4 was used for Scarlet because it shows a sponsor name on the back.
 
 ## Logo Source Map
 
@@ -136,6 +143,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Little League main | LLL Circle Patch.ai | 1 |
 | Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
 | Est. 1952 red / white / black | LLL 1952 Logo.ai | 1 / 2 / 3 |
+| LAWRENCE Wordmark: red (black outline) / black (red outline) / red (white outline) / white (red outline) | LLL LAWRENCE Wordmark.ai | 7 / 6 / 9 / 10. Artboards 1 to 5 use off-brand #FF3333 and #231F20; artboards 8 and 11 run past their artboard edges. None of those are used. |
 | Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
 | Thunder main on black field / no text on black field (not in the guide) | LT Thumderman.ai | 10 / 8 |
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
@@ -147,7 +155,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
 
-Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo (no longer in the guide), the softball and baseball wordmarks, and the We Are graphic.
+Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide), the official Little League logo (no longer in the guide), the softball and baseball wordmarks, and the We Are graphic.
 
 ## Illustrator Color Swaps (summary)
 

@@ -6,7 +6,7 @@ If you are a designer working with us, start with the guide:
 
 ### 📘 [LTJBSA_Brand_Guidelines.pdf](LTJBSA_Brand_Guidelines.pdf)
 
-It is 25 pages and covers which logo to use where, clear space and sizing, misuse, colors (hex, RGB, and CMYK), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
+It is 26 pages and covers which logo to use where, clear space and sizing, misuse, colors (hex, RGB, and CMYK), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
 
 ---
 
@@ -17,7 +17,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | Folder | What's in it |
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
-| [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, script alternates, the Est. 1952 logos, Tee Ball, and the official Little League program logo |
+| [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, the Est. 1952 logos, the LAWRENCE wordmark, the script logos, Tee Ball (no longer in the guide), and the official Little League program logo |
 | [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm main and alternate logos and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder main and alternate logos, reverse versions, and three Thunder Wordmarks |
@@ -29,12 +29,12 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 
 ## The Rules That Matter Most
 
-1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 18.
+1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 19.
 2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them.**
 3. **Softball comes before baseball,** in every list, headline, and graphic.
 4. **Special Edition logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
-5. **Little League marks follow Little League's rules** (page 10).
-6. **Content standards** (page 16): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
+5. **Little League marks follow Little League's rules** (page 11).
+6. **Content standards** (page 17): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
 7. **Write the name exactly:** Lawrence Township Junior Baseball Softball Association. Never use an ampersand or "and" between Baseball and Softball. The short form is LTJBSA.
 
 ## Colors
@@ -73,7 +73,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 20). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 21). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 

@@ -262,7 +262,7 @@ page(f"""
 """, toc="Lawrence Little League Primary Logos")
 
 page(f"""
-{head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, script, and Tee Ball versions of the Lawrence Little League logo.')}
+{head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, wordmark, and script versions of the Lawrence Little League logo.')}
 {chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Est. 1952</h2>
 <div class="grid3">
@@ -270,17 +270,44 @@ page(f"""
   {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', h='1.45in')}
   {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.45in', border=False)}
 </div>
+<h2>Wordmark</h2>
+<div class="grid4">
+  {tile(logo('ll_wm_red', w='92%'), bg='#FFFFFF', label='Red', h='1.0in')}
+  {tile(logo('ll_wm_black', w='92%'), bg='#FFFFFF', label='Black', h='1.0in')}
+  {tile(logo('ll_wm_red_w', w='92%'), bg='#000000', label='Red', sub='White outline', h='1.0in', border=False)}
+  {tile(logo('ll_wm_white', w='92%'), bg='#000000', label='White', h='1.0in', border=False)}
+</div>
 <h2>Script</h2>
 <div class="grid3">
   {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', sub='Red field', h='1.3in', border=False)}
   {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', sub='Black', h='1.3in')}
   {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', sub='Black', h='1.3in')}
 </div>
-<h2>Tee Ball</h2>
-<div class="grid3">
-  {tile(logo('teeball', h='1.2in'), bg='#FFFFFF', label='Tee Ball', h='1.35in')}
-</div>
 """, toc="Lawrence Little League Secondary Logos")
+
+# ================= LL UNIFORMS =================
+def uni(img, label, sub):
+    return tile(f'<img src="uniforms/{img}.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label=label, sub=sub, h='1.75in')
+
+
+page(f"""
+{head('Logos', 'Lawrence Little League Uniforms', 'How the Lawrence wordmark is used on Little League uniforms. Each uniform is shown front and back.')}
+<ul>
+  <li><b>Colors:</b> uniforms are two colors, and they may be any colors.</li>
+  <li><b>Sleeve patch:</b> every uniform has the Lawrence Little League Circle Patch on the left sleeve.</li>
+  <li><b>Sponsor:</b> a sponsor name may appear on the back.</li>
+</ul>
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
+  {uni('uni_scarlet', 'Scarlet and White', '')}
+  {uni('uni_green', 'Electric Green and Navy', '')}
+  {uni('uni_royal', 'Royal and Vintage White', '')}
+  {uni('uni_charcoal', 'Charcoal and Electric Blue', '')}
+</div>
+<h2>Lawrence City Connect</h2>
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
+  {uni('uni_city', 'Lawrence City Connect', 'Red, white, and ice')}
+</div>
+""", toc="Lawrence Little League Uniforms")
 
 # ================= LL MARKS =================
 page(f"""
@@ -887,6 +914,7 @@ ORDER = [
     "Who We Are", "Brand Colors", "Logo Suite",
     "LTJBSA Primary Logos", "LTJBSA Special Edition Logos",
     "Lawrence Little League Primary Logos", "Lawrence Little League Secondary Logos",
+    "Lawrence Little League Uniforms",
     "Using Little League Marks",
     "Competitive Travel Primary Logos", "Competitive Travel Secondary Logos",
     "Competitive Travel Special Edition Logos", "Snack Shack Primary Logos",

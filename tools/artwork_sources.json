@@ -15,6 +15,10 @@
       "repo": "03-LLL/LLL 1952 Logo.ai"
     },
     {
+      "drive": "03 LLL/Logos & Icons/LLL LAWRENCE Wordmark/LLL LAWRENCE Wordmark.ai",
+      "repo": "03-LLL/LLL LAWRENCE Wordmark.ai"
+    },
+    {
       "drive": "03 LLL/Logos & Icons/LLL Circle Patch/LLL Circle Patch.ai",
       "repo": "03-LLL/LLL Circle Patch.ai"
     },
@@ -73,6 +77,10 @@
       "lllscript": "LLL_Script_Red-Field",
       "script_thin": "LLL_Script_Black",
       "script_allstars": "LLL_Script_All-Stars_Black",
+      "ll_wm_red": "LLL_Wordmark_Red",
+      "ll_wm_black": "LLL_Wordmark_Black",
+      "ll_wm_red_w": "LLL_Wordmark_Red-White-Outline",
+      "ll_wm_white": "LLL_Wordmark_White",
       "ll52_red": "LLL_Est-1952_Red",
       "ll52_black": "LLL_Est-1952_Black",
       "ll52_white": "LLL_Est-1952_White",

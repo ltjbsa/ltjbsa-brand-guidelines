@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 12:50 ET (full sync run; guide at 27 pages)
+Last updated: November 30, 2026, 13:05 ET (Storm-Script and font cleanup done; Snack Shack still pending; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -49,9 +49,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. Rechecked in the November 30 sync: still unfixed (Word Logo renders in Myriad; both off-brand colors present). |
-| 2 | Storm-Script.ai artboard 3 is #FF0099 in the file. | Paul | Run the color-swap JSX. The guide already shows Storm Pink #FF1493. |
-| 3 | Duplicate fonts in `00 Brand Guidelines\fonts`. | Paul | Run `powershell -ExecutionPolicy Bypass -File "G:\Shared drives\Branding and Artwork\00 Brand Guidelines\fonts\_dup\Move-Duplicates.ps1"`. It moves 35 files into `_dup`. |
+| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. Rechecked November 30 at 1:00 PM ET after Paul said he had fixed it: the Drive file is unchanged since November 29 at 5:10 PM (same size, 1,011,699 bytes, and modified time). Likely not saved, saved elsewhere, or still uploading in Google Drive. |
 | 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
 | 5 | Rules text for the Competitive Travel Uniforms page. | Paul to decide | Recommended: none. Not yet answered. |
 | 6 | Thunder and LTJBSA Flag outline artboards. | Paul | Not created yet. The MBC Flag outline has since been removed from the guide, so ask whether these are still wanted. |
@@ -76,6 +74,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Follow-up (November 30, Paul): clear space is 20% of logo width (not 15%), never under 16 px or 0.125 in; the demo shows 18 px on a 90 px logo. The Lawrence L, Circle Patch, and travel No Text logos may be printed as a solid single-color version in one brand color, the only exception to never recolor. Embroidery is not limited to those three; the table keeps embroidery sizes for every logo.
 - One-color ink (November 30, Paul chose 1-b): keep "one brand color," meaning any of the 13 palette colors.
 - Full sync (November 30, 12:50 ET): all 16 masters staged from the drive. Fifteen matched the repo. Snack Shack Logo.ai differed but is still the unfixed version, so the repo copy was kept (open item 1). Every logo re-rendered with `--rebuild`; no designer PNG changed, and `logos/` matches the `logo_exports` list exactly (nothing missing, nothing extra). `docs/color-check.md` unchanged.
+- Recheck (November 30, 1:00 PM ET): Storm-Script.ai fixed on the Drive (artboard 3 is now #FF1493) and synced; renders unchanged. Font cleanup done: `00 Brand Guidelines\fonts\_dup` holds 35 files (23 in `top-level`, 12 in `licensed`). Snack Shack Logo.ai still unchanged on the Drive (open item 1). Open items 2 (Storm-Script) and 3 (fonts) closed; later items keep their numbers.
 
 ## What Exists
 
@@ -235,7 +234,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
 | Bolt / Bolt No Text / Bolt on black | Storm Bolt Logo.ai | 21 / 1 / 8 (STORM_Icon_Word_Reverse_BWGR) |
 | Storm Pink main / no text | Storm Bolt Logo.ai | 22 / 10 |
-| Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3, as supplied (#FF0099 renders as Storm Pink #FF1493) |
+| Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3 (artboard 3 fixed to #FF1493 on November 30, 2026) |
 | Glove (main) / Glove No Text / Glove on black | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
@@ -257,7 +256,7 @@ The full list is in `docs/LTJBSA_Illustrator_Color_Swaps.pdf`. What is still ope
 
 Other changes:
 - **LLL 1952 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black. (done)
-- **Storm-Script.ai:** delete the stray teal line.
+- **Storm-Script.ai:** delete the stray teal line; change artboard 3 to Storm Pink. (done November 30, 2026)
 - **Snack Shack Logo.ai:** add a black World-Famous artboard (done: artboards 5 and 6).
 
 The guide's images were already recolored to these values, so they show the target colors before Paul updates his files.

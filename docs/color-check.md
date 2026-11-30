@@ -41,9 +41,7 @@ All brand colors.
 
 ## Storm-Script.ai
 
-| Change from | Change to | Artboards |
-|---|---|---|
-| #FF0099 | Storm Pink #FF1493 | 3 |
+All brand colors.
 
 ## LT Flag Hat.ai
 

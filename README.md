@@ -39,21 +39,21 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 
 ## Colors
 
-| | Name | Hex | RGB | CMYK |
-|---|---|---|---|---|
-| Core | Lawrence Red | `#FF0000` | 255, 0, 0 | 0, 100, 100, 0 |
-| Core | Lawrence White | `#FFFFFF` | 255, 255, 255 | 0, 0, 0, 0 |
-| Core | Lawrence Black | `#000000` | 0, 0, 0 | 0, 0, 0, 100 |
-| Neutral | Charcoal | `#333333` | 51, 51, 51 | 0, 0, 0, 80 |
-| Neutral | Dugout Grey | `#CCCCCC` | 204, 204, 204 | 0, 0, 0, 20 |
-| Neutral | LTJBSA Grey | `#B2B3B2` | 178, 179, 178 | 31, 24, 25, 0 |
-| Neutral | Aluminum Grey | `#F4F6F8` | 244, 246, 248 | 2, 1, 0, 3 |
-| Accent | Light Blue | `#66CCFF` | 102, 204, 255 | 60, 20, 0, 0 |
-| Accent | Light Purple | `#898293` | 137, 130, 147 | 7, 12, 0, 42 |
-| Accent | Softball Yellow | `#EAE71C` | 234, 231, 28 | 0, 1, 88, 8 |
-| Accent | Ewing Blue | `#2B3073` | 43, 48, 115 | 63, 58, 0, 55 |
-| Accent | Carroll Green | `#2F4A53` | 47, 74, 83 | 43, 11, 0, 67 |
-| Accent | Storm Pink | `#FF1493` | 255, 20, 147 | 0, 92, 42, 0 |
+| | Name | Hex | RGB | CMYK | Pantone |
+|---|---|---|---|---|---|
+| Core | Lawrence Red | `#FF0000` | 255, 0, 0 | 0, 100, 100, 0 | Warm Red C |
+| Core | Lawrence White | `#FFFFFF` | 255, 255, 255 | 0, 0, 0, 0 | No ink |
+| Core | Lawrence Black | `#000000` | 0, 0, 0 | 0, 0, 0, 100 | Black 6 C |
+| Neutral | Charcoal | `#333333` | 51, 51, 51 | 0, 0, 0, 80 | Black 7 C |
+| Neutral | Dugout Grey | `#CCCCCC` | 204, 204, 204 | 0, 0, 0, 20 | Cool Gray 3 C |
+| Neutral | LTJBSA Grey | `#B2B3B2` | 178, 179, 178 | 31, 24, 25, 0 | Cool Gray 5 C |
+| Neutral | Aluminum Grey | `#F4F6F8` | 244, 246, 248 | 2, 1, 0, 3 | None (print white) |
+| Accent | Light Blue | `#66CCFF` | 102, 204, 255 | 60, 20, 0, 0 | 297 C |
+| Accent | Light Purple | `#898293` | 137, 130, 147 | 7, 12, 0, 42 | 7653 C |
+| Accent | Softball Yellow | `#EAE71C` | 234, 231, 28 | 0, 1, 88, 8 | 395 C |
+| Accent | Ewing Blue | `#2B3073` | 43, 48, 115 | 63, 58, 0, 55 | 288 C |
+| Accent | Carroll Green | `#2F4A53` | 47, 74, 83 | 43, 11, 0, 67 | 7477 C |
+| Accent | Storm Pink | `#FF1493` | 255, 20, 147 | 0, 92, 42, 0 | 212 C |
 
 - **Red, White, and Black carry the brand.** The neutrals and accents support them.
 - **Lawrence Red is a mark color, not a text color.** It is only 4.00:1 against white, so use it for rules, stripes, edges, and logos, not for body text. The Color Contrast page (26) shows which text works on each color.
@@ -63,6 +63,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
   - LTJBSA Grey appears only in the Lawrence L ribbon.
   - Aluminum Grey is the light logo background.
 - **CMYK:** the values for Red, Black, Dugout Grey, and LTJBSA Grey come from our source files. White is no ink. The other CMYK values are standard conversions, so proof before a big print run.
+- **Pantone:** coated (C) matches, chosen by eye against the screen colors. Confirm with your vendor against a physical Pantone guide or a printed sample before a large order.
 
 ## Fonts
 

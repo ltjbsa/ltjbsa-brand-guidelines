@@ -88,7 +88,7 @@
     },
     "04-Storm": {
       "storm_main": "Storm_Main",
-      "storm_alt": "Storm_Alternate",
+      "storm_alt": "Storm_No-Text",
       "storm_reverse": "Storm_Main_Reverse",
       "storm_script_red": "Storm_Script_Red",
       "storm_script_black": "Storm_Script_Black",
@@ -96,9 +96,9 @@
     },
     "05-Thunder": {
       "thunder_main_l": "Thunder_Main",
-      "thunder_alt_l": "Thunder_Alternate",
+      "thunder_alt_l": "Thunder_No-Text",
       "thunder_main": "Thunder_Main_Reverse",
-      "thunder_alt": "Thunder_Alternate_Reverse",
+      "thunder_alt": "Thunder_No-Text_Reverse",
       "thunder_wm2": "Thunder_Wordmark_Grey-Shadow",
       "thunder_wm5_c": "Thunder_Wordmark_Black-Field",
       "thunder_wm9_c": "Thunder_Wordmark_Red-Field"
@@ -119,7 +119,7 @@
       "beach_main": "Thunder_Beach_Main",
       "beach_script": "Thunder_Beach_Script",
       "storm_pink_main": "Storm_Pink_Main",
-      "storm_pink_alt": "Storm_Pink_Alternate",
+      "storm_pink_alt": "Storm_Pink_No-Text",
       "wave_blue": "MBC_Wave_Blue",
       "wave_pink": "MBC_Wave_Pink"
     },

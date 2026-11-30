@@ -62,21 +62,21 @@ Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and F
 
 ## Brand Palette
 
-| Group | Name | Hex | CMYK |
-|---|---|---|---|
-| Core | Lawrence Red | #FF0000 | 0, 100, 100, 0 |
-| Core | Lawrence White | #FFFFFF | 0, 0, 0, 0 |
-| Core | Lawrence Black | #000000 | 0, 0, 0, 100 |
-| Neutral | Charcoal | #333333 | 0, 0, 0, 80 |
-| Neutral | Dugout Grey | #CCCCCC | 0, 0, 0, 20 |
-| Neutral | LTJBSA Grey | #B2B3B2 | 31, 24, 25, 0 |
-| Neutral | Aluminum Grey | #F4F6F8 | 2, 1, 0, 3 |
-| Accent | Light Blue | #66CCFF | 60, 20, 0, 0 |
-| Accent | Light Purple | #898293 | 7, 12, 0, 42 |
-| Accent | Softball Yellow | #EAE71C | 0, 1, 88, 8 |
-| Accent | Ewing Blue | #2B3073 | 63, 58, 0, 55 |
-| Accent | Carroll Green | #2F4A53 | 43, 11, 0, 67 |
-| Accent | Storm Pink | #FF1493 | 0, 92, 42, 0 |
+| Group | Name | Hex | CMYK | Pantone |
+|---|---|---|---|---|
+| Core | Lawrence Red | #FF0000 | 0, 100, 100, 0 | Warm Red C |
+| Core | Lawrence White | #FFFFFF | 0, 0, 0, 0 | No ink |
+| Core | Lawrence Black | #000000 | 0, 0, 0, 100 | Black 6 C |
+| Neutral | Charcoal | #333333 | 0, 0, 0, 80 | Black 7 C |
+| Neutral | Dugout Grey | #CCCCCC | 0, 0, 0, 20 | Cool Gray 3 C |
+| Neutral | LTJBSA Grey | #B2B3B2 | 31, 24, 25, 0 | Cool Gray 5 C |
+| Neutral | Aluminum Grey | #F4F6F8 | 2, 1, 0, 3 | None (print white) |
+| Accent | Light Blue | #66CCFF | 60, 20, 0, 0 | 297 C |
+| Accent | Light Purple | #898293 | 7, 12, 0, 42 | 7653 C |
+| Accent | Softball Yellow | #EAE71C | 0, 1, 88, 8 | 395 C |
+| Accent | Ewing Blue | #2B3073 | 63, 58, 0, 55 | 288 C |
+| Accent | Carroll Green | #2F4A53 | 43, 11, 0, 67 | 7477 C |
+| Accent | Storm Pink | #FF1493 | 0, 92, 42, 0 | 212 C |
 
 Notes:
 - The CMYK values for Red, Black, and Dugout Grey come from the original Thunder guide, and LTJBSA Grey's comes from the LTJBSA logo file. White is no ink. All other CMYK values are standard conversions.
@@ -84,6 +84,9 @@ Notes:
 - **Dugout Grey #CCCCCC** is the grey inside the Thunder, Storm, and Little League ring logos.
 - **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
 - **Aluminum Grey #F4F6F8** is a light background color. In web and email it is the `--surface` token.
+- **Pantone:** coated matches approved by Paul on November 29, 2026. Red is Warm Red C (he chose it over Bright Red C, the closest match, and 485 C). Dugout Grey is Cool Gray 3 C (over Cool Gray 2 C). The rest were the closest non-metallic match by CIEDE2000, measured against Pantone's published sRGB values.
+- **Minimum print width (Placement page):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in. Embroidery 2 in, or 2.5 in for the Little League main logo and Est. 1952.
+- **Designer file names:** the no-text logos are `Storm_No-Text`, `Thunder_No-Text`, `Thunder_No-Text_Reverse`, and `Storm_Pink_No-Text` (renamed from "Alternate" on November 29, 2026).
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
 

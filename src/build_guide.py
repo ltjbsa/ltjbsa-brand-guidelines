@@ -409,39 +409,65 @@ page(f"""
 
 
 
+# Pantone (coated) matches, approved by Paul on November 29, 2026.
+PMS = {
+    "#FF0000": "Warm Red C", "#FFFFFF": "No ink", "#000000": "Black 6 C",
+    "#333333": "Black 7 C", "#CCCCCC": "Cool Gray 3 C", "#B2B3B2": "Cool Gray 5 C",
+    "#F4F6F8": "None (print white)", "#66CCFF": "297 C", "#898293": "7653 C",
+    "#EAE71C": "395 C", "#2B3073": "288 C", "#2F4A53": "7477 C", "#FF1493": "212 C",
+}
+
+
 def sw(name, hx, grp):
     r, g, b = rgb(hx)
     ic = ink(hx)
     bd = "border:1px solid #D9DEE4;" if hx.upper() in ("#FFFFFF",) else ""
-    cm = f'<span style="display:block">CMYK {cmyk(hx)}</span>'
+    cm = f'<span style="display:block">CMYK {cmyk(hx)}</span><span style="display:block">Pantone {PMS[hx.upper()]}</span>'
     return f"""<div class="sw"><div class="swc" style="background:{hx};color:{ic};{bd}"><span>{name}</span></div>
     <div class="swt"><b>{hx}</b><span>RGB {r}, {g}, {b}</span>{cm}</div></div>"""
 
 
 # ================= PAGE 7: PLACEMENT / SIZE / CLEAR SPACE =================
 page(f"""
-{head('Logos', 'Placement, Size, and Clear Space', 'Digital dimensions below are in pixels and shown at actual size on screen.')}
+{head('Logos', 'Placement, Size, and Clear Space', 'Digital sizes are in pixels and shown at actual size on screen. Print sizes are in inches.')}
 <div class="two">
   <div>
     <h2>Clear Space</h2>
     <p>Keep text and other elements at least 16 px away from the edge of the logo image.</p>
-    <div class="csdemo"><div class="csbox"><img src="logos/lcity.png" style="width:140px;display:block"></div></div>
-    <p class="note">Shown at 140 px wide with 16 px of clear space (dashed).</p>
-  </div>
-  <div>
+    <div class="csdemo"><div class="csbox"><img src="logos/lcity.png" style="width:110px;display:block"></div></div>
+    <p class="note">Shown at 110 px wide with 16 px of clear space (dashed).</p>
     <h2>Size</h2>
     <ul>
       <li><b>Email headers:</b> the LTJBSA logo is 140 px wide on every email.</li>
-      <li><b>Minimum:</b> never under 80 px wide anywhere, so the Little League ring text stays legible.</li>
+      <li><b>Digital minimum:</b> never under 80 px wide, so the Little League ring text stays legible.</li>
       <li><b>Scaling:</b> set the width and let the height scale automatically.</li>
     </ul>
+    <h2>Logo Files</h2>
+    <ul>
+      <li>Use only the logos shown in this guide. A logo that is not in this guide is not used.</li>
+      <li>Never recolor, rotate, crop, stretch, add shadows to, or change the opacity of any logo.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Minimum Print Width</h2>
+    <table class="tbl sm" style="white-space:nowrap">
+      <tr><th>Logo</th><th>Print</th><th>Embroidery</th></tr>
+      <tr><td>Travel no-text logos</td><td>0.5 in</td><td>2 in</td></tr>
+      <tr><td>The Lawrence L</td><td>0.75 in</td><td>2 in</td></tr>
+      <tr><td>Little League main</td><td>1 in</td><td>2.5 in</td></tr>
+      <tr><td>Travel main logos</td><td>1 in</td><td>2 in</td></tr>
+      <tr><td>Snack Shack World-Famous</td><td>1 in</td><td>2 in</td></tr>
+      <tr><td>Little League Est. 1952</td><td>1.25 in</td><td>2.5 in</td></tr>
+      <tr><td>Storm Script, Thunder Wordmark,<br>MBC Letters and Glove</td><td>1.25 in</td><td>2 in</td></tr>
+      <tr><td>Snack Shack Word Logo</td><td>1.5 in</td><td>2 in</td></tr>
+    </table>
     <h2>Which Logo to Use</h2>
-    <table class="tbl">
+    <table class="tbl sm">
       <tr><th>Content</th><th>Logo</th></tr>
       <tr><td>The league as a whole; every email header</td><td>LTJBSA</td></tr>
       <tr><td>Little League program content</td><td>Lawrence Little League</td></tr>
-      <tr><td>Thunder team content</td><td>Lawrence Thunder</td></tr>
       <tr><td>Storm team content</td><td>Lawrence Storm</td></tr>
+      <tr><td>Thunder team content</td><td>Lawrence Thunder</td></tr>
       <tr><td>Mercer Baseball Club content</td><td>Mercer Baseball Club</td></tr>
       <tr><td>Snack Shack content</td><td>Snack Shack</td></tr>
     </table>
@@ -456,11 +482,6 @@ page(f"""
   <div class="tg"><img src="logos/thunder_main_l.png" style="height:.7in"></div>
 </div>
 <p class="note">Four logos at the same size.</p>
-<h2>Logo Files</h2>
-<ul>
-  <li>Use only the logos shown in this guide. A logo that is not in this guide is not used.</li>
-  <li>Never recolor, rotate, crop, stretch, add shadows to, or change the opacity of any logo.</li>
-</ul>
 """, toc="Placement, Size, and Clear Space")
 
 # ================= PAGE 8: MISUSE =================

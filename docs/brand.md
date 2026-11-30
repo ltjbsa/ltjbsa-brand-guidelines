@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 11:45 ET (handoff written; guide at 27 pages)
+Last updated: November 30, 2026, 12:45 ET (second review applied; guide at 27 pages)
 
 ## Handoff: Start Here
 

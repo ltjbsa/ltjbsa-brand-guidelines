@@ -295,7 +295,7 @@ page(f"""
 <ul>
   <li><b>Colors:</b> uniforms are two colors, and they may be any colors.</li>
   <li><b>Sleeve patch:</b> every uniform has the Lawrence Little League Circle Patch on the left sleeve.</li>
-  <li><b>Sponsor:</b> a sponsor name may appear on the back.</li>
+  <li><b>Sponsor:</b> a sponsor name or logo may appear on the back and the right sleeve.</li>
 </ul>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
   {uni('uni_scarlet', 'Scarlet and White', '')}
@@ -303,9 +303,25 @@ page(f"""
   {uni('uni_royal', 'Royal and Vintage White', '')}
   {uni('uni_charcoal', 'Charcoal and Electric Blue', '')}
 </div>
-<h2>Lawrence City Connect</h2>
-<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
-  {uni('uni_city', 'Lawrence City Connect', 'Red, white, and ice')}
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in;margin-top:.1in;align-items:start">
+  <div>
+    <h2 style="margin-top:0">Lawrence City Connect</h2>
+    {uni('uni_city', 'Lawrence City Connect', 'Red, white, and ice')}
+  </div>
+  <div>
+    <h2 style="margin-top:0">Placement and Size</h2>
+    <table class="tbl sm">
+      <tr><th>Element</th><th>Location</th><th>Height</th></tr>
+      <tr><td>LAWRENCE wordmark</td><td>Upper front</td><td>3 in</td></tr>
+      <tr><td>Front number</td><td>Lower right front</td><td>3 in</td></tr>
+      <tr><td>Circle Patch</td><td>Left sleeve, mid</td><td>3 in</td></tr>
+      <tr><td>Sponsor logo</td><td>Right sleeve, mid</td><td>3 in</td></tr>
+      <tr><td>Sponsor name</td><td>Upper back</td><td>2 in</td></tr>
+      <tr><td>Sponsor logo</td><td>Upper back</td><td>3 in</td></tr>
+      <tr><td>Back number</td><td>Center back</td><td>8 in</td></tr>
+    </table>
+    <p class="note">From the Alleson uniform mockups. Numbers and sponsor names are set in Alleson's Elite font.</p>
+  </div>
 </div>
 """, toc="Lawrence Little League Uniforms")
 
@@ -501,7 +517,7 @@ page(f"""
   </div>
 </div>
 <h2>Logos Together</h2>
-<p>Any LTJBSA logo may appear with any other LTJBSA logo. Sponsor logos never appear with them. Logos shown together must be the same size.</p>
+<p>Any LTJBSA logo may appear with any other LTJBSA logo. Sponsor logos never appear with them, except on uniforms. Logos shown together must be the same size.</p>
 <div class="together">
   <div class="tg"><img src="logos/lcity.png" style="height:.7in"></div>
   <div class="tg"><img src="logos/lll1952.png" style="height:.7in"></div>

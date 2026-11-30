@@ -17,7 +17,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | Folder | What's in it |
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
-| [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, the Est. 1952 logos, the LAWRENCE wordmark, the script logos, Tee Ball (no longer in the guide), and the official Little League program logo |
+| [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, the Est. 1952 logos, the LAWRENCE wordmark, the script logos, and the official Little League program logo |
 | [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm main and alternate logos and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder main and alternate logos, reverse versions, and three Thunder Wordmarks |
@@ -30,7 +30,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 ## The Rules That Matter Most
 
 1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 19.
-2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them.**
+2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them, except on uniforms.**
 3. **Softball comes before baseball,** in every list, headline, and graphic.
 4. **Special Edition logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
 5. **Little League marks follow Little League's rules** (page 11).

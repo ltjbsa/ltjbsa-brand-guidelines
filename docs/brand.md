@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 29, 2026 (guide reorganized by brand)
+Last updated: November 30, 2026 (Little League Wordmark and Uniforms page)
 
 ## What Exists
 
@@ -23,7 +23,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 - Never use the text "L-City." The LTJBSA logo is "The LTJBSA logo," also called "The Lawrence L."
 - No Quick Reference page and no design-system version number in the guide.
 - Use only logo versions Paul supplied or approved. Never invent variants.
-- Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them.
+- Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them, except on uniforms (Paul, November 30, 2026).
 - Softball always comes before baseball.
 - Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026).
 - Bahnschrift is not used anywhere.
@@ -129,7 +129,10 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 
 ## Lawrence Little League Uniforms (page 10)
 
-- **Paul's rules on the page:** uniforms are two colors, in any colors; every uniform has the LLL Circle Patch on the left sleeve; a sponsor name may appear on the back.
+- **Paul's rules on the page:** uniforms are two colors, in any colors; every uniform has the LLL Circle Patch on the left sleeve; a sponsor name or logo may appear on the back and the right sleeve.
+- **Placement and Size table (from the Alleson mockups):** LAWRENCE wordmark upper front 3 in tall; front number lower right 3 in; Circle Patch left mid sleeve 3 in; sponsor logo right mid sleeve 3 in; sponsor name upper back 2 in; sponsor logo upper back 3 in; back number center back 8 in. Numbers and sponsor names use Alleson's Elite font. One mockup (men's Electric Green, page 2) has the wordmark at 2.5 in; the other six say 3 in. The City Connect PDF has no text layer, so its sizes weren't read.
+- **Left as is, at Paul's direction (November 30, 2026):** the City Connect jersey is three colors, has the Township seal (not the Circle Patch) on the left sleeve and the Lawrence L on the right, and uses the script on the front. The wordmark appears in each uniform's colors; the guide does not call this out as an exception to "never recolor."
+- **Tee Ball:** removed from the guide and from the designer `logos/` folder on November 30, 2026.
 - **Examples:** front and back mockups from Alleson (the vendor), taken from two PDFs Paul supplied on November 30, 2026 (`2025 LLB Minors AAA-2` and `City Connect Jersey`). The images are in `src/build/uniforms/`. Shown: Scarlet and White (Chick-fil-A Lawrenceville on the back), Electric Green and Navy (Pickup Power Washing logo on the back), Royal and Vintage White (Children's Hospital of Philadelphia logo on the back), Charcoal and Electric Blue (Kampus Klothes on the back), and the Lawrence City Connect jersey (red, white, and ice; script front, player name on the back). The Gorecki Construction logo is on the right sleeve of the four standard mockups.
 - **Duplicates skipped:** the AAA-2 PDF has seven pages but five colorways; pages 1 and 4 (Scarlet), 2 and 5 (Green), and 3 and 7 (Royal) repeat. Page 4 was used for Scarlet because it shows a sponsor name on the back.
 
@@ -155,7 +158,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
 
-Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide), the official Little League logo (no longer in the guide), the softball and baseball wordmarks, and the We Are graphic.
+Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide or the designer folder), the official Little League logo (no longer in the guide), the softball and baseball wordmarks, and the We Are graphic.
 
 ## Illustrator Color Swaps (summary)
 

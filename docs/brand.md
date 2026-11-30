@@ -59,6 +59,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
 | 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
 | 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
+| 11 | Placement page "Which Logo to Use" has no row for Tee Ball content or for Special Edition logos. | Paul to decide | Raised in a November 30 source review. Ask which logo Tee Ball content uses; offer a Special Edition row ("A themed tournament or special event, with LTJBSA approval"). |
 
 ### Decision log, November 29 to 30, 2026 (newest last)
 
@@ -71,6 +72,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Competitive Travel: Primary labels are Bolt, Thunderman, and Glove (plus "No Text" versions); added the Competitive Travel Uniforms page (ProLook jerseys, Thunder Beach, MBC cap, sizing table); removed the MBC Flag Outline from the guide and from `logos/`.
 - Removed all color and field subtext from tile captions. Wordmark tiles are labeled by outline.
 - Page order: Who We Are, Brand Colors, all logo pages, Placement, Content Standards, Softball Before Baseball, Logo Misuse, Fonts, Logo Fonts, Color Contrast, Photography, Web and Email, Social Media, Emoji.
+- Source review fixes (November 30): "softball glove emoji" corrected to the softball emoji 🥎; the Color Contrast note now points to the Web and Email Color System page by name (it said "next page," which broke when Photography moved); Content Standards lists Storm before Thunder and now includes Snack Shack; the Emoji Reference Programs table lists 🥎 before ⚾ (the design system's own table has ⚾ first). Avoid "next page" references; name the page instead.
 
 ## What Exists
 

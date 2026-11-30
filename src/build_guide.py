@@ -600,7 +600,7 @@ page(f"""
 <p class="callout">We celebrate everyone, regardless of their background or beliefs. We do not display any message that, in our judgment, could be considered discriminatory.</p>
 <h2>What This Means for Designers</h2>
 <ul>
-  <li>This applies to any piece that carries an LTJBSA, Lawrence Little League, Lawrence Thunder, Lawrence Storm, or Mercer Baseball Club logo.</li>
+  <li>This applies to any piece that carries an LTJBSA, Lawrence Little League, Lawrence Storm, Lawrence Thunder, Mercer Baseball Club, or Snack Shack logo.</li>
   <li>If you are unsure whether a message or image fits, ask before using it with a logo.</li>
 </ul>
 """, toc="Content Standards for Our Marks")
@@ -699,7 +699,7 @@ page(f"""
 <tr><th>Background</th><th colspan="2">White Text</th><th colspan="2">Black Text</th></tr>
 {rows}
 </table>
-<p class="note" style="margin-top:.12in">Lawrence Red #FF0000 measures 4.00:1 against white, so it is a mark color (rules, stripes, edges, dividers), not a text color on white. For red text or red button fills on white, use the web and email red #CC0000 on the next page.</p>
+<p class="note" style="margin-top:.12in">Lawrence Red #FF0000 measures 4.00:1 against white, so it is a mark color (rules, stripes, edges, dividers), not a text color on white. For red text or red button fills on white, use the web and email red #CC0000 on the Web and Email Color System page.</p>
 """, toc="Color Contrast")
 
 # ================= PAGE 11: DIGITAL COLOR SYSTEM =================
@@ -796,7 +796,7 @@ page(f"""
 <p class="cap" style="text-align:center;font-size:10pt"><b>Softball first, baseball second</b><span>Shown at the same size.</span></p>
 <h2>How to Apply It</h2>
 <ul>
-  <li>Use the softball glove emoji first and the baseball second when a heading covers both sports.</li>
+  <li>Use the softball emoji 🥎 first and the baseball emoji ⚾ second when a heading covers both sports.</li>
   <li>Name softball before baseball in headings and labels that cover both.</li>
 </ul>
 <h2>The One Exception</h2>
@@ -826,7 +826,7 @@ page(f"""
   </div>
 </div>
 <div class="two" style="gap:.3in">
-  <div><table class="em"><tr class="cat"><td colspan="2">Programs</td></tr><tr><td class="g1">⚾</td><td>Baseball program. Not a generic sport anchor.</td></tr><tr><td class="g1">🥎</td><td>Softball program. Not a generic sport anchor.</td></tr><tr><td class="g1">⚡</td><td>Tee Ball program. Never 'energy', 'fast' or 'power'.</td></tr><tr class="cat"><td colspan="2">Callouts</td></tr><tr><td class="g1">🔴</td><td>Status: Not complete (checklists only). Otherwise a callout.</td></tr><tr><td class="g1">🔵</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟢</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟡</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟣</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">⚪</td><td>Status: Not applicable (checklists only). Otherwise a callout.</td></tr><tr class="cat"><td colspan="2">Status</td></tr><tr><td class="g1">✅</td><td>Status: Complete (checklists).</td></tr><tr><td class="g1">❌</td><td>Not permitted, or cancelled.</td></tr><tr><td class="g1">⚠️</td><td>Alert. The required Status Card anchor on web pages.</td></tr><tr class="cat"><td colspan="2">Documents</td></tr><tr><td class="g1">📄</td><td>A document.</td></tr><tr><td class="g1">📋</td><td>A form or checklist.</td></tr><tr><td class="g1">📝</td><td>Registration or sign-up.</td></tr><tr><td class="g1">📑</td><td>A multi-document archive.</td></tr></table></div>
+  <div><table class="em"><tr class="cat"><td colspan="2">Programs</td></tr><tr><td class="g1">🥎</td><td>Softball program. Not a generic sport anchor.</td></tr><tr><td class="g1">⚾</td><td>Baseball program. Not a generic sport anchor.</td></tr><tr><td class="g1">⚡</td><td>Tee Ball program. Never 'energy', 'fast' or 'power'.</td></tr><tr class="cat"><td colspan="2">Callouts</td></tr><tr><td class="g1">🔴</td><td>Status: Not complete (checklists only). Otherwise a callout.</td></tr><tr><td class="g1">🔵</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟢</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟡</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">🟣</td><td>Callout. Not a status glyph.</td></tr><tr><td class="g1">⚪</td><td>Status: Not applicable (checklists only). Otherwise a callout.</td></tr><tr class="cat"><td colspan="2">Status</td></tr><tr><td class="g1">✅</td><td>Status: Complete (checklists).</td></tr><tr><td class="g1">❌</td><td>Not permitted, or cancelled.</td></tr><tr><td class="g1">⚠️</td><td>Alert. The required Status Card anchor on web pages.</td></tr><tr class="cat"><td colspan="2">Documents</td></tr><tr><td class="g1">📄</td><td>A document.</td></tr><tr><td class="g1">📋</td><td>A form or checklist.</td></tr><tr><td class="g1">📝</td><td>Registration or sign-up.</td></tr><tr><td class="g1">📑</td><td>A multi-document archive.</td></tr></table></div>
   <div><table class="em"><tr class="cat"><td colspan="2">Payment</td></tr><tr><td class="g1">💳</td><td>Online payment.</td></tr><tr><td class="g1">💵</td><td>Cash, or a fee amount.</td></tr><tr><td class="g1">🧾</td><td>Receipt or invoice.</td></tr><tr class="cat"><td colspan="2">Volunteers</td></tr><tr><td class="g1">🧢</td><td>Volunteer or coach.</td></tr><tr><td class="g1">🧤</td><td>Equipment. Winter gloves: Unicode has no baseball glove.</td></tr><tr><td class="g1">🤝</td><td>Sponsor or partnership.</td></tr><tr class="cat"><td colspan="2">Snack Shack</td></tr><tr><td class="g1">🌭</td><td>Snack Shack food.</td></tr><tr><td class="g1">🍿</td><td>Snack Shack snacks.</td></tr><tr><td class="g1">🥤</td><td>Snack Shack drinks.</td></tr><tr><td class="g1">🍦</td><td>Snack Shack treats.</td></tr><tr class="cat"><td colspan="2">Places and dates</td></tr><tr><td class="g1">📍</td><td>A specific field or address.</td></tr><tr><td class="g1">🗺️</td><td>Directions or division finder.</td></tr><tr><td class="g1">📅</td><td>A date or schedule.</td></tr><tr><td class="g1">🏟️</td><td>A field or complex.</td></tr><tr><td class="g1">⛳</td><td>An outdoor venue that is not a diamond.</td></tr><tr class="cat"><td colspan="2">Contact</td></tr><tr><td class="g1">📧</td><td>Email contact.</td></tr><tr><td class="g1">📢</td><td>Announcement.</td></tr><tr><td class="g1">🔗</td><td>External link.</td></tr></table></div>
 </div>
 """, toc="Emoji Reference")

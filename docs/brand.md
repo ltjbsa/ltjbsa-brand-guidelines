@@ -46,7 +46,7 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
 12. Competitive Travel Primary Logos. Labels (Paul, November 30, 2026): Storm "Bolt", "Bolt" (black field), "Bolt No Text"; Thunder "Thunderman", "Thunderman" (black field), "Thunderman No Text"; MBC "Glove", "Glove" (black field), "Glove No Text".
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
-14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page November 30, 2026.
+14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page and from the designer `logos/` folder on November 30, 2026.
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
 16. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
 17. Placement, Size, and Clear Space

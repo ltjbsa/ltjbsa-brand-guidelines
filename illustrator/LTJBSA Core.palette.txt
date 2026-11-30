@@ -1,0 +1,39 @@
+# LTJBSA Core palette (the core and neutral colors; use the full LTJBSA palette for program accents) for the czapps Illustrator scripts.
+# Generated from src/build_guide.py (PAL, CMYK) and tools/render_logos.py (MAP) by
+# tools/check_palette.py --write. Edit those, not this file, then regenerate.
+# "print" marks CMYK values set for print in the guide (not converted from hex).
+
+name: LTJBSA Core
+
+color: Lawrence Red   | #FF0000 | 0,100,100,0 | R | print
+color: Lawrence White | #FFFFFF | 0,0,0,0     | W | print
+color: Lawrence Black | #000000 | 0,0,0,100   | K | print
+color: Charcoal       | #333333 | 0,0,0,80    | C
+color: Dugout Grey    | #CCCCCC | 0,0,0,20    | G | print
+color: LTJBSA Grey    | #B2B3B2 | 31,24,25,0  | LG | print
+color: Aluminum Grey  | #F4F6F8 | 2,1,0,3     | AG
+
+swap: C:0,91,82,0 -> Lawrence Red
+swap: C:0,99,100,0 -> Lawrence Red
+swap: R:204,0,51 -> Lawrence Red
+swap: R:236,30,36 -> Lawrence Red
+swap: R:237,32,36 -> Lawrence Red
+swap: R:238,60,57 -> Lawrence Red
+swap: C:69,64,64,66 -> Charcoal
+swap: C:69,63,62,58 -> Charcoal
+swap: C:70,67,64,74 -> Charcoal
+swap: R:34,31,31 -> Charcoal
+swap: C:75,68,67,90 -> Lawrence Black
+swap: R:35,31,32 -> Lawrence Black
+swap: R:196,199,201 -> Dugout Grey
+swap: R:153,153,153 -> Dugout Grey
+swap: R:195,197,199 -> Dugout Grey
+swap: R:204,203,203 -> Dugout Grey
+
+skip-file: LT Flag Hat.ai
+skip-file: MBC Logo Flag.ai
+skip-file: LT_Logo_beach.ai
+skip-file: MBC Logo Pastel.ai
+
+clear-suffix: t
+offbrand-letter: X

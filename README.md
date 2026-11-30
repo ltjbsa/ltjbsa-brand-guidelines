@@ -94,6 +94,7 @@ docs/
   swap-list-src/                 Source for the swap-list PDF
 illustrator/
   LTJBSA.palette.txt             LTJBSA palette for Paul's Illustrator scripts (generated)
+  LTJBSA Core.palette.txt        Short version: the 7 core and neutral colors (generated)
 src/
   build_guide.py                 Generates every page of the guide (HTML)
   build/                         Logo renders (logos/), photos (photos/), and uniform mockups (uniforms/) used by the guide
@@ -102,7 +103,7 @@ tools/
   artwork_sources.json           Which Drive master feeds which repo file
   render_logos.py                Renders guide logos from source-artwork/
   build_pdf.py                   Builds the PDFs with headless Chrome
-  check_palette.py               Checks illustrator/LTJBSA.palette.txt against the guide (--write regenerates it)
+  check_palette.py               Checks both LTJBSA palettes against the guide (--write regenerates them)
   ai_colors.py                   Lists the colors on each artboard of an .ai file
   ai_artboards.py                Reads artboard names from an .ai file
 ```
@@ -168,14 +169,14 @@ What `sync_artwork.py` does:
 
 ### 3a. Illustrator Scripts and the LTJBSA Palette
 
-Paul's Illustrator scripts (Color Mapper and Artboard Renamer) live in his own repo, `czapps-illustrator`, and are brand-neutral. They read the LTJBSA colors, Artboard Renamer codes, old-color swaps, and Special Edition files from `illustrator/LTJBSA.palette.txt` in this repo. See that repo's README for installing and using them.
+Paul's Illustrator scripts (Color Mapper and Artboard Renamer) live in his own repo, `czapps-illustrator`, and are brand-neutral. They read the LTJBSA colors, Artboard Renamer codes, old-color swaps, and Special Edition files from two palettes in this repo: `illustrator/LTJBSA.palette.txt` (all 13 guide colors) and `illustrator/LTJBSA Core.palette.txt` (7 core and neutral colors: Lawrence Red, White, Black, Charcoal, Dugout Grey, LTJBSA Grey, Aluminum Grey, with the swaps that land on them). Use the full palette for program artwork, where the accents appear. See that repo's README for installing and using them.
 
-`illustrator/LTJBSA.palette.txt` is generated from the guide: colors and CMYK from `src/build_guide.py`, swaps from `MAP` in `tools/render_logos.py`. After changing either one:
+Both are generated from the guide: colors and CMYK from `src/build_guide.py`, swaps from `MAP` in `tools/render_logos.py`. After changing either one:
 
 ```powershell
-python tools/check_palette.py --write     # regenerate the palette file
+python tools/check_palette.py --write     # regenerate both palette files
 python tools/check_palette.py             # check it matches (exits 1 if not)
-cd ..\czapps-illustrator; powershell -ExecutionPolicy Bypass -File .\install.ps1   # copy it into Illustrator's palette folder
+cd ..\czapps-illustrator; powershell -ExecutionPolicy Bypass -File .\install.ps1   # copy them into Illustrator's palette folder (after the first run with -Palette)
 ```
 
 Artboard Renamer codes (in `tools/check_palette.py`):

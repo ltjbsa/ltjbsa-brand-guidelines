@@ -169,7 +169,7 @@ What `sync_artwork.py` does:
 
 ### 3a. Illustrator Scripts and the LTJBSA Palette
 
-Paul's Illustrator scripts (Color Mapper and Artboard Renamer) live in his own repo, `czapps-illustrator`, and are brand-neutral. They read the LTJBSA colors, Artboard Renamer codes, old-color swaps, and Special Edition files from two palettes in this repo: `illustrator/LTJBSA.palette.txt` (all 13 guide colors) and `illustrator/LTJBSA Core.palette.txt` (7 core and neutral colors: Lawrence Red, White, Black, Charcoal, Dugout Grey, LTJBSA Grey, Aluminum Grey, with the swaps that land on them). Use the full palette for program artwork, where the accents appear. See that repo's README for installing and using them.
+Paul's Illustrator scripts (Color Mapper and Artboard Renamer) live in his own repo, `czaradio/czapps_illustrator`, and are brand-neutral. They read the LTJBSA colors, Artboard Renamer codes, old-color swaps, and Special Edition files from two palettes in this repo: `illustrator/LTJBSA.palette.txt` (all 13 guide colors) and `illustrator/LTJBSA Core.palette.txt` (7 core and neutral colors: Lawrence Red, White, Black, Charcoal, Dugout Grey, LTJBSA Grey, Aluminum Grey, with the swaps that land on them). Use the full palette for program artwork, where the accents appear. See that repo's README for installing and using them.
 
 Both are generated from the guide: colors and CMYK from `src/build_guide.py`, swaps from `MAP` in `tools/render_logos.py`. After changing either one:
 

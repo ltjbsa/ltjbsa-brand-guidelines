@@ -92,6 +92,8 @@ docs/
   color-swap-status.md           Which of those fixes are still open (hand-written)
   color-check.md                 Off-brand colors still in each file (generated)
   swap-list-src/                 Source for the swap-list PDF
+illustrator/
+  LTJBSA.palette.txt             LTJBSA palette for Paul's Illustrator scripts (generated)
 src/
   build_guide.py                 Generates every page of the guide (HTML)
   build/                         Logo renders (logos/), photos (photos/), and uniform mockups (uniforms/) used by the guide
@@ -100,10 +102,7 @@ tools/
   artwork_sources.json           Which Drive master feeds which repo file
   render_logos.py                Renders guide logos from source-artwork/
   build_pdf.py                   Builds the PDFs with headless Chrome
-  illustrator/LTJBSA_Brand_Color_Swap.jsx   LTJBSA Color Mapper: lists every color in an Illustrator file and maps it to a brand color
-  illustrator/test_color_mapper.js          Tests for the Color Mapper (node tools/illustrator/test_color_mapper.js)
-  illustrator/LTJBSA_Artboard_Renamer.jsx   Names artboards PREFIX_Name_SUFFIX from the brand colors on each one
-  illustrator/test_artboard_renamer.js      Tests for the Artboard Renamer
+  check_palette.py               Checks illustrator/LTJBSA.palette.txt against the guide (--write regenerates it)
   ai_colors.py                   Lists the colors on each artboard of an .ai file
   ai_artboards.py                Reads artboard names from an .ai file
 ```
@@ -167,37 +166,21 @@ What `sync_artwork.py` does:
 | `--rebuild` | You want every logo re-rendered and the PDF rebuilt, even with no changes |
 | `--drive-root "H:\Shared drives\Branding and Artwork"` | The shared drive has a different letter on this computer |
 
-### 3a. Fixing Off-Brand Colors in Illustrator (the Color Mapper)
+### 3a. Illustrator Scripts and the LTJBSA Palette
 
-`docs/color-check.md` lists the off-brand colors still in each master. The LTJBSA Color Mapper fixes them inside Illustrator, and works on any Illustrator file, not just the masters: `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx`.
+Paul's Illustrator scripts (Color Mapper and Artboard Renamer) live in his own repo, `czapps-illustrator`, and are brand-neutral. They read the LTJBSA colors, Artboard Renamer codes, old-color swaps, and Special Edition files from `illustrator/LTJBSA.palette.txt` in this repo. See that repo's README for installing and using them.
 
-1. Open the .ai file in Illustrator.
-2. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
-3. The window lists every color in the file, most used first: a swatch, its value, and where it is used (fill, stroke, text, swatch). Brand colors are hidden unless you clear **Hide brand colors**.
-   - Click the left swatch or **Show** to select the artwork that uses that color.
-   - Click the right swatch or **Pick** to choose an LTJBSA color from the palette, or **Keep original**.
-   - Old LTJBSA colors and colors you mapped before are filled in for you. **Suggest nearest** fills in the closest brand color for everything else. **Keep all** clears every choice.
-   - **Look in** switches between the whole document and the current selection, and which kinds of color to include.
-4. Click **Apply**. A summary lists what changed and any off-brand colors that are left. To undo everything before saving, use **File > Revert**.
-5. Save, with **Create PDF Compatible File** on.
-6. For a master, run `python tools/sync_artwork.py`. The file should show "All brand colors." in `docs/color-check.md`.
+`illustrator/LTJBSA.palette.txt` is generated from the guide: colors and CMYK from `src/build_guide.py`, swaps from `MAP` in `tools/render_logos.py`. After changing either one:
 
-It changes fills and strokes on paths (including inside groups and compound paths), live text, and swatches. A global or spot swatch is changed in the Swatches panel, which updates every use, and is renamed to the brand color. Locked or hidden items and layers are opened only while it runs. It does not change gradients, patterns, images, or artwork inside symbols; it counts them so you can check them by hand. In a CMYK file it uses the guide's CMYK values, and in an RGB file the hex values. Special Edition logo files ask before opening, since they keep their own colors.
+```powershell
+python tools/check_palette.py --write     # regenerate the palette file
+python tools/check_palette.py             # check it matches (exits 1 if not)
+cd ..\czapps-illustrator; powershell -ExecutionPolicy Bypass -File .\install.ps1   # copy it into Illustrator's palette folder
+```
 
-Choices are remembered (turn off **Remember my choices**) in `LTJBSA\color_map.txt` in your Adobe user data folder. The built-in list of old LTJBSA colors (`KNOWN`) matches `MAP` in `tools/render_logos.py`; update both together. `node tools/illustrator/test_color_mapper.js` checks that, along with the script's logic against a mock document.
+Artboard Renamer codes (in `tools/check_palette.py`):
 
-### 3b. Naming Artboards by Color (the Artboard Renamer)
-
-`tools/illustrator/LTJBSA_Artboard_Renamer.jsx` names each artboard `PREFIX_Name_SUFFIX`, where the suffix lists the brand colors on that artboard. Example: `STORM_Bolt_KWGR` is a black background with white, grey, and red; `STORM_Bolt_RWK_t` has a clear background.
-
-1. Run the Color Mapper first if the file has off-brand colors (they show as **X**).
-2. **File > Scripts > Other Script...** and choose `LTJBSA_Artboard_Renamer.jsx`.
-3. Type a **Prefix** (for example STORM) and a **Name** (for example Bolt). Each row has its own Name and Suffix boxes, a **_t** checkbox, and a checkbox to leave that artboard alone. Empty artboards are skipped unless you clear **Skip empty artboards**.
-4. Check the **New name** column, then click **Rename**. To undo before saving, use **File > Revert**.
-
-Suffix rules: the background (a filled shape covering the whole artboard) comes first, then the other colors from largest area to smallest, each once. No background adds `_t` at the end. Duplicate names get `_2`, `_3`. Gradients, patterns, and images are not counted; the row notes them.
-
-| Letter | Color | Letter | Color |
+| Code | Color | Code | Color |
 |---|---|---|---|
 | R | Lawrence Red | LB | Light Blue |
 | W | Lawrence White | LP | Light Purple |
@@ -205,9 +188,9 @@ Suffix rules: the background (a filled shape covering the whole artboard) comes 
 | C | Charcoal | EB | Ewing Blue |
 | G | Dugout Grey | DG | Carroll Green |
 | LG | LTJBSA Grey | P | Storm Pink |
-| AG | Aluminum Grey | X | Not a brand color |
+| AG | Aluminum Grey | X | Not an LTJBSA color |
 
-No two-letter code starts with a one-letter code, so a suffix always reads one way (Carroll Green is DG, not CG, because CG would also read as Charcoal plus Dugout Grey). `node tools/illustrator/test_artboard_renamer.js` checks this and that the colors match the Color Mapper's.
+A clear background adds `_t`. Carroll Green is DG, not CG, because CG would also read as Charcoal plus Dugout Grey.
 
 ### 4. Guide Text, Colors, or Page Layout Changed
 

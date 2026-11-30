@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 12:45 ET (second review applied; guide at 27 pages)
+Last updated: November 30, 2026, 12:40 ET (clear space 20%, one-color exception; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -59,7 +59,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
 | 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
 | 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
-| 11 | One-color files for the Lawrence L, Circle Patch, and travel No Text logos. | Paul | The Placement page says one-color printing uses a one-color file approved by LTJBSA (never recolor), but none exist yet. Confirm 15% clear space (vs 20%) and whether embroidery is limited to those three logos. |
+| 11 | One-color printing: the guide says "in one brand color." | Paul to confirm | Paul approved the solid single-color exception (November 30) but did not name the ink colors; "one brand color" was the agent's wording. |
 
 ### Decision log, November 29 to 30, 2026 (newest last)
 
@@ -74,6 +74,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Page order: Who We Are, Brand Colors, all logo pages, Placement, Content Standards, Softball Before Baseball, Logo Misuse, Fonts, Logo Fonts, Color Contrast, Photography, Web and Email, Social Media, Emoji.
 - Source review fixes (November 30): "softball glove emoji" corrected to the softball emoji 🥎; the Color Contrast note now points to the Web and Email Color System page by name (it said "next page," which broke when Photography moved); Content Standards lists Storm before Thunder and now includes Snack Shack; the Emoji Reference Programs table lists 🥎 before ⚾ (the design system's own table has ⚾ first). Avoid "next page" references; name the page instead.
 - Second review (November 30): Tee Ball logo restored (LL Secondary page, designer file, Which Logo to Use row, 1 in print / 2.5 in embroidery). Which Logo to Use has a Special Edition row. White World-Famous added to the Snack Shack page (on black). Clear space is now 15% of logo width, never under 16 px or 0.125 in. Embroidery and One-Color Printing section added to the Placement page (Lawrence L, Circle Patch, travel No Text). Logos Together moved to the Logo Misuse page to make room. CMYK proofing and Pantone note added to Brand Colors. Pantone and print minimums were already in place.
+- Follow-up (November 30, Paul): clear space is 20% of logo width (not 15%), never under 16 px or 0.125 in; the demo shows 18 px on a 90 px logo. The Lawrence L, Circle Patch, and travel No Text logos may be printed as a solid single-color version in one brand color, the only exception to never recolor. Embroidery is not limited to those three; the table keeps embroidery sizes for every logo.
 
 ## What Exists
 
@@ -97,7 +98,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Use only logo versions Paul supplied or approved. Never invent variants.
 - Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them, except on uniforms (Paul, November 30, 2026).
 - Softball always comes before baseball.
-- Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026).
+- Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026). One exception: the Lawrence L, Circle Patch, and travel No Text logos may be printed as a solid single-color version for one-color printing (Paul, November 30, 2026).
 - Bahnschrift is not used anywhere.
 
 ## Page Order (27 pages)
@@ -120,7 +121,7 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page and from the designer `logos/` folder on November 30, 2026.
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
 16. Snack Shack Primary Logos (World-Famous white on red, white on black, black, white on black field; Word Logo). Snack Shack has no Secondary page.
-17. Placement, Size, and Clear Space (clear space 15% of width; Size; Logo Files; Embroidery and One-Color Printing; Minimum Print Width; Which Logo to Use)
+17. Placement, Size, and Clear Space (clear space 20% of width; Size; Logo Files; Embroidery and One-Color Printing; Minimum Print Width; Which Logo to Use)
 18. Content Standards for Our Marks
 19. Softball Before Baseball
 20. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo; Logos Together; Quick Checks)

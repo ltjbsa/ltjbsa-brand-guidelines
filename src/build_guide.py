@@ -512,10 +512,10 @@ page(f"""
     <h2>Clear Space</h2>
     <div style="display:flex;gap:.15in;align-items:flex-start">
       <div>
-        <p>Keep clear space on every side equal to at least 15% of the logo&#8217;s width. Never less than 16 px on screen or 0.125 in in print.</p>
-        <p class="note">Shown at 110 px wide with 16 px (15%) of clear space (dashed). A 2 ft banner logo needs about 3.6 in.</p>
+        <p>Keep clear space on every side equal to at least 20% of the logo&#8217;s width. Never less than 16 px on screen or 0.125 in in print.</p>
+        <p class="note">Shown at 90 px wide with 18 px (20%) of clear space (dashed). A 2 ft banner logo needs about 4.8 in.</p>
       </div>
-      <div class="csdemo" style="padding:0;flex:none"><div class="csbox"><img src="logos/lcity.png" style="width:110px;display:block"></div></div>
+      <div class="csdemo" style="padding:0;flex:none"><div class="csbox"><img src="logos/lcity.png" style="width:90px;display:block"></div></div>
     </div>
     <h2>Size</h2>
     <ul>
@@ -531,7 +531,7 @@ page(f"""
     <h2>Embroidery and One-Color Printing</h2>
     <ul>
       <li>The Lawrence L, the Little League Circle Patch, and the travel No Text logos may be used for embroidery or one-color printing.</li>
-      <li>For one-color printing, use a one-color file approved by LTJBSA. Never make one yourself.</li>
+      <li>For one-color printing, these three may be a solid single color in one brand color. This is the only exception to never recolor.</li>
     </ul>
   </div>
   <div>
@@ -598,7 +598,7 @@ page(f"""
 <h2>Quick Checks Before You Export</h2>
 <ul>
   <li>Is the logo one of the approved files, unmodified?</li>
-  <li>Is the clear space at least 15% of the logo&#8217;s width (16 px minimum), and is the logo at least 80 px wide?</li>
+  <li>Is the clear space at least 20% of the logo&#8217;s width (16 px minimum), and is the logo at least 80 px wide?</li>
   <li>If it appears with other logos, are they all the same size?</li>
 </ul>
 """, toc="Logo Misuse")
@@ -919,7 +919,7 @@ ul.tight li{margin-bottom:.02in}
 .dot{display:inline-block;width:.15in;height:.15in;border-radius:50%;vertical-align:-2px;margin-right:.04in}
 .mut{color:#5A616B;font-size:8.5pt}
 .csdemo{padding:.15in 0}
-.csbox{display:inline-block;border:1px dashed #CC0000;padding:16px;background:#F4F6F8}
+.csbox{display:inline-block;border:1px dashed #CC0000;padding:18px;background:#F4F6F8}
 .swgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:.14in}
 .swc{height:1.05in;border-radius:6px;padding:.08in;font-weight:700;font-size:9pt;display:flex;align-items:flex-end}
 .swt{margin-top:.05in;font-size:8.5pt;line-height:1.25}

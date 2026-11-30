@@ -47,15 +47,15 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 13. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
 14. Placement, Size, and Clear Space
 15. Content Standards for Our Marks
-16. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
-17. Fonts (headlines, body, web and email sizes)
-18. Logo Fonts (grouped by brand)
-19. Color Contrast
-20. Web and Email Color System
-21. Emoji Reference
-22. Photography
-23. Social Media Graphics
-24. Softball Before Baseball
+16. Softball Before Baseball
+17. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+18. Fonts (headlines, body, web and email sizes)
+19. Logo Fonts (grouped by brand)
+20. Color Contrast
+21. Web and Email Color System
+22. Emoji Reference
+23. Photography
+24. Social Media Graphics
 
 Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Little League Marks, Using Competitive Travel Marks, and all rules lists on logo pages. "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 

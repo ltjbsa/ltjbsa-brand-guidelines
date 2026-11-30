@@ -29,7 +29,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 
 ## The Rules That Matter Most
 
-1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 16.
+1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 17.
 2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them.**
 3. **Use approved backgrounds only:** White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000. The LTJBSA and Little League Primary Logos pages show their approved backgrounds.
 4. **Softball comes before baseball,** in every list, headline, and graphic.
@@ -73,7 +73,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 18). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 19). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 

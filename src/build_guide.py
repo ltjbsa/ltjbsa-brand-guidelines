@@ -849,7 +849,8 @@ ORDER = [
     "Lawrence Little League Primary Logos", "Lawrence Little League Secondary Logos",
     "Competitive Travel Primary Logos", "Competitive Travel Secondary Logos",
     "Competitive Travel Special Edition Logos", "Snack Shack Primary Logos",
-    "Placement, Size, and Clear Space", "Content Standards for Our Marks", "Logo Misuse",
+    "Placement, Size, and Clear Space", "Content Standards for Our Marks",
+    "Softball Before Baseball", "Logo Misuse",
     "Fonts", "Logo Fonts", "Color Contrast", "Web and Email Color System", "Emoji Reference",
 ]
 _titled = {pg[4]: pg for pg in pages if pg[4]}

@@ -434,6 +434,37 @@ page(f"""
 </div>
 """, toc="Competitive Travel Special Edition Logos")
 
+# ================= TRAVEL UNIFORMS =================
+page(f"""
+{head('Logos', 'Competitive Travel Uniforms', 'How the team logos are used on competitive travel uniforms and caps. Each uniform is shown front and back.')}
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
+  {uni('tu_storm', 'Lawrence Storm', '')}
+  {uni('tu_thunder', 'Lawrence Thunder', '')}
+  {uni('tu_mbc', 'Mercer Baseball Club', '')}
+  {uni('tu_beach', 'Thunder Beach', 'Special Edition')}
+</div>
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in;margin-top:.1in;align-items:start">
+  <div>
+    <h2 style="margin-top:0">Cap</h2>
+    {uni('tu_hat', 'Mercer Baseball Club Cap', 'Front and back')}
+  </div>
+  <div>
+    <h2 style="margin-top:0">Placement and Size</h2>
+    <table class="tbl sm">
+      <tr><th>Element</th><th>Location</th><th>Size</th></tr>
+      <tr><td>Team logo</td><td>Upper front</td><td>6 in tall</td></tr>
+      <tr><td>Front number</td><td>Lower left front</td><td>4 in tall</td></tr>
+      <tr><td>Sleeve logos</td><td>Lower sleeves</td><td>3 in tall</td></tr>
+      <tr><td>Player name</td><td>Upper back</td><td>2 in tall</td></tr>
+      <tr><td>Back number</td><td>Center back</td><td>8 in tall</td></tr>
+      <tr><td>Cap front logo</td><td>Front, 3D embroidery</td><td>2.36 x 2.36 in</td></tr>
+      <tr><td>Cap back flag</td><td>Back, flat embroidery</td><td>1.41 x 0.89 in</td></tr>
+    </table>
+    <p class="note">Jersey sizes are from the Thunder Beach mockup (Alleson). Cap sizes are from the cap proof (Richardson).</p>
+  </div>
+</div>
+""", toc="Competitive Travel Uniforms")
+
 # ================= SNACK SHACK =================
 page(f"""
 {head('Logos', 'Snack Shack Primary Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
@@ -933,7 +964,8 @@ ORDER = [
     "Lawrence Little League Uniforms",
     "Using Little League Marks",
     "Competitive Travel Primary Logos", "Competitive Travel Secondary Logos",
-    "Competitive Travel Special Edition Logos", "Snack Shack Primary Logos",
+    "Competitive Travel Special Edition Logos", "Competitive Travel Uniforms",
+    "Snack Shack Primary Logos",
     "Placement, Size, and Clear Space", "Content Standards for Our Marks",
     "Softball Before Baseball", "Logo Misuse",
     "Fonts", "Logo Fonts", "Color Contrast", "Web and Email Color System", "Emoji Reference",

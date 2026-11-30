@@ -6,7 +6,7 @@ If you are a designer working with us, start with the guide:
 
 ### 📘 [LTJBSA_Brand_Guidelines.pdf](LTJBSA_Brand_Guidelines.pdf)
 
-It is 26 pages and covers which logo to use where, clear space and sizing, misuse, colors (hex, RGB, and CMYK), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
+It is 27 pages and covers which logo to use where, clear space and sizing, misuse, colors (hex, RGB, and CMYK), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
 
 ---
 
@@ -29,12 +29,12 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 
 ## The Rules That Matter Most
 
-1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 19.
+1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 20.
 2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them, except on uniforms.**
 3. **Softball comes before baseball,** in every list, headline, and graphic.
 4. **Special Edition logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
 5. **Little League marks follow Little League's rules** (page 11).
-6. **Content standards** (page 17): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
+6. **Content standards** (page 18): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
 7. **Write the name exactly:** Lawrence Township Junior Baseball Softball Association. Never use an ampersand or "and" between Baseball and Softball. The short form is LTJBSA.
 
 ## Colors
@@ -73,7 +73,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 21). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 22). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 

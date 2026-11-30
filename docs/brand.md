@@ -2,13 +2,13 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026 (Little League Wordmark and Uniforms page)
+Last updated: November 30, 2026 (Little League and Competitive Travel Uniforms pages)
 
 ## What Exists
 
 | Deliverable | Description |
 |---|---|
-| `LTJBSA_Brand_Guidelines.pdf` | The 26-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `LTJBSA_Brand_Guidelines.pdf` | The 27-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
 | `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
 | This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
 | `docs/brand.md` | This file. |
@@ -28,7 +28,7 @@ Last updated: November 30, 2026 (Little League Wordmark and Uniforms page)
 - Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026).
 - Bahnschrift is not used anywhere.
 
-## Page Order (26 pages)
+## Page Order (27 pages)
 
 Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
@@ -46,18 +46,19 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 12. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
 14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
-15. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
-16. Placement, Size, and Clear Space
-17. Content Standards for Our Marks
-18. Softball Before Baseball
-19. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
-20. Fonts (headlines, body, web and email sizes)
-21. Logo Fonts (grouped by brand)
-22. Color Contrast
-23. Web and Email Color System
-24. Emoji Reference
-25. Photography
-26. Social Media Graphics
+15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
+16. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
+17. Placement, Size, and Clear Space
+18. Content Standards for Our Marks
+19. Softball Before Baseball
+20. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+21. Fonts (headlines, body, web and email sizes)
+22. Logo Fonts (grouped by brand)
+23. Color Contrast
+24. Web and Email Color System
+25. Emoji Reference
+26. Photography
+27. Social Media Graphics
 
 Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Competitive Travel Marks, all rules lists on logo pages, and the approved-background rule (the Approved Backgrounds rows, the misuse example, and the checklist line; the misuse example is now "Don't add an outline"). "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 
@@ -135,6 +136,14 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 - **Tee Ball:** removed from the guide and from the designer `logos/` folder on November 30, 2026.
 - **Examples:** front and back mockups from Alleson (the vendor), taken from two PDFs Paul supplied on November 30, 2026 (`2025 LLB Minors AAA-2` and `City Connect Jersey`). The images are in `src/build/uniforms/`. Shown: Scarlet and White (Chick-fil-A Lawrenceville on the back), Electric Green and Navy (Pickup Power Washing logo on the back), Royal and Vintage White (Children's Hospital of Philadelphia logo on the back), Charcoal and Electric Blue (Kampus Klothes on the back), and the Lawrence City Connect jersey (red, white, and ice; script front, player name on the back). The Gorecki Construction logo is on the right sleeve of the four standard mockups.
 - **Duplicates skipped:** the AAA-2 PDF has seven pages but five colorways; pages 1 and 4 (Scarlet), 2 and 5 (Green), and 3 and 7 (Royal) repeat. Page 4 was used for Scarlet because it shows a sponsor name on the back.
+
+## Competitive Travel Uniforms (page 15)
+
+- **Jerseys, front and back:** Lawrence Storm (red, grey sleeves), Lawrence Thunder (grey button-front, black sleeves), and Mercer Baseball Club (black, glove logo) are ProLook mockups Paul supplied as images on November 30, 2026; Thunder Beach (Special Edition, Columbia blue) is from the Alleson `Thunder_Beach` mockup PDF.
+- **Cap:** Mercer Baseball Club cap, front and back views only (no side views), from the Richardson `CUSTOM ULTRA ON-FIELD TECH PACK` proof: black, red eyelets and button, glove logo front, US flag back.
+- **Cleanup:** the ProLook back views had the design tool's selection handles (close, rotate, move, resize) on them. These were removed by mirroring the matching patch from the other side of the jersey, and the Thunder back's "A" was rebuilt from its own left half. The images are in `src/build/uniforms/` (`tu_*.png`).
+- **Placement and Size table:** jersey sizes from the Thunder Beach mockup (team logo upper front 6 in, front number lower left 4 in, sleeve logos 3 in, player name upper back 2 in, back number center back 8 in); cap sizes from the Richardson proof (front 3D embroidery 2.36 x 2.36 in, back flag flat embroidery 1.41 x 0.89 in). The ProLook mockups had no size data.
+- **No rules text** on this page; Paul gave none for travel uniforms.
 
 ## Logo Source Map
 

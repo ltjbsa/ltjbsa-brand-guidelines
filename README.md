@@ -6,7 +6,7 @@ If you are a designer working with us, start with the guide:
 
 ### 📘 [LTJBSA_Brand_Guidelines.pdf](LTJBSA_Brand_Guidelines.pdf)
 
-It is 27 pages and covers which logo to use where, clear space and sizing, misuse, colors (hex, RGB, and CMYK), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
+It is 27 pages and covers which logo to use where, uniforms and caps, clear space and print sizes, misuse, colors (hex, RGB, CMYK, and Pantone), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
 
 ---
 
@@ -17,11 +17,11 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | Folder | What's in it |
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
-| [`02-Little-League`](logos/02-Little-League) | Lawrence Little League main logo, the Est. 1952 logos, the LAWRENCE wordmark, the script logos, and the official Little League program logo |
+| [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, and the official Little League program logo |
 | [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
-| [`04-Storm`](logos/04-Storm) | Lawrence Storm main and alternate logos and Storm Script |
-| [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder main and alternate logos, reverse versions, and three Thunder Wordmarks |
-| [`06-MBC`](logos/06-MBC) | Mercer Baseball Club main, glove, and reverse logos, and Letters and Glove |
+| [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
+| [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |
+| [`06-MBC`](logos/06-MBC) | Mercer Baseball Club Glove logo (main, on black, and no text) and Letters and Glove |
 | [`07-Special-Logos`](logos/07-Special-Logos) | Special Edition logos: Flag, Beach, Storm Pink, and Wave. **These need LTJBSA approval before use.** |
 | [`08-Program-Graphics`](logos/08-Program-Graphics) | The "We Are" graphic and the Softball and Baseball wordmarks |
 
@@ -56,7 +56,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Accent | Storm Pink | `#FF1493` | 255, 20, 147 | 0, 92, 42, 0 | 212 C |
 
 - **Red, White, and Black carry the brand.** The neutrals and accents support them.
-- **Lawrence Red is a mark color, not a text color.** It is only 4.00:1 against white, so use it for rules, stripes, edges, and logos, not for body text. The Color Contrast page (26) shows which text works on each color.
+- **Lawrence Red is a mark color, not a text color.** It is only 4.00:1 against white, so use it for rules, stripes, edges, and logos, not for body text. The Color Contrast page (23) shows which text works on each color.
 - **Where the less obvious colors are used:**
   - Charcoal is the ink inside logo artwork.
   - Dugout Grey is the grey inside the Thunder, Storm, and Little League logos.
@@ -93,7 +93,7 @@ docs/
   swap-list-src/                 Source for the swap-list PDF
 src/
   build_guide.py                 Generates every page of the guide (HTML)
-  build/                         Logo renders and photos used by the guide
+  build/                         Logo renders (logos/), photos (photos/), and uniform mockups (uniforms/) used by the guide
 tools/
   sync_artwork.py                Pulls changed masters from the shared drive and rebuilds
   artwork_sources.json           Which Drive master feeds which repo file
@@ -186,7 +186,7 @@ git commit -m "Describe the change"
 git push
 ```
 
-In `src/build_guide.py`, the palette is `PAL`, the CMYK overrides are `CMYK`, and the table of contents is `contents`. Update `contents` whenever pages move. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off, so check every page you touched.
+In `src/build_guide.py`, the palette is `PAL`, the CMYK overrides are `CMYK`, and the Pantone matches are `PMS`. Each page passes its Contents title as `toc=`, and the page order is the `ORDER` list near the end of the file. The Contents page builds itself from those, so to add or move a page, add its title to `ORDER`. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off, so check every page you touched.
 
 ### 5. The Illustrator Color-Swap List Changed
 
@@ -213,7 +213,7 @@ Edit `docs/swap-list-src/index.html` first, and update `docs/color-swap-status.m
 1. Add its master to `artwork` in `tools/artwork_sources.json`.
 2. Add a render line to `JOBS` in `tools/render_logos.py` (key, file name, artboard number).
 3. Add the key and a descriptive file name to `logo_exports` in `tools/artwork_sources.json`.
-4. Add it to the right page in `src/build_guide.py`.
+4. Add it to the right page in `src/build_guide.py`. If its artwork runs past the artboard edge, add `{"grow": 400}` to its `JOBS` options.
 5. Run `python tools/sync_artwork.py --rebuild`, check the PDF, and commit.
 
 `docs/brand.md` holds the full history of decisions (why each color and logo is what it is). Read it before changing anything.

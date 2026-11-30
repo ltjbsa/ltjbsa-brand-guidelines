@@ -21,6 +21,12 @@ All brand colors.
 
 All brand colors.
 
+## LLL LAWRENCE Wordmark.ai
+
+| Change from | Change to | Artboards |
+|---|---|---|
+| #231F20 | Black #000000 | 1, 2, 3, 4, 5 |
+
 ## LLL Circle Patch.ai
 
 All brand colors.

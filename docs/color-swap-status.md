@@ -1,6 +1,6 @@
 # Illustrator Color Swap Status
 
-Checked November 29, 2026 against the files in `source-artwork/`, synced from the shared drive that day. The full list of swaps is in `LTJBSA_Illustrator_Color_Swaps.pdf`, and `color-check.md` is regenerated on every sync. Artboard numbers follow the Illustrator Artboards panel.
+Checked November 30, 2026 against the files in `source-artwork/`, synced from the shared drive that day. The full list of swaps is in `LTJBSA_Illustrator_Color_Swaps.pdf`, and `color-check.md` is regenerated on every sync. Artboard numbers follow the Illustrator Artboards panel.
 
 The logo images in the guide and in `logos/` already show the brand colors, so nothing below blocks designers. These swaps bring the source files in line.
 
@@ -15,7 +15,7 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 | LT Thumderman.ai | Done. |
 | LT Wordmark.ai | Done. |
 | LLL 1952 Logo.ai | Done: red, white, and black versions with no outline. Renamed `LLL 1952 Logo.ai` and moved to `03 LLL/Logos & Icons/LLL 1952 Logo/`. |
-| Storm-Script.ai | Rich black done. The file now has three artboards: black (1), red (2), and pink (3). The guide uses artboards 1 and 2 as supplied. |
+| Storm-Script.ai | Rich black done. The file now has three artboards: black (1), red (2), and pink (3). The guide uses all three as supplied; artboard 3's #FF0099 renders as Storm Pink #FF1493. |
 
 ## Still to Do
 
@@ -26,6 +26,8 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 | Storm-Script.ai | #FF0099 | Storm Pink #FF1493 | 3 |
 
 **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved while Varsity Team was not active, so Illustrator substituted Myriad Pro in the Word Logo (artboards 2 and 3). Activate Varsity Team Bold, reopen the file, confirm the Word Logo text is no longer highlighted as a missing font, make the swaps above, save, and sync again. The repo keeps the earlier version until then.
+
+Not needed for the guide: `LLL LAWRENCE Wordmark.ai` artboards 1 to 5 use #FF3333 and #231F20, but the guide uses only artboards 6, 8, and 9, which are already brand colors.
 
 No changes needed: LT Flag Hat, LT_Logo_beach, MBC Letters and Glove, MBC Logo Flag, MBC Logo Main, MBC Logo Pastel. Special Logos keep their own colors.
 

@@ -2,7 +2,75 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026 (Little League and Competitive Travel Uniforms pages)
+Last updated: November 30, 2026, 11:45 ET (handoff written; guide at 27 pages)
+
+## Handoff: Start Here
+
+Read this section first if you are picking up this work in a new chat. Everything below it is the reference: page order, palette, fonts, logo sources, and how to rebuild.
+
+### Where everything lives
+
+| What | Where |
+|---|---|
+| GitHub repo (private) | `czaradio/ltjbsa_brand_guidelines`, branch `main`. Paul created it; agents push to it. |
+| Paul's local clone | `D:\Code\ltjbsa_brand_guidelines` (Windows). He runs `git pull` there after each push. |
+| Illustrator masters | Google shared drive `G:\Shared drives\Branding and Artwork`, folders `01 LTJBSA` to `07 Fonts`. The Drive copies are the masters; `source-artwork/` holds synced copies. |
+| Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot, last refreshed November 29, 2026), and a `fonts` folder. |
+| Project doc | The claude.ai Project "LTJBSA Brand Guidelines" holds a copy of this file as `claude/brand.md`. Keep it identical to `docs/brand.md`. |
+| Licensed fonts | `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
+| Adobe settings folder | `C:\Users\czaradio\Documents\Settings\Adobe` holds a copy of `LTJBSA_Brand_Color_Swap.jsx`. |
+
+### The routine after every change
+
+1. Edit `src/build_guide.py` (pages), `tools/render_logos.py` (`JOBS`, `MAP`), or `tools/artwork_sources.json` (Drive masters and designer file names).
+2. Rebuild: `python3 tools/render_logos.py <key>` for any changed logo, then export the designer PNGs (`sync_artwork.export_logos`, or `python tools/sync_artwork.py --rebuild` on Paul's PC), then `python3 tools/build_pdf.py`.
+3. Look at every page you touched. Pages are fixed at 8.5 x 11 in and anything past the footer is silently cut off. Render with `pdftoppm -r 50` and view the images.
+4. Update `README.md` page references (Logo Misuse, Content Standards, Using Little League Marks, Logo Fonts, Color Contrast) and this file.
+5. Commit with the session's attribution trailer, then push: `git -c push.negotiate=true push -q origin main`.
+6. Copy the PDF and `brand.md` to `00 Brand Guidelines` (device bridge `device_commit_files`, `force: true`), and write `brand.md` to the Project as `claude/brand.md`.
+7. Send Paul the PDF and a reply in his format (below).
+
+### Working with Paul
+
+- **Reply format:** start with "Summary:" and the direct answer. Then numbered decisions, each with lettered options and one marked "(recommended)". Then concise bullets. He answers by number ("1-a, 2-b"). Before acting on an ambiguous or partial answer, say how you read it.
+- **Complete work only:** full files, no placeholders. Don't reword his text unless asked; propose first.
+- **Standing rules:** see Ground Rules below. The ones most often at risk: never write "L-City", never mention vector files, softball before baseball, Storm then Thunder then MBC, and never recolor a logo.
+- **Precedents:** when a logo comes off the guide, Paul has also removed its designer PNG from `logos/` (Tee Ball, MBC Flag Outline). Ask before removing others.
+
+### Agent environment notes (cloud session with the Claude desktop bridge)
+
+- **The repo** is attached with `add_repo` (push access) and cloned at `/home/claude/ltjbsa_brand_guidelines`. The licensed fonts are not in git: stage them from `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` with `device_stage_files` and copy them into `fonts/licensed/`, or the Logo Fonts page falls back to default fonts.
+- **The G: drive is not mounted in `device_bash`.** Reach it only with `device_list_dir`, `device_stage_files`, and `device_commit_files`. No moves or deletes on G:, so cleanup there is done with a PowerShell script Paul runs. The Google Drive connector cannot see this shared drive.
+- **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Until Paul fixes the Snack Shack file (open item 1), restore it afterward with `git restore` so the Myriad Pro version does not get in.
+- **`device_commit_files`** takes at most 25 MB from a staged path. For bigger files, send them with `SendUserFile` first and commit by `fileUuid`.
+- **Copies through `/mnt/user-data/outputs`** re-encode PNGs, so never copy repo PNGs back to Paul's clone that way. He uses `git pull`.
+
+### Open items (as of November 30, 2026)
+
+| # | Item | Owner | Notes |
+|---|---|---|---|
+| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. |
+| 2 | Storm-Script.ai artboard 3 is #FF0099 in the file. | Paul | Run the color-swap JSX. The guide already shows Storm Pink #FF1493. |
+| 3 | Duplicate fonts in `00 Brand Guidelines\fonts`. | Paul | Run `powershell -ExecutionPolicy Bypass -File "G:\Shared drives\Branding and Artwork\00 Brand Guidelines\fonts\_dup\Move-Duplicates.ps1"`. It moves 35 files into `_dup`. |
+| 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
+| 5 | Rules text for the Competitive Travel Uniforms page. | Paul to decide | Recommended: none. Not yet answered. |
+| 6 | Thunder and LTJBSA Flag outline artboards. | Paul | Not created yet. The MBC Flag outline has since been removed from the guide, so ask whether these are still wanted. |
+| 7 | Designer PNGs that are not shown in the guide: `03-Snack-Shack/Snack-Shack_World-Famous_White.png`, `05-Thunder/Thunder_No-Text_Reverse.png`. | Paul to decide | By precedent, offer to remove them. |
+| 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
+| 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
+| 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
+
+### Decision log, November 29 to 30, 2026 (newest last)
+
+- Reorganized the guide by brand: Primary, Secondary, then Special Edition pages. Removed "Alternate" (now Secondary) and the per-brand Colors and Fonts pages. One Fonts page and one Logo Fonts page.
+- One "Colors" strip per logo page. Removed every rules list on logo pages and the approved-background rule. Restored Using Little League Marks (removed by accident).
+- Approved Pantone colors and minimum print widths (both on the Placement page and in the palette).
+- Never recolor applies to every logo, including Snack Shack. Sponsor logos may appear with ours only on uniforms.
+- Renamed the "Alternate" designer files to "No-Text".
+- Little League: removed Tee Ball; added the LAWRENCE Wordmark (artboards 8, 6, and 9; Boucherie Block Bold); added the Lawrence Little League Uniforms page with an Alleson sizing table. The City Connect jersey and the uniform wordmark colors were left as is.
+- Competitive Travel: Primary labels are Bolt, Thunderman, and Glove (plus "No Text" versions); added the Competitive Travel Uniforms page (ProLook jerseys, Thunder Beach, MBC cap, sizing table); removed the MBC Flag Outline from the guide and from `logos/`.
+- Removed all color and field subtext from tile captions. Wordmark tiles are labeled by outline.
+- Page order: Who We Are, Brand Colors, all logo pages, Placement, Content Standards, Softball Before Baseball, Logo Misuse, Fonts, Logo Fonts, Color Contrast, Photography, Web and Email, Social Media, Emoji.
 
 ## What Exists
 
@@ -40,7 +108,7 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 5. Logo Suite: LTJBSA ("Lawrence L," alone on its row, no subtext); Lawrence Little League (Circle Patch, Est. 1952 red, Script black on white); Competitive Travel (main logos only, team names with no subtext); Snack Shack
 6. LTJBSA Primary Logos (the Lawrence L)
 7. LTJBSA Special Edition Logos (LTJBSA Flag)
-8. Lawrence Little League Primary Logos (main logo)
+8. Lawrence Little League Primary Logos (Circle Patch)
 9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark labeled White and Red Outline (artboard 8, LAWRENCE_RWR), Red Outline (artboard 6, LAWRENCE_BR), and White Outline on black (artboard 9, LAWRENCE_RW); Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
 10. Lawrence Little League Uniforms (added November 30, 2026; see Uniforms below)
 11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
@@ -88,7 +156,7 @@ Notes:
 - **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
 - **Aluminum Grey #F4F6F8** is a light background color. In web and email it is the `--surface` token.
 - **Pantone:** coated matches approved by Paul on November 29, 2026. Red is Warm Red C (he chose it over Bright Red C, the closest match, and 485 C). Dugout Grey is Cool Gray 3 C (over Cool Gray 2 C). The rest were the closest non-metallic match by CIEDE2000, measured against Pantone's published sRGB values.
-- **Minimum print width (Placement page):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in. Embroidery 2 in, or 2.5 in for the Little League main logo and Est. 1952.
+- **Minimum print width (Placement page, Paul approved November 29, 2026):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in. Embroidery 2 in, or 2.5 in for the Little League main logo and Est. 1952.
 - **Designer file names:** the no-text logos are `Storm_No-Text`, `Thunder_No-Text`, `Thunder_No-Text_Reverse`, and `Storm_Pink_No-Text` (renamed from "Alternate" on November 29, 2026).
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
@@ -153,17 +221,17 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Guide image | File | Artboard |
 |---|---|---|
 | LTJBSA logo (The Lawrence L) | Lawrence L Logo.ai (was LTJBSA.ai) | 12 |
-| Little League main | LLL Circle Patch.ai | 1 |
+| Circle Patch (Little League main) | LLL Circle Patch.ai | 1 |
 | Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
 | Est. 1952 red / white / black | LLL 1952 Logo.ai | 1 / 2 / 3 |
 | LAWRENCE Wordmark: red, white, and red (LAWRENCE_RWR) / black with red outline (LAWRENCE_BR) / red with white outline (LAWRENCE_RW) | LLL LAWRENCE Wordmark.ai | 8 / 6 / 9. Artboard 8's artwork runs past its artboard, so it renders with the `grow` option. Artboards 1 to 5 use off-brand #FF3333 and #231F20. Font: Boucherie Block Bold (noted on the Logo Fonts page). |
-| Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
-| Thunder main on black field / no text on black field (not in the guide) | LT Thumderman.ai | 10 / 8 |
+| Thunderman / Thunderman No Text | LT Thumderman.ai | 7 / 5 |
+| Thunderman on black / no text on black (designer file only, not in the guide) | LT Thumderman.ai | 10 / 8 |
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |
-| Storm main / no text / main on black field | Storm Bolt Logo.ai | 21 / 1 / 8 (STORM_Icon_Word_Reverse_BWGR) |
-| Storm Pink main / alternate | Storm Bolt Logo.ai | 22 / 10 |
+| Bolt / Bolt No Text / Bolt on black | Storm Bolt Logo.ai | 21 / 1 / 8 (STORM_Icon_Word_Reverse_BWGR) |
+| Storm Pink main / no text | Storm Bolt Logo.ai | 22 / 10 |
 | Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3, as supplied (#FF0099 renders as Storm Pink #FF1493) |
-| MBC main / glove / reverse | MBC Logo Main.ai | 45 / 25 / 40 |
+| Glove (main) / Glove No Text / Glove on black | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
@@ -195,8 +263,8 @@ From the repo root:
 
 1. `pip install -r requirements.txt` and install Poppler (for `pdftocairo`) and Chrome.
 2. Put the licensed fonts in `fonts/licensed/` (see `fonts/README.md`).
-3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), and the CMYK overrides (`CMYK`). The Contents list is built from each page's `toc=` title, so page numbers update on their own.
-4. If logo artwork changed on the Drive, run `python tools/sync_artwork.py`. It copies changed masters into `source-artwork/` (the mapping is in `tools/artwork_sources.json`), re-renders those logos with `tools/render_logos.py` (artboards in `JOBS`, color swaps in `MAP`), refreshes `logos/`, rebuilds the PDF, and writes `docs/color-check.md`.
+3. Edit `src/build_guide.py`. It holds every page, the palette (`PAL`), the CMYK overrides (`CMYK`), and the Pantone matches (`PMS`). The Contents list is built from each page's `toc=` title, and the page order is the `ORDER` list, so page numbers update on their own.
+4. If logo artwork changed on the Drive, run `python tools/sync_artwork.py` (see the agent notes above for running it from a cloud session). It copies changed masters into `source-artwork/` (the mapping is in `tools/artwork_sources.json`), re-renders those logos with `tools/render_logos.py` (artboards in `JOBS`, color swaps in `MAP`), refreshes `logos/`, rebuilds the PDF, and writes `docs/color-check.md`.
 5. Run `python tools/build_pdf.py` (add `--swaps` to rebuild the swap list too).
 6. Look at every page. Pages are fixed at 8.5 x 11 in, and anything past the footer is cut off.
 

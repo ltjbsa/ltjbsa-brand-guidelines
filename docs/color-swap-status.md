@@ -21,10 +21,9 @@ The logo images in the guide and in `logos/` already show the brand colors, so n
 
 | File | Change from | Change to | Artboards |
 |---|---|---|---|
-| Snack Shack Logo.ai | #EE3C39 (the old red, converted to RGB) | Red #FF0000 | 2 (3 is done on the Drive) |
-| Snack Shack Logo.ai | #221F1F (the old charcoal, converted to RGB) | Charcoal #333333 | 2, 3 |
+| Snack Shack Logo.ai | #221F1F (the old charcoal, converted to RGB) | Charcoal #333333 | 2, 3 (optional: the render already shows #333333) |
 
-**Snack Shack Logo.ai is held back from the repo.** Rechecked November 30 at 1:00 PM ET: the Drive file is unchanged since November 29 (same size and modified time), so the fix has not reached the Drive yet. The November 29 Drive version was saved while Varsity Team was not active, so Illustrator substituted Myriad Pro in the Word Logo (artboards 2 and 3). Activate Varsity Team Bold, reopen the file, confirm the Word Logo text is no longer highlighted as a missing font, make the swaps above, save, and sync again. The repo keeps the earlier version until then.
+**Snack Shack Logo.ai synced November 30, 2026, 1:15 PM ET.** Varsity Team Bold is fixed in the Word Logo and the red is now #FF0000. Only the charcoal swap above is left.
 
 Not needed for the guide: `LLL LAWRENCE Wordmark.ai` artboards 1 to 5 use #FF3333 and #231F20, but the guide uses only artboards 6, 8, and 9, which are already brand colors.
 

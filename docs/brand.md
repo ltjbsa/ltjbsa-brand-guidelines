@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 13:05 ET (Storm-Script and font cleanup done; Snack Shack still pending; guide at 27 pages)
+Last updated: November 30, 2026, 13:20 ET (Snack Shack master synced; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -41,7 +41,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 - **The repo** is attached with `add_repo` (push access) and cloned at `/home/claude/ltjbsa_brand_guidelines`. The licensed fonts are not in git: stage them from `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` with `device_stage_files` and copy them into `fonts/licensed/`, or the Logo Fonts page falls back to default fonts.
 - **The G: drive is not mounted in `device_bash`.** Reach it only with `device_list_dir`, `device_stage_files`, and `device_commit_files`. No moves or deletes on G:, so cleanup there is done with a PowerShell script Paul runs. The Google Drive connector cannot see this shared drive.
-- **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Until Paul fixes the Snack Shack file (open item 1), keep the Myriad Pro version out: copy the staged tree to a scratch folder, overwrite its Snack Shack file with the repo copy from `source-artwork/02-Snack-Shack/`, and point `--drive-root` there (or `git restore` it afterward). Check the fix with `pdffonts` and `tools/ai_colors.py`: artboard 2 should have no #EE3C39 and artboards 2 and 3 no #221F1F.
+- **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Before committing, check any changed master with `tools/ai_colors.py` and a quick `pdftocairo` render, and compare any changed PNG in `logos/` with its previous version. If Paul says he fixed a file but it shows as unchanged, check its modified time with `device_list_dir`: Google Drive may still be uploading it.
 - **`device_commit_files`** takes at most 25 MB from a staged path. For bigger files, send them with `SendUserFile` first and commit by `fileUuid`.
 - **Copies through `/mnt/user-data/outputs`** re-encode PNGs, so never copy repo PNGs back to Paul's clone that way. He uses `git pull`.
 
@@ -49,7 +49,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. Rechecked November 30 at 1:00 PM ET after Paul said he had fixed it: the Drive file is unchanged since November 29 at 5:10 PM (same size, 1,011,699 bytes, and modified time). Likely not saved, saved elsewhere, or still uploading in Google Drive. |
+| 1 | Snack Shack Logo.ai still has #221F1F (old charcoal) on artboards 2 and 3. | Paul, optional | Swap it to Charcoal #333333. Cosmetic only: `MAP` in `render_logos.py` already renders it as #333333, so the guide and `logos/` are correct. |
 | 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
 | 5 | Rules text for the Competitive Travel Uniforms page. | Paul to decide | Recommended: none. Not yet answered. |
 | 6 | Thunder and LTJBSA Flag outline artboards. | Paul | Not created yet. The MBC Flag outline has since been removed from the guide, so ask whether these are still wanted. |
@@ -75,6 +75,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - One-color ink (November 30, Paul chose 1-b): keep "one brand color," meaning any of the 13 palette colors.
 - Full sync (November 30, 12:50 ET): all 16 masters staged from the drive. Fifteen matched the repo. Snack Shack Logo.ai differed but is still the unfixed version, so the repo copy was kept (open item 1). Every logo re-rendered with `--rebuild`; no designer PNG changed, and `logos/` matches the `logo_exports` list exactly (nothing missing, nothing extra). `docs/color-check.md` unchanged.
 - Recheck (November 30, 1:00 PM ET): Storm-Script.ai fixed on the Drive (artboard 3 is now #FF1493) and synced; renders unchanged. Font cleanup done: `00 Brand Guidelines\fonts\_dup` holds 35 files (23 in `top-level`, 12 in `licensed`). Snack Shack Logo.ai still unchanged on the Drive (open item 1). Open items 2 (Storm-Script) and 3 (fonts) closed; later items keep their numbers.
+- Snack Shack synced (November 30, 1:15 PM ET): the Drive file was saved at 1:08 PM. Varsity Team Bold is embedded and the Word Logo renders in it; #EE3C39 is gone (now Red #FF0000). #221F1F is still on artboards 2 and 3 but renders as Charcoal #333333 (open item 1, optional). `Snack-Shack_Word-Logo.png` re-rendered and matches the previous image. The repo no longer holds back any master.
 
 ## What Exists
 

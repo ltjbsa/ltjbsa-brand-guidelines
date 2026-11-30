@@ -8,7 +8,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 
 | Deliverable | Description |
 |---|---|
-| `LTJBSA_Brand_Guidelines.pdf` | The 25-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `LTJBSA_Brand_Guidelines.pdf` | The 24-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
 | `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
 | This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
 | `docs/brand.md` | This file. |

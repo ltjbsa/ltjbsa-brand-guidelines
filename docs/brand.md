@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 13:35 ET (Color Mapper script; guide at 27 pages)
+Last updated: November 30, 2026, 16:45 ET (Artboard Renamer script; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -18,7 +18,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot, last refreshed November 29, 2026), and a `fonts` folder. |
 | Project doc | The claude.ai Project "LTJBSA Brand Guidelines" holds a copy of this file as `claude/brand.md`. Keep it identical to `docs/brand.md`. |
 | Licensed fonts | `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
-| Adobe settings folder | `C:\Users\czaradio\Documents\Settings\Adobe` holds a copy of `LTJBSA_Brand_Color_Swap.jsx` (the LTJBSA Color Mapper). Copy it there after every change to the script (a connected folder, so `device_commit_files` works). |
+| Adobe settings folder | `C:\Users\czaradio\Documents\Settings\Adobe` holds copies of `LTJBSA_Brand_Color_Swap.jsx` (the LTJBSA Color Mapper) and `LTJBSA_Artboard_Renamer.jsx`. Copy them there after every change to either script (a connected folder, so `device_commit_files` works). |
 
 ### The routine after every change
 
@@ -57,7 +57,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
 | 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
 | 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
-| 11 | First real run of the Color Mapper in Illustrator. | Paul | Only tested against mocks. Watch for: the swatch chips drawing, the palette picker, Show selecting artwork, and the summary. Fix anything found in the script, rerun the tests, and copy it to the Adobe settings folder. |
+| 11 | First real run of the Color Mapper and the Artboard Renamer in Illustrator. | Paul | Only tested against mocks. Watch for: the swatch chips drawing, the palette picker, Show selecting artwork, and the summary. Fix anything found in the script, rerun the tests, and copy it to the Adobe settings folder. |
 
 ### Decision log, November 29 to 30, 2026 (newest last)
 
@@ -78,6 +78,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Recheck (November 30, 1:00 PM ET): Storm-Script.ai fixed on the Drive (artboard 3 is now #FF1493) and synced; renders unchanged. Font cleanup done: `00 Brand Guidelines\fonts\_dup` holds 35 files (23 in `top-level`, 12 in `licensed`). Snack Shack Logo.ai still unchanged on the Drive (open item 1). Open items 2 (Storm-Script) and 3 (fonts) closed; later items keep their numbers.
 - Snack Shack synced (November 30, 1:15 PM ET): the Drive file was saved at 1:08 PM. Varsity Team Bold is embedded and the Word Logo renders in it; #EE3C39 is gone (now Red #FF0000). #221F1F is still on artboards 2 and 3 but renders as Charcoal #333333 (open item 1, optional). `Snack-Shack_Word-Logo.png` re-rendered and matches the previous image. The repo no longer holds back any master.
 - Color Mapper (November 30, 1:35 PM ET, Paul asked for a universal tool): `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx` was rewritten, same file name. It works on any Illustrator file: lists every color (paths, text, global/spot and plain swatches) with a swatch, value, and use counts; the user maps each to one of the 13 brand colors from a clickable palette, or keeps it; old LTJBSA colors (`KNOWN`, identical to `MAP`) and remembered choices are pre-filled; Suggest nearest uses CIE Lab distance; Show selects the artwork; scope can be the selection. Choices are saved to `Folder.userData/LTJBSA/color_map.txt`. Gradients, patterns, images, and symbols are counted, not changed. Tests: `node tools/illustrator/test_color_mapper.js` (pure helpers, KNOWN vs MAP, and a full mock run). Not yet run in real Illustrator.
+- Artboard Renamer (November 30, 4:45 PM ET, Paul chose 1-a, 2-b, 3-a with "_t", 4-a): `tools/illustrator/LTJBSA_Artboard_Renamer.jsx` names artboards `PREFIX_Name_SUFFIX`. Suffix = background color (a filled shape covering 98% or more of the artboard) first, then other colors by area, each once; no background adds a separate lowercase `_t` (Paul's choice, matching files like `..._Black_t.png`). Black is **K** (Paul chose K over B; older names such as `LAWRENCE_BR` and `BWGR` use B). Letters: R, W, K, C Charcoal, G Dugout Grey, LG, AG, LB, LP, Y, EB, **DG Carroll Green** (the agent changed CG to DG because C+G would read the same), P Storm Pink, X off-brand. Global Prefix and Name; each row can override Name and Suffix, toggle `_t`, or be left alone; empty artboards skipped by default; duplicates get `_2`. Tests: `node tools/illustrator/test_artboard_renamer.js` (also checks its colors match the Color Mapper's).
 
 ## What Exists
 
@@ -223,7 +224,7 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 
 ## Logo Source Map
 
-The originals live in `source-artwork/` in this repo. The working copies are in the shared drive `G:\Shared drives\Branding and Artwork\<brand>\Logos & Icons\`. Artboard numbers follow the Illustrator Artboards panel order. Name suffixes: K or B = black, R = red, W = white, G = grey, T = transparent background.
+The originals live in `source-artwork/` in this repo. The working copies are in the shared drive `G:\Shared drives\Branding and Artwork\<brand>\Logos & Icons\`. Artboard numbers follow the Illustrator Artboards panel order. Name suffixes in the existing files: K or B = black, R = red, W = white, G = grey, T = transparent background. New names from the Artboard Renamer use K for black and `_t` for a clear background (see the README letter table).
 
 | Guide image | File | Artboard |
 |---|---|---|

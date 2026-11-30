@@ -102,6 +102,8 @@ tools/
   build_pdf.py                   Builds the PDFs with headless Chrome
   illustrator/LTJBSA_Brand_Color_Swap.jsx   LTJBSA Color Mapper: lists every color in an Illustrator file and maps it to a brand color
   illustrator/test_color_mapper.js          Tests for the Color Mapper (node tools/illustrator/test_color_mapper.js)
+  illustrator/LTJBSA_Artboard_Renamer.jsx   Names artboards PREFIX_Name_SUFFIX from the brand colors on each one
+  illustrator/test_artboard_renamer.js      Tests for the Artboard Renamer
   ai_colors.py                   Lists the colors on each artboard of an .ai file
   ai_artboards.py                Reads artboard names from an .ai file
 ```
@@ -183,6 +185,29 @@ What `sync_artwork.py` does:
 It changes fills and strokes on paths (including inside groups and compound paths), live text, and swatches. A global or spot swatch is changed in the Swatches panel, which updates every use, and is renamed to the brand color. Locked or hidden items and layers are opened only while it runs. It does not change gradients, patterns, images, or artwork inside symbols; it counts them so you can check them by hand. In a CMYK file it uses the guide's CMYK values, and in an RGB file the hex values. Special Edition logo files ask before opening, since they keep their own colors.
 
 Choices are remembered (turn off **Remember my choices**) in `LTJBSA\color_map.txt` in your Adobe user data folder. The built-in list of old LTJBSA colors (`KNOWN`) matches `MAP` in `tools/render_logos.py`; update both together. `node tools/illustrator/test_color_mapper.js` checks that, along with the script's logic against a mock document.
+
+### 3b. Naming Artboards by Color (the Artboard Renamer)
+
+`tools/illustrator/LTJBSA_Artboard_Renamer.jsx` names each artboard `PREFIX_Name_SUFFIX`, where the suffix lists the brand colors on that artboard. Example: `STORM_Bolt_KWGR` is a black background with white, grey, and red; `STORM_Bolt_RWK_t` has a clear background.
+
+1. Run the Color Mapper first if the file has off-brand colors (they show as **X**).
+2. **File > Scripts > Other Script...** and choose `LTJBSA_Artboard_Renamer.jsx`.
+3. Type a **Prefix** (for example STORM) and a **Name** (for example Bolt). Each row has its own Name and Suffix boxes, a **_t** checkbox, and a checkbox to leave that artboard alone. Empty artboards are skipped unless you clear **Skip empty artboards**.
+4. Check the **New name** column, then click **Rename**. To undo before saving, use **File > Revert**.
+
+Suffix rules: the background (a filled shape covering the whole artboard) comes first, then the other colors from largest area to smallest, each once. No background adds `_t` at the end. Duplicate names get `_2`, `_3`. Gradients, patterns, and images are not counted; the row notes them.
+
+| Letter | Color | Letter | Color |
+|---|---|---|---|
+| R | Lawrence Red | LB | Light Blue |
+| W | Lawrence White | LP | Light Purple |
+| K | Lawrence Black | Y | Softball Yellow |
+| C | Charcoal | EB | Ewing Blue |
+| G | Dugout Grey | DG | Carroll Green |
+| LG | LTJBSA Grey | P | Storm Pink |
+| AG | Aluminum Grey | X | Not a brand color |
+
+No two-letter code starts with a one-letter code, so a suffix always reads one way (Carroll Green is DG, not CG, because CG would also read as Charcoal plus Dugout Grey). `node tools/illustrator/test_artboard_renamer.js` checks this and that the colors match the Color Mapper's.
 
 ### 4. Guide Text, Colors, or Page Layout Changed
 

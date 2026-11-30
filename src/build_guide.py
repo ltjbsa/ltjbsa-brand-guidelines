@@ -262,13 +262,13 @@ page(f"""
 """, toc="Lawrence Little League Primary Logos")
 
 page(f"""
-{head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, wordmark, and script versions of the Lawrence Little League logo.')}
+{head('Logos', 'Lawrence Little League Secondary Logos', 'The Est. 1952, wordmark, script, and Tee Ball versions of the Lawrence Little League logo.')}
 {chips('Lawrence Red', 'Lawrence Black', 'Lawrence White')}
 <h2>Est. 1952</h2>
 <div class="grid3">
-  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Red', h='1.45in')}
-  {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', h='1.45in')}
-  {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.45in', border=False)}
+  {tile(logo('ll52_red', w='92%'), bg='#FFFFFF', label='Red', h='1.2in')}
+  {tile(logo('ll52_black', w='92%'), bg='#FFFFFF', label='Black', h='1.2in')}
+  {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.2in', border=False)}
 </div>
 <h2>Wordmark</h2>
 <div class="grid3">
@@ -278,9 +278,13 @@ page(f"""
 </div>
 <h2>Script</h2>
 <div class="grid3">
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', h='1.3in', border=False)}
-  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', h='1.3in')}
-  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', h='1.3in')}
+  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', h='1.1in', border=False)}
+  {tile('<img src="logos/script_thin.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='Script', h='1.1in')}
+  {tile('<img src="logos/script_allstars.png" style="width:100%;height:auto;max-height:none">', bg='#FFFFFF', label='All-Stars Script', h='1.1in')}
+</div>
+<h2>Tee Ball</h2>
+<div class="grid3">
+  {tile(logo('teeball', h='1.0in'), bg='#FFFFFF', label='Tee Ball', h='1.15in')}
 </div>
 """, toc="Lawrence Little League Secondary Logos")
 
@@ -468,10 +472,11 @@ page(f"""
 {head('Logos', 'Snack Shack Primary Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
 <h2>World-Famous</h2>
-<div class="grid3">
+<div class="grid4" style="grid-template-columns:repeat(2,1fr);gap:.15in">
   {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
   {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
   {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
+  {tile(logo('snack_wf_white', h='1.8in'), bg='#000000', label='World-Famous', h='2.0in', border=False)}
 </div>
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
@@ -505,9 +510,13 @@ page(f"""
 <div class="two">
   <div>
     <h2>Clear Space</h2>
-    <p>Keep text and other elements at least 16 px away from the edge of the logo image.</p>
-    <div class="csdemo"><div class="csbox"><img src="logos/lcity.png" style="width:110px;display:block"></div></div>
-    <p class="note">Shown at 110 px wide with 16 px of clear space (dashed).</p>
+    <div style="display:flex;gap:.15in;align-items:flex-start">
+      <div>
+        <p>Keep clear space on every side equal to at least 15% of the logo&#8217;s width. Never less than 16 px on screen or 0.125 in in print.</p>
+        <p class="note">Shown at 110 px wide with 16 px (15%) of clear space (dashed). A 2 ft banner logo needs about 3.6 in.</p>
+      </div>
+      <div class="csdemo" style="padding:0;flex:none"><div class="csbox"><img src="logos/lcity.png" style="width:110px;display:block"></div></div>
+    </div>
     <h2>Size</h2>
     <ul>
       <li><b>Email headers:</b> the LTJBSA logo is 140 px wide on every email.</li>
@@ -519,6 +528,11 @@ page(f"""
       <li>Use only the logos shown in this guide. A logo that is not in this guide is not used.</li>
       <li>Never recolor, rotate, crop, stretch, add shadows to, or change the opacity of any logo.</li>
     </ul>
+    <h2>Embroidery and One-Color Printing</h2>
+    <ul>
+      <li>The Lawrence L, the Little League Circle Patch, and the travel No Text logos may be used for embroidery or one-color printing.</li>
+      <li>For one-color printing, use a one-color file approved by LTJBSA. Never make one yourself.</li>
+    </ul>
   </div>
   <div>
     <h2>Minimum Print Width</h2>
@@ -529,6 +543,7 @@ page(f"""
       <tr><td>Little League main</td><td>1 in</td><td>2.5 in</td></tr>
       <tr><td>Travel main logos</td><td>1 in</td><td>2 in</td></tr>
       <tr><td>Snack Shack World-Famous</td><td>1 in</td><td>2 in</td></tr>
+      <tr><td>Tee Ball</td><td>1 in</td><td>2.5 in</td></tr>
       <tr><td>Little League Est. 1952</td><td>1.25 in</td><td>2.5 in</td></tr>
       <tr><td>Storm Script, Thunder Wordmark,<br>MBC Letters and Glove</td><td>1.25 in</td><td>2 in</td></tr>
       <tr><td>Snack Shack Word Logo</td><td>1.5 in</td><td>2 in</td></tr>
@@ -536,24 +551,17 @@ page(f"""
     <h2>Which Logo to Use</h2>
     <table class="tbl sm">
       <tr><th>Content</th><th>Logo</th></tr>
-      <tr><td>The league as a whole; every email header</td><td>LTJBSA</td></tr>
-      <tr><td>Little League program content</td><td>Lawrence Little League</td></tr>
-      <tr><td>Storm team content</td><td>Lawrence Storm</td></tr>
-      <tr><td>Thunder team content</td><td>Lawrence Thunder</td></tr>
-      <tr><td>Mercer Baseball Club content</td><td>Mercer Baseball Club</td></tr>
-      <tr><td>Snack Shack content</td><td>Snack Shack</td></tr>
+      <tr><td>The league as a whole; every email header</td><td style="white-space:nowrap">LTJBSA</td></tr>
+      <tr><td>Little League program content</td><td style="white-space:nowrap">Lawrence Little League</td></tr>
+      <tr><td>Storm team content</td><td style="white-space:nowrap">Lawrence Storm</td></tr>
+      <tr><td>Thunder team content</td><td style="white-space:nowrap">Lawrence Thunder</td></tr>
+      <tr><td>Mercer Baseball Club content</td><td style="white-space:nowrap">Mercer Baseball Club</td></tr>
+      <tr><td>Tee Ball program content</td><td style="white-space:nowrap">Tee Ball</td></tr>
+      <tr><td>Snack Shack content</td><td style="white-space:nowrap">Snack Shack</td></tr>
+      <tr><td>A themed tournament or special event, with LTJBSA approval</td><td style="white-space:nowrap">Special Edition</td></tr>
     </table>
   </div>
 </div>
-<h2>Logos Together</h2>
-<p>Any LTJBSA logo may appear with any other LTJBSA logo. Sponsor logos never appear with them, except on uniforms. Logos shown together must be the same size.</p>
-<div class="together">
-  <div class="tg"><img src="logos/lcity.png" style="height:.7in"></div>
-  <div class="tg"><img src="logos/lll1952.png" style="height:.7in"></div>
-  <div class="tg"><img src="logos/storm_main.png" style="height:.7in"></div>
-  <div class="tg"><img src="logos/thunder_main_l.png" style="height:.7in"></div>
-</div>
-<p class="note">Four logos at the same size.</p>
 """, toc="Placement, Size, and Clear Space")
 
 # ================= PAGE 8: MISUSE =================
@@ -578,10 +586,19 @@ page(f"""
   {dont(M('lcity', 'filter:drop-shadow(3px 0 0 #66CCFF) drop-shadow(-3px 0 0 #66CCFF) drop-shadow(0 3px 0 #66CCFF) drop-shadow(0 -3px 0 #66CCFF)'), "Don't add an outline")}
   {dont('<img src="logos/lll1952.png" style="height:1.15in;max-width:60%"><img src="logos/storm_alt.png" style="height:.5in;max-width:30%;margin-left:.08in">', "Don't mix logo sizes")}
 </div>
+<h2>Logos Together</h2>
+<p>Any LTJBSA logo may appear with any other LTJBSA logo. Sponsor logos never appear with them, except on uniforms. Logos shown together must be the same size.</p>
+<div class="together">
+  <div class="tg"><img src="logos/lcity.png" style="height:.5in"></div>
+  <div class="tg"><img src="logos/lll1952.png" style="height:.5in"></div>
+  <div class="tg"><img src="logos/storm_main.png" style="height:.5in"></div>
+  <div class="tg"><img src="logos/thunder_main_l.png" style="height:.5in"></div>
+</div>
+<p class="note">Four logos at the same size.</p>
 <h2>Quick Checks Before You Export</h2>
 <ul>
   <li>Is the logo one of the approved files, unmodified?</li>
-  <li>Is there at least 16 px of clear space, and is it at least 80 px wide?</li>
+  <li>Is the clear space at least 15% of the logo&#8217;s width (16 px minimum), and is the logo at least 80 px wide?</li>
   <li>If it appears with other logos, are they all the same size?</li>
 </ul>
 """, toc="Logo Misuse")
@@ -683,6 +700,7 @@ page(f"""
 {group('Core', 'Core')}
 {group('Neutrals', 'Neutral', 4)}
 {group('Accents', 'Accent', 6)}
+<p class="note">CMYK values for Lawrence Red, Lawrence Black, Dugout Grey, and LTJBSA Grey come from our source files; the rest are standard conversions. Lawrence Red shifts in CMYK and sublimation, so print spot colors with the Pantone match where you can, and always get a proof before a large print run.</p>
 """, toc="Brand Colors")
 
 # ================= PAGE 10: CONTRAST =================

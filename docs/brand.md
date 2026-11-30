@@ -35,7 +35,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - **Reply format:** start with "Summary:" and the direct answer. Then numbered decisions, each with lettered options and one marked "(recommended)". Then concise bullets. He answers by number ("1-a, 2-b"). Before acting on an ambiguous or partial answer, say how you read it.
 - **Complete work only:** full files, no placeholders. Don't reword his text unless asked; propose first.
 - **Standing rules:** see Ground Rules below. The ones most often at risk: never write "L-City", never mention vector files, softball before baseball, Storm then Thunder then MBC, and never recolor a logo.
-- **Precedents:** when a logo comes off the guide, Paul has also removed its designer PNG from `logos/` (Tee Ball, MBC Flag Outline). Ask before removing others.
+- **Precedents:** when a logo comes off the guide, Paul has also removed its designer PNG from `logos/` (MBC Flag Outline; Tee Ball was removed and then restored). Ask before removing others.
 
 ### Agent environment notes (cloud session with the Claude desktop bridge)
 
@@ -55,11 +55,11 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
 | 5 | Rules text for the Competitive Travel Uniforms page. | Paul to decide | Recommended: none. Not yet answered. |
 | 6 | Thunder and LTJBSA Flag outline artboards. | Paul | Not created yet. The MBC Flag outline has since been removed from the guide, so ask whether these are still wanted. |
-| 7 | Designer PNGs that are not shown in the guide: `03-Snack-Shack/Snack-Shack_World-Famous_White.png`, `05-Thunder/Thunder_No-Text_Reverse.png`. | Paul to decide | By precedent, offer to remove them. |
+| 7 | Designer PNG not shown in the guide: `05-Thunder/Thunder_No-Text_Reverse.png` (the white World-Famous is now on the Snack Shack page). | Paul to decide | By precedent, offer to remove them. |
 | 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
 | 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
 | 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
-| 11 | Placement page "Which Logo to Use" has no row for Tee Ball content or for Special Edition logos. | Paul to decide | Raised in a November 30 source review. Ask which logo Tee Ball content uses; offer a Special Edition row ("A themed tournament or special event, with LTJBSA approval"). |
+| 11 | One-color files for the Lawrence L, Circle Patch, and travel No Text logos. | Paul | The Placement page says one-color printing uses a one-color file approved by LTJBSA (never recolor), but none exist yet. Confirm 15% clear space (vs 20%) and whether embroidery is limited to those three logos. |
 
 ### Decision log, November 29 to 30, 2026 (newest last)
 
@@ -73,6 +73,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Removed all color and field subtext from tile captions. Wordmark tiles are labeled by outline.
 - Page order: Who We Are, Brand Colors, all logo pages, Placement, Content Standards, Softball Before Baseball, Logo Misuse, Fonts, Logo Fonts, Color Contrast, Photography, Web and Email, Social Media, Emoji.
 - Source review fixes (November 30): "softball glove emoji" corrected to the softball emoji 🥎; the Color Contrast note now points to the Web and Email Color System page by name (it said "next page," which broke when Photography moved); Content Standards lists Storm before Thunder and now includes Snack Shack; the Emoji Reference Programs table lists 🥎 before ⚾ (the design system's own table has ⚾ first). Avoid "next page" references; name the page instead.
+- Second review (November 30): Tee Ball logo restored (LL Secondary page, designer file, Which Logo to Use row, 1 in print / 2.5 in embroidery). Which Logo to Use has a Special Edition row. White World-Famous added to the Snack Shack page (on black). Clear space is now 15% of logo width, never under 16 px or 0.125 in. Embroidery and One-Color Printing section added to the Placement page (Lawrence L, Circle Patch, travel No Text). Logos Together moved to the Logo Misuse page to make room. CMYK proofing and Pantone note added to Brand Colors. Pantone and print minimums were already in place.
 
 ## What Exists
 
@@ -111,18 +112,18 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 6. LTJBSA Primary Logos (the Lawrence L)
 7. LTJBSA Special Edition Logos (LTJBSA Flag)
 8. Lawrence Little League Primary Logos (Circle Patch)
-9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark labeled White and Red Outline (artboard 8, LAWRENCE_RWR), Red Outline (artboard 6, LAWRENCE_BR), and White Outline on black (artboard 9, LAWRENCE_RW); Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
+9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark labeled White and Red Outline (artboard 8, LAWRENCE_RWR), Red Outline (artboard 6, LAWRENCE_BR), and White Outline on black (artboard 9, LAWRENCE_RW); Script red field, Script black, All-Stars Script; Tee Ball). Tee Ball was removed and restored on November 30, 2026.
 10. Lawrence Little League Uniforms (added November 30, 2026; see Uniforms below)
 11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
 12. Competitive Travel Primary Logos. Labels (Paul, November 30, 2026): Storm "Bolt", "Bolt" (black field), "Bolt No Text"; Thunder "Thunderman", "Thunderman" (black field), "Thunderman No Text"; MBC "Glove", "Glove" (black field), "Glove No Text".
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
 14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page and from the designer `logos/` folder on November 30, 2026.
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
-16. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
-17. Placement, Size, and Clear Space
+16. Snack Shack Primary Logos (World-Famous white on red, white on black, black, white on black field; Word Logo). Snack Shack has no Secondary page.
+17. Placement, Size, and Clear Space (clear space 15% of width; Size; Logo Files; Embroidery and One-Color Printing; Minimum Print Width; Which Logo to Use)
 18. Content Standards for Our Marks
 19. Softball Before Baseball
-20. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+20. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo; Logos Together; Quick Checks)
 21. Fonts (headlines, body, web and email sizes)
 22. Logo Fonts (grouped by brand)
 23. Color Contrast
@@ -158,7 +159,7 @@ Notes:
 - **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
 - **Aluminum Grey #F4F6F8** is a light background color. In web and email it is the `--surface` token.
 - **Pantone:** coated matches approved by Paul on November 29, 2026. Red is Warm Red C (he chose it over Bright Red C, the closest match, and 485 C). Dugout Grey is Cool Gray 3 C (over Cool Gray 2 C). The rest were the closest non-metallic match by CIEDE2000, measured against Pantone's published sRGB values.
-- **Minimum print width (Placement page, Paul approved November 29, 2026):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in. Embroidery 2 in, or 2.5 in for the Little League main logo and Est. 1952.
+- **Minimum print width (Placement page, Paul approved November 29, 2026):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in; Tee Ball 1 in. Embroidery 2 in, or 2.5 in for the Little League main logo, Est. 1952, and Tee Ball.
 - **Designer file names:** the no-text logos are `Storm_No-Text`, `Thunder_No-Text`, `Thunder_No-Text_Reverse`, and `Storm_Pink_No-Text` (renamed from "Alternate" on November 29, 2026).
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
@@ -204,7 +205,7 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 - **Paul's rules on the page:** uniforms are two colors, in any colors; every uniform has the LLL Circle Patch on the left sleeve; a sponsor name or logo may appear on the back and the right sleeve.
 - **Placement and Size table (from the Alleson mockups):** LAWRENCE wordmark upper front 3 in tall; front number lower right 3 in; Circle Patch left mid sleeve 3 in; sponsor logo right mid sleeve 3 in; sponsor name upper back 2 in; sponsor logo upper back 3 in; back number center back 8 in. Numbers and sponsor names use Alleson's Elite font. One mockup (men's Electric Green, page 2) has the wordmark at 2.5 in; the other six say 3 in. The City Connect PDF has no text layer, so its sizes weren't read.
 - **Left as is, at Paul's direction (November 30, 2026):** the City Connect jersey is three colors, has the Township seal (not the Circle Patch) on the left sleeve and the Lawrence L on the right, and uses the script on the front. The wordmark appears in each uniform's colors; the guide does not call this out as an exception to "never recolor."
-- **Tee Ball:** removed from the guide and from the designer `logos/` folder on November 30, 2026.
+- **Tee Ball:** removed on November 30, 2026, then restored the same day at Paul's request (LL Secondary page; `logos/02-Little-League/LLL_Tee-Ball.png`).
 - **Examples:** front and back mockups from Alleson (the vendor), taken from two PDFs Paul supplied on November 30, 2026 (`2025 LLB Minors AAA-2` and `City Connect Jersey`). The images are in `src/build/uniforms/`. Shown: Scarlet and White (Chick-fil-A Lawrenceville on the back), Electric Green and Navy (Pickup Power Washing logo on the back), Royal and Vintage White (Children's Hospital of Philadelphia logo on the back), Charcoal and Electric Blue (Kampus Klothes on the back), and the Lawrence City Connect jersey (red, white, and ice; script front, player name on the back). The Gorecki Construction logo is on the right sleeve of the four standard mockups.
 - **Duplicates skipped:** the AAA-2 PDF has seven pages but five colorways; pages 1 and 4 (Scarlet), 2 and 5 (Green), and 3 and 7 (Royal) repeat. Page 4 was used for Scarlet because it shows a sponsor name on the back.
 
@@ -238,7 +239,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
 
-Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide or the designer folder), the official Little League logo (shown on the Using Little League Marks page), the softball and baseball wordmarks, and the We Are graphic.
+Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo (shown on the Using Little League Marks page), the softball and baseball wordmarks, and the We Are graphic.
 
 ## Illustrator Color Swaps (summary)
 

@@ -17,7 +17,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | Folder | What's in it |
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
-| [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, and the official Little League program logo |
+| [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, and the official Little League program logo |
 | [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |
@@ -62,7 +62,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
   - Dugout Grey is the grey inside the Thunder, Storm, and Little League logos.
   - LTJBSA Grey appears only in the Lawrence L ribbon.
   - Aluminum Grey is the light logo background.
-- **CMYK:** the values for Red, Black, Dugout Grey, and LTJBSA Grey come from our source files. White is no ink. The other CMYK values are standard conversions, so proof before a big print run.
+- **CMYK:** the values for Red, Black, Dugout Grey, and LTJBSA Grey come from our source files. White is no ink. The other CMYK values are standard conversions, so proof before a big print run. The Brand Colors page in the PDF now carries this note.
 - **Pantone:** coated (C) matches, chosen by eye against the screen colors. Confirm with your vendor against a physical Pantone guide or a printed sample before a large order.
 
 ## Fonts

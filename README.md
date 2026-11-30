@@ -192,6 +192,8 @@ Artboard Renamer codes (in `tools/check_palette.py`):
 
 A clear background adds `_t`. Carroll Green is DG, not CG, because CG would also read as Charcoal plus Dugout Grey.
 
+Five colors are marked `print`: Lawrence Red, White, Black, Dugout Grey, and LTJBSA Grey have CMYK values set for print in the guide, so the Palette Editor never recalculates them. Don't change LTJBSA colors in the Palette Editor: change the guide, then regenerate, so the guide and the palette stay the same.
+
 ### 4. Guide Text, Colors, or Page Layout Changed
 
 ```powershell

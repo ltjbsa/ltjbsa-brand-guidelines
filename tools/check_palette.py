@@ -28,12 +28,13 @@ def guide_values():
     src = open(os.path.join(ROOT, "src", "build_guide.py"), encoding="utf-8").read()
     ns = {}
     exec(src[src.index("PAL = ["):src.index("def lum")], ns)
-    colors = [(n, h.upper(), ns["cmyk"](h).replace(" ", "")) for n, h, _g in ns["PAL"]]
+    # Colors with CMYK set in build_guide.py's CMYK table are print values, not conversions: marked "print".
+    colors = [(n, h.upper(), ns["cmyk"](h).replace(" ", ""), h.upper() in ns["CMYK"]) for n, h, _g in ns["PAL"]]
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     rsrc = open(os.path.join(ROOT, "tools", "render_logos.py"), encoding="utf-8").read()
     mns = {}
     exec(rsrc[rsrc.index("MAP = {"):rsrc.index("# CMYK colors that stay")], mns)
-    name_by_hex = {h: n for n, h, _c in colors}
+    name_by_hex = {h: n for n, h, _c, _p in colors}
     swaps = []
     for key, hexv in mns["MAP"].items():
         kind, vals = key[0], key[1:]
@@ -43,17 +44,18 @@ def guide_values():
 
 def render():
     colors, swaps = guide_values()
-    w = max(len(n) for n, _h, _c in colors)
+    w = max(len(n) for n, _h, _c, _p in colors)
     lines = [
         "# LTJBSA palette for the czapps Illustrator scripts (Color Mapper, Artboard Renamer).",
         "# Generated from src/build_guide.py (PAL, CMYK) and tools/render_logos.py (MAP) by",
         "# tools/check_palette.py --write. Edit those, not this file, then regenerate.",
+        "# \"print\" marks CMYK values set for print in the guide (not converted from hex).",
         "",
         "name: LTJBSA",
         "",
     ]
-    for n, h, c in colors:
-        lines.append(f"color: {n.ljust(w)} | {h} | {c.ljust(11)} | {CODES[n]}")
+    for n, h, c, pr in colors:
+        lines.append(f"color: {n.ljust(w)} | {h} | {c.ljust(11)} | {CODES[n]}" + (" | print" if pr else ""))
     lines.append("")
     lines += [f"swap: {s}" for s in swaps]
     lines.append("")

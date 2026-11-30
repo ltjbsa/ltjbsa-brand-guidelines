@@ -1,15 +1,16 @@
 # LTJBSA palette for the czapps Illustrator scripts (Color Mapper, Artboard Renamer).
 # Generated from src/build_guide.py (PAL, CMYK) and tools/render_logos.py (MAP) by
 # tools/check_palette.py --write. Edit those, not this file, then regenerate.
+# "print" marks CMYK values set for print in the guide (not converted from hex).
 
 name: LTJBSA
 
-color: Lawrence Red    | #FF0000 | 0,100,100,0 | R
-color: Lawrence White  | #FFFFFF | 0,0,0,0     | W
-color: Lawrence Black  | #000000 | 0,0,0,100   | K
+color: Lawrence Red    | #FF0000 | 0,100,100,0 | R | print
+color: Lawrence White  | #FFFFFF | 0,0,0,0     | W | print
+color: Lawrence Black  | #000000 | 0,0,0,100   | K | print
 color: Charcoal        | #333333 | 0,0,0,80    | C
-color: Dugout Grey     | #CCCCCC | 0,0,0,20    | G
-color: LTJBSA Grey     | #B2B3B2 | 31,24,25,0  | LG
+color: Dugout Grey     | #CCCCCC | 0,0,0,20    | G | print
+color: LTJBSA Grey     | #B2B3B2 | 31,24,25,0  | LG | print
 color: Aluminum Grey   | #F4F6F8 | 2,1,0,3     | AG
 color: Light Blue      | #66CCFF | 60,20,0,0   | LB
 color: Light Purple    | #898293 | 7,12,0,42   | LP

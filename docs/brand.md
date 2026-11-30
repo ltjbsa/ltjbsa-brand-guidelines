@@ -8,7 +8,7 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 
 | Deliverable | Description |
 |---|---|
-| `LTJBSA_Brand_Guidelines.pdf` | The 24-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
+| `LTJBSA_Brand_Guidelines.pdf` | The 25-page guide for designers: logos, colors, fonts, usage rules. It replaces the old Lawrence Thunder color guide (2021), which is retired. |
 | `docs/LTJBSA_Illustrator_Color_Swaps.pdf` | A per-file list of color swaps Paul makes in the original Illustrator files so they match the guide. |
 | This git repository | Everything above plus the Illustrator sources, logo PNGs, fonts, and the scripts that build the guide. See the README. |
 | `docs/brand.md` | This file. |
@@ -25,10 +25,10 @@ Last updated: November 29, 2026 (guide reorganized by brand)
 - Use only logo versions Paul supplied or approved. Never invent variants.
 - Any LTJBSA logo may appear with any other LTJBSA logo, at the same size. Sponsor logos never appear with them.
 - Softball always comes before baseball.
-- Snack Shack logos may be recolored. The guide does not say so, and it has no "never recolor" rule for them.
+- Never recolor any logo. This applies to every logo, Snack Shack included (Paul, November 29, 2026).
 - Bahnschrift is not used anywhere.
 
-## Page Order (24 pages)
+## Page Order (25 pages)
 
 Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
@@ -37,27 +37,28 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 3. Who We Are
 4. Brand Colors
 5. Logo Suite: LTJBSA (alone on its row); Lawrence Little League (Main, Est. 1952 red, Script on red field); Competitive Travel (main logos only); Snack Shack
-6. LTJBSA Primary Logos (the Lawrence L; Approved Backgrounds)
+6. LTJBSA Primary Logos (the Lawrence L)
 7. LTJBSA Special Edition Logos (LTJBSA Flag)
-8. Lawrence Little League Primary Logos (main; Approved Backgrounds for the Main Logo)
+8. Lawrence Little League Primary Logos (main logo)
 9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Script red field, Script black, All-Stars Script; Tee Ball)
-10. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
-11. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
-12. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
-13. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
-14. Placement, Size, and Clear Space
-15. Content Standards for Our Marks
-16. Softball Before Baseball
-17. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
-18. Fonts (headlines, body, web and email sizes)
-19. Logo Fonts (grouped by brand)
-20. Color Contrast
-21. Web and Email Color System
-22. Emoji Reference
-23. Photography
-24. Social Media Graphics
+10. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
+11. Competitive Travel Primary Logos (for each team: main, main on black field, and one no-text version; the MBC no-text version is the glove)
+12. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
+13. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
+14. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
+15. Placement, Size, and Clear Space
+16. Content Standards for Our Marks
+17. Softball Before Baseball
+18. Logo Misuse (the "Don't rotate" example uses the World-Famous Snack Shack logo)
+19. Fonts (headlines, body, web and email sizes)
+20. Logo Fonts (grouped by brand)
+21. Color Contrast
+22. Web and Email Color System
+23. Emoji Reference
+24. Photography
+25. Social Media Graphics
 
-Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Little League Marks, Using Competitive Travel Marks, and all rules lists on logo pages. "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
+Removed on November 29, 2026 at Paul's direction: the six per-brand Colors and Fonts pages, Little League Est. 1952 as its own page, Using Competitive Travel Marks, all rules lists on logo pages, and the approved-background rule (the Approved Backgrounds rows, the misuse example, and the checklist line; the misuse example is now "Don't add an outline"). "Alternate" is now "Secondary"; "Special Logos" is now "Special Edition Logos."
 
 ## Brand Palette
 
@@ -82,15 +83,13 @@ Notes:
 - **Charcoal #333333** is the ink inside logo artwork: the Lawrence L, Snack Shack, and the MBC charcoal versions.
 - **Dugout Grey #CCCCCC** is the grey inside the Thunder, Storm, and Little League ring logos.
 - **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
-- **Aluminum Grey #F4F6F8** is the light approved logo background. In web and email it is the `--surface` token.
+- **Aluminum Grey #F4F6F8** is a light background color. In web and email it is the `--surface` token.
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens are unchanged:** the Web and Email Color System page keeps the design system's own tokens, including `--charcoal-900 #16181B` and `--surface`.
 
-### Approved Logo Backgrounds
+### Logo Backgrounds
 
-- **LTJBSA and Little League main logo:** White #FFFFFF, Aluminum Grey #F4F6F8, or Black #000000. The Little League main logo may also sit on Lawrence Red.
-- **Thunder and Storm:** White, Aluminum Grey, or Black.
-- **MBC:** the black-tagline version goes on white. The reverse version comes on a black field.
+There is no approved-background rule. Paul removed it from the guide on November 29, 2026.
 
 ## Fonts
 

@@ -244,13 +244,7 @@ NAVY = "#0A2340"  # display field for Special Logos with a white outline
 page(f"""
 {head('Logos', 'LTJBSA Primary Logos', 'The LTJBSA logo, also called "The Lawrence L," is the default for anything from the league as a whole.')}
 {chips('Lawrence Red', 'Charcoal', 'LTJBSA Grey', 'Lawrence White')}
-<div class="hero">{logo('lcity', h='3.1in')}</div>
-<h2>Approved Backgrounds</h2>
-<div class="grid3">
-  {tile(logo('lcity', h='1.3in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.6in')}
-  {tile(logo('lcity', h='1.3in'), bg='#F4F6F8', label='Aluminum Grey', sub='#F4F6F8', h='1.6in')}
-  {tile(logo('lcity', h='1.3in'), bg='#000000', label='Lawrence Black', sub='#000000', h='1.6in', border=False)}
-</div>
+<div class="hero" style="margin-top:.15in">{logo('lcity', h='4.6in')}</div>
 """, toc="LTJBSA Primary Logos")
 
 page(f"""
@@ -264,14 +258,7 @@ page(f"""
 page(f"""
 {head('Logos', 'Lawrence Little League Primary Logos', 'The main Lawrence Little League logo, for Little League program content.')}
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Dugout Grey', 'Lawrence White')}
-<div class="hero" style="margin:.05in 0">{logo('lll1952', h='2.4in')}</div>
-<h2>Approved Backgrounds for the Main Logo</h2>
-<div class="grid4">
-  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Lawrence White', sub='#FFFFFF', h='1.25in')}
-  {tile(logo('lll1952', h='1.0in'), bg='#F4F6F8', label='Aluminum Grey', sub='#F4F6F8', h='1.25in')}
-  {tile(logo('lll1952', h='1.0in'), bg='#000000', label='Lawrence Black', sub='#000000', h='1.25in', border=False)}
-  {tile(logo('lll1952', h='1.0in'), bg='#FF0000', label='Lawrence Red', sub='#FF0000', h='1.25in', border=False)}
-</div>
+<div class="hero" style="margin-top:.15in">{logo('lll1952', h='4.6in')}</div>
 """, toc="Lawrence Little League Primary Logos")
 
 page(f"""
@@ -294,6 +281,46 @@ page(f"""
   {tile(logo('teeball', h='1.2in'), bg='#FFFFFF', label='Tee Ball', h='1.35in')}
 </div>
 """, toc="Lawrence Little League Secondary Logos")
+
+# ================= LL MARKS =================
+page(f"""
+{head('Logos', 'Using Little League Marks', 'Little League marks belong to Little League Baseball, Incorporated, and LTJBSA may use them only under its charter. This page summarizes the rules from Little League for designers.')}
+<div class="two" style="align-items:center">
+  <div class="hero" style="margin:0;padding:.25in">{logo('ll_official', w='3.0in')}</div>
+  <div>
+    <p>Little League is a federally chartered corporation. Under 36 U.S.C. 130506, it has the exclusive right to use, and to authorize others to use, the names "Little League" and "Little Leaguer," the official emblem, and its other trademarked logos and marks.</p>
+    <p class="note">Official Little League program logo, shown unaltered.</p>
+  </div>
+</div>
+<div class="two">
+  <div>
+    <h2>What Is Allowed</h2>
+    <ul>
+      <li>Use the marks for authorized Little League activities, and only while the league remains chartered.</li>
+      <li>Use "Little League" as part of the local league name, such as Lawrence Little League.</li>
+      <li>Never edit or alter a mark, and follow Little League's logo usage guidelines.</li>
+      <li>Always capitalize the marks, and use them only for Little League activities.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What Is Not Allowed</h2>
+    <ul>
+      <li>Using the marks for any other activity or program, or in a combined name that covers unrelated programs.</li>
+      <li>Placing the marks on the websites, flyers, ads, social posts, or press releases of other sports organizations, businesses, or commercial enterprises.</li>
+      <li>Using the marks on any business product or service, or giving a third party the right to use them, even in return for a donation.</li>
+      <li>Implying that Little League endorses a company or product.</li>
+      <li>Using the marks as a generic term for all youth sports programs.</li>
+    </ul>
+  </div>
+</div>
+<h2>Sponsors and Fundraising</h2>
+<ul>
+  <li>Present sponsors as donors to the local league. Their business gain should not be the focus.</li>
+  <li>Do not use the marks to raise funds for activities other than Little League activities.</li>
+  <li>Using the marks to exploit the program, a league, a team, or a player for financial or other benefit can put a league's charter at risk.</li>
+</ul>
+<p class="note">Use by anyone who is not chartered by Little League, or in an unauthorized way, infringes Little League's trademark rights.</p>
+""", toc="Using Little League Marks")
 
 # ================= COMPETITIVE TRAVEL =================
 page(f"""
@@ -455,13 +482,12 @@ page(f"""
 <div class="grid4" style="margin-top:.15in">
   {dont(M('lll1952', 'opacity:.3'), "Don't change opacity")}
   {dont('<img src="logos/lcity.png" style="height:2.1in;margin:-.35in 0 0 -.55in">', "Don't crop")}
-  {dont(M('lll1952'), "Don't use unapproved backgrounds", bg="#66CCFF", border=False)}
+  {dont(M('lcity', 'filter:drop-shadow(3px 0 0 #66CCFF) drop-shadow(-3px 0 0 #66CCFF) drop-shadow(0 3px 0 #66CCFF) drop-shadow(0 -3px 0 #66CCFF)'), "Don't add an outline")}
   {dont('<img src="logos/lll1952.png" style="height:1.15in;max-width:60%"><img src="logos/storm_alt.png" style="height:.5in;max-width:30%;margin-left:.08in">', "Don't mix logo sizes")}
 </div>
 <h2>Quick Checks Before You Export</h2>
 <ul>
   <li>Is the logo one of the approved files, unmodified?</li>
-  <li>Is it on an approved background for that logo?</li>
   <li>Is there at least 16 px of clear space, and is it at least 80 px wide?</li>
   <li>If it appears with other logos, are they all the same size?</li>
 </ul>
@@ -840,6 +866,7 @@ ORDER = [
     "Who We Are", "Brand Colors", "Logo Suite",
     "LTJBSA Primary Logos", "LTJBSA Special Edition Logos",
     "Lawrence Little League Primary Logos", "Lawrence Little League Secondary Logos",
+    "Using Little League Marks",
     "Competitive Travel Primary Logos", "Competitive Travel Secondary Logos",
     "Competitive Travel Special Edition Logos", "Snack Shack Primary Logos",
     "Placement, Size, and Clear Space", "Content Standards for Our Marks",

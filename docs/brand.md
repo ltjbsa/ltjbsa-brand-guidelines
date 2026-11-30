@@ -236,7 +236,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
 
-Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide or the designer folder), the official Little League logo (no longer in the guide), the softball and baseball wordmarks, and the We Are graphic.
+Supplied as images, not Illustrator files: the Tee Ball logo (no longer in the guide or the designer folder), the official Little League logo (shown on the Using Little League Marks page), the softball and baseball wordmarks, and the We Are graphic.
 
 ## Illustrator Color Swaps (summary)
 

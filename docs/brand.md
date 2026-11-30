@@ -15,6 +15,7 @@ Last updated: November 30, 2026 (Little League and Competitive Travel Uniforms p
 | `docs/color-swap-status.md` | Which swaps are still to be made in the current Illustrator files. |
 
 - **Owner:** Paul, LTJBSA President.
+- **Program order:** Storm, Thunder, MBC everywhere, including the LTJBSA Programs list on page 2.
 - **Organization name:** exactly "Lawrence Township Junior Baseball Softball Association." No ampersand and no "and." The abbreviation is LTJBSA.
 
 ## Ground Rules for the Guide
@@ -36,16 +37,16 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 2. About this guide and Contents (includes "LTJBSA Programs")
 3. Who We Are
 4. Brand Colors
-5. Logo Suite: LTJBSA (alone on its row); Lawrence Little League (Main, Est. 1952 red, Script on red field); Competitive Travel (main logos only); Snack Shack
+5. Logo Suite: LTJBSA ("Lawrence L," alone on its row, no subtext); Lawrence Little League (Circle Patch, Est. 1952 red, Script black on white); Competitive Travel (main logos only, team names with no subtext); Snack Shack
 6. LTJBSA Primary Logos (the Lawrence L)
 7. LTJBSA Special Edition Logos (LTJBSA Flag)
 8. Lawrence Little League Primary Logos (main logo)
-9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark red, black, red with white outline, white; Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
+9. Lawrence Little League Secondary Logos (Est. 1952 red, black, white; Wordmark labeled White and Red Outline (artboard 8, LAWRENCE_RWR), Red Outline (artboard 6, LAWRENCE_BR), and White Outline on black (artboard 9, LAWRENCE_RW); Script red field, Script black, All-Stars Script). Tee Ball was removed November 30, 2026.
 10. Lawrence Little League Uniforms (added November 30, 2026; see Uniforms below)
 11. Using Little League Marks (restored November 29, 2026; it had been removed by accident)
 12. Competitive Travel Primary Logos. Labels (Paul, November 30, 2026): Storm "Bolt", "Bolt" (black field), "Bolt No Text"; Thunder "Thunderman", "Thunderman" (black field), "Thunderman No Text"; MBC "Glove", "Glove" (black field), "Glove No Text".
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
-14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Flag outline, Wave blue and pink)
+14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page November 30, 2026.
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
 16. Snack Shack Primary Logos (World-Famous white on red, white on black, black; Word Logo). Snack Shack has no Secondary page.
 17. Placement, Size, and Clear Space
@@ -105,7 +106,7 @@ There is no approved-background rule. Paul removed it from the guide on November
 | Web and email | Arial | Sizes are on the Fonts page |
 | The Lawrence L | Chomsky Regular | The L is based on it |
 | LTJBSA ribbon | Arial | |
-| Little League ring and Est. 1952 | Boucherie Block Bold | |
+| Little League Circle Patch, Est. 1952, and LAWRENCE wordmark | Boucherie Block Bold | |
 | Little League Lawrence script | Brush Script Opti Regular | Castcraft Software (Optifont). File: `BrushScriptOpti-Regular.otf` |
 | Thunder: THUNDER | Boucherie Block Bold Italic | Tracking -25, no stroke |
 | Thunder: LAWRENCE | Franklin Gothic Heavy Italic | Tracking +100, 1 pt stroke. Regular is not used. |
@@ -122,7 +123,7 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 **Intro line on both pages:** Special Edition logos need LTJBSA approval and are for a themed tournament or special event, one time only.
 
 - **LTJBSA (page 7):** LTJBSA Flag (Lawrence L Logo.ai artboard 21).
-- **Competitive Travel (page 14):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Flag outline (artboard 3), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
+- **Competitive Travel (page 14):** Storm Pink main and no text; Thunder Flag Hat (LT Flag Hat.ai), Beach and Beach Script (LT_Logo_beach.ai artboards 1 and 2); MBC Flag (MBC Logo Flag.ai artboard 1), Wave blue and pink (MBC Logo Pastel.ai artboards 1 and 3).
 
 **Display:** logos with a white outline sit on navy #0A2340, a display color only and not in the palette.
 
@@ -155,7 +156,7 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Little League main | LLL Circle Patch.ai | 1 |
 | Little League script: red field / black / All-Stars | LLL Script.ai | 5 / 6 / 2 |
 | Est. 1952 red / white / black | LLL 1952 Logo.ai | 1 / 2 / 3 |
-| LAWRENCE Wordmark: red (black outline) / black (red outline) / red (white outline) / white (red outline) | LLL LAWRENCE Wordmark.ai | 7 / 6 / 9 / 10. Artboards 1 to 5 use off-brand #FF3333 and #231F20; artboards 8 and 11 run past their artboard edges. None of those are used. |
+| LAWRENCE Wordmark: red, white, and red (LAWRENCE_RWR) / black with red outline (LAWRENCE_BR) / red with white outline (LAWRENCE_RW) | LLL LAWRENCE Wordmark.ai | 8 / 6 / 9. Artboard 8's artwork runs past its artboard, so it renders with the `grow` option. Artboards 1 to 5 use off-brand #FF3333 and #231F20. Font: Boucherie Block Bold (noted on the Logo Fonts page). |
 | Thunder main / alternate | LT Thumderman.ai | 7 / 5 |
 | Thunder main on black field / no text on black field (not in the guide) | LT Thumderman.ai | 10 / 8 |
 | Thunder Wordmark: grey shadow / black field / red field | LT Wordmark.ai | 2 / 5 / 9 |

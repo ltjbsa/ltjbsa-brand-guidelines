@@ -57,16 +57,16 @@ KEEP = {
 #   extra       : per-job color swaps added to MAP
 #   teal        : drop a stray teal path
 #   field       : crop to the wordmark inside a solid field of this hex
+#   grow        : widen the page by this many points (artwork that runs past its artboard)
 JOBS = [
     ("lcity", "Lawrence L Logo.ai", 12, {}),
     ("lll1952", "LLL Circle Patch.ai", 1, {}),
     ("lllscript", "LLL Script.ai", 5, {}),
     ("script_thin", "LLL Script.ai", 6, {}),
     ("script_allstars", "LLL Script.ai", 2, {}),
-    ("ll_wm_red", "LLL LAWRENCE Wordmark.ai", 7, {}),
+    ("ll_wm_rwr", "LLL LAWRENCE Wordmark.ai", 8, {"grow": 400}),
     ("ll_wm_black", "LLL LAWRENCE Wordmark.ai", 6, {}),
     ("ll_wm_red_w", "LLL LAWRENCE Wordmark.ai", 9, {}),
-    ("ll_wm_white", "LLL LAWRENCE Wordmark.ai", 10, {}),
     ("ll52_red", "LLL 1952 Logo.ai", 1, {}),
     ("ll52_white", "LLL 1952 Logo.ai", 2, {}),
     ("ll52_black", "LLL 1952 Logo.ai", 3, {}),
@@ -180,6 +180,14 @@ def render(key, fname, artboard, opts):
         recolor(page, pdf, {**MAP, **opts.get("extra", {})}, set())
     one = pikepdf.new()
     one.pages.append(page)
+    if "grow" in opts:
+        # artwork runs past the artboard: widen the page by this many points on every side
+        g = opts["grow"]
+        x0, y0, x1, y1 = [float(v) for v in one.pages[0].MediaBox]
+        box = pikepdf.Array([x0 - g, y0 - g, x1 + g, y1 + g])
+        for k in ("/MediaBox", "/CropBox", "/TrimBox", "/BleedBox", "/ArtBox"):
+            if k in one.pages[0]:
+                one.pages[0][k] = box
     with tempfile.TemporaryDirectory() as tmp:
         p = os.path.join(tmp, "a.pdf")
         one.save(p)

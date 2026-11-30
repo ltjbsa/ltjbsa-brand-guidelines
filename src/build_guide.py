@@ -170,8 +170,8 @@ page(f"""
     <h2>LTJBSA Programs</h2>
     <ul class="tight">
       <li>Lawrence Little League</li>
-      <li>Lawrence Thunder</li>
       <li>Lawrence Storm</li>
+      <li>Lawrence Thunder</li>
       <li>Mercer Baseball Club</li>
       <li>LTJBSA Tee Ball</li>
       <li>Snack Shack</li>
@@ -202,19 +202,19 @@ page(f"""
 {head('Logos', 'The Logo Suite', 'The main logos, grouped by who they represent. Every version is on the pages that follow. Use only approved logos, exactly as supplied.')}
 <h2>LTJBSA</h2>
 <div class="grid4">
-  {mini('lcity','LTJBSA','The Lawrence L. The default.')}
+  {mini('lcity','Lawrence L','')}
 </div>
 <h2>Lawrence Little League</h2>
 <div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">
-  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Main Logo', sub='Lawrence Little League, est. 1952', h='1.15in')}
+  {tile(logo('lll1952', h='1.0in'), bg='#FFFFFF', label='Circle Patch', sub='Lawrence Little League, est. 1952', h='1.15in')}
   {tile(logo('ll52_red', w='88%'), bg='#FFFFFF', label='Est. 1952', h='1.15in')}
-  {tile('<img src="logos/lllscript.png" style="width:100%;height:auto;max-height:none">', bg='#FF0000', label='Script', h='1.15in', border=False)}
+  {tile(logo('script_thin', w='92%'), bg='#FFFFFF', label='Script', h='1.15in')}
 </div>
 <h2>Competitive Travel Family</h2>
 <div class="grid4" style="grid-template-columns:repeat(3,1fr);gap:.15in">
-  {tile(logo('storm_main', h='.95in'), bg='#FFFFFF', label='Lawrence Storm', sub='Bolt', h='1.1in')}
-  {tile(logo('thunder_main_l', h='1.0in'), bg='#FFFFFF', label='Lawrence Thunder', sub='Thunderman', h='1.1in')}
-  {tile(logo('mbc_full', h='.95in'), bg='#FFFFFF', label='Mercer Baseball Club', sub='Glove', h='1.1in')}
+  {tile(logo('storm_main', h='.95in'), bg='#FFFFFF', label='Lawrence Storm', h='1.1in')}
+  {tile(logo('thunder_main_l', h='1.0in'), bg='#FFFFFF', label='Lawrence Thunder', h='1.1in')}
+  {tile(logo('mbc_full', h='.95in'), bg='#FFFFFF', label='Mercer Baseball Club', h='1.1in')}
 </div>
 <h2>Snack Shack</h2>
 <div class="grid3" style="gap:.15in">
@@ -271,11 +271,10 @@ page(f"""
   {tile(logo('ll52_white', w='92%'), bg='#000000', label='White', h='1.45in', border=False)}
 </div>
 <h2>Wordmark</h2>
-<div class="grid4">
-  {tile(logo('ll_wm_red', w='92%'), bg='#FFFFFF', label='Red', h='1.0in')}
-  {tile(logo('ll_wm_black', w='92%'), bg='#FFFFFF', label='Black', h='1.0in')}
-  {tile(logo('ll_wm_red_w', w='92%'), bg='#000000', label='Red', h='1.0in', border=False)}
-  {tile(logo('ll_wm_white', w='92%'), bg='#000000', label='White', h='1.0in', border=False)}
+<div class="grid3">
+  {tile(logo('ll_wm_rwr', w='92%'), bg='#FFFFFF', label='White and Red Outline', h='1.2in')}
+  {tile(logo('ll_wm_black', w='92%'), bg='#FFFFFF', label='Red Outline', h='1.2in')}
+  {tile(logo('ll_wm_red_w', w='92%'), bg='#000000', label='White Outline', h='1.2in', border=False)}
 </div>
 <h2>Script</h2>
 <div class="grid3">
@@ -428,7 +427,6 @@ page(f"""
 <h2>Mercer Baseball Club</h2>
 <div class="grid4">
   {tile(logo('flag_mbc', h='1.0in'), bg=NAVY, label='Flag', h='1.1in', border=False)}
-  {tile(logo('flag_mbc_outline', h='1.0in'), bg='#FFFFFF', label='Flag', sub='Outline', h='1.1in')}
   {tile(logo('wave_blue', h='1.0in'), bg=NAVY, label='Wave', h='1.1in', border=False)}
   {tile(logo('wave_pink', h='1.0in'), bg=NAVY, label='Wave', h='1.1in', border=False)}
 </div>
@@ -772,7 +770,7 @@ page(f"""
 </div>
 <h2>Lawrence Little League</h2>
 <div class="lfgrid">
-  {lf('Ring and Est. 1952 Lettering', 'Boucherie Block Bold', "font-family:'Boucherie Block Bold'", AZ, 'The lettering in the main logo and the Est. 1952 logos.')}
+  {lf('Circle Patch, Est. 1952, and Wordmark', 'Boucherie Block Bold', "font-family:'Boucherie Block Bold'", AZ, 'The lettering in the Circle Patch, the Est. 1952 logos, and the LAWRENCE wordmark.')}
   {lf('Lawrence Script', 'Brush Script Opti Regular', "font-family:'Brush Script Opti'", 'Lawrence Little League', 'The Lawrence lettering in the script logos.')}
   {lf('All-Stars Lettering', 'Arial Bold Italic', "font-family:'Arial Specimen';font-weight:700;font-style:italic", AZ, 'The ALL-STARS lettering in the All-Stars script logo.')}
 </div>

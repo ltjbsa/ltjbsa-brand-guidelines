@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 12:40 ET (clear space 20%, one-color exception; guide at 27 pages)
+Last updated: November 30, 2026, 12:50 ET (full sync run; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -41,7 +41,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 - **The repo** is attached with `add_repo` (push access) and cloned at `/home/claude/ltjbsa_brand_guidelines`. The licensed fonts are not in git: stage them from `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` with `device_stage_files` and copy them into `fonts/licensed/`, or the Logo Fonts page falls back to default fonts.
 - **The G: drive is not mounted in `device_bash`.** Reach it only with `device_list_dir`, `device_stage_files`, and `device_commit_files`. No moves or deletes on G:, so cleanup there is done with a PowerShell script Paul runs. The Google Drive connector cannot see this shared drive.
-- **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Until Paul fixes the Snack Shack file (open item 1), restore it afterward with `git restore` so the Myriad Pro version does not get in.
+- **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Until Paul fixes the Snack Shack file (open item 1), keep the Myriad Pro version out: copy the staged tree to a scratch folder, overwrite its Snack Shack file with the repo copy from `source-artwork/02-Snack-Shack/`, and point `--drive-root` there (or `git restore` it afterward). Check the fix with `pdffonts` and `tools/ai_colors.py`: artboard 2 should have no #EE3C39 and artboards 2 and 3 no #221F1F.
 - **`device_commit_files`** takes at most 25 MB from a staged path. For bigger files, send them with `SendUserFile` first and commit by `fileUuid`.
 - **Copies through `/mnt/user-data/outputs`** re-encode PNGs, so never copy repo PNGs back to Paul's clone that way. He uses `git pull`.
 
@@ -49,7 +49,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. |
+| 1 | **Snack Shack Logo.ai is held back from the repo.** The November 29 Drive version was saved with Varsity Team inactive, so the Word Logo shows Myriad Pro. | Paul | Activate Varsity Team Bold, reopen, then swap #EE3C39 to Red (artboard 2) and #221F1F to Charcoal (artboards 2 and 3). Then sync. Rechecked in the November 30 sync: still unfixed (Word Logo renders in Myriad; both off-brand colors present). |
 | 2 | Storm-Script.ai artboard 3 is #FF0099 in the file. | Paul | Run the color-swap JSX. The guide already shows Storm Pink #FF1493. |
 | 3 | Duplicate fonts in `00 Brand Guidelines\fonts`. | Paul | Run `powershell -ExecutionPolicy Bypass -File "G:\Shared drives\Branding and Artwork\00 Brand Guidelines\fonts\_dup\Move-Duplicates.ps1"`. It moves 35 files into `_dup`. |
 | 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
@@ -59,7 +59,6 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | 8 | Logo Suite: the Circle Patch tile keeps the subtext "Lawrence Little League, est. 1952." | Paul to confirm | He asked to remove subtext only for the Lawrence L and the travel logos. |
 | 9 | Varsity Team Bold license is unknown (free-font site, no license text). | Paul | Check before sharing the file. |
 | 10 | Source zip in `00 Brand Guidelines` is from November 29. | Agent, on request | About 36 MB; deliver by `fileUuid` (see notes above). |
-| 11 | One-color printing: the guide says "in one brand color." | Paul to confirm | Paul approved the solid single-color exception (November 30) but did not name the ink colors; "one brand color" was the agent's wording. |
 
 ### Decision log, November 29 to 30, 2026 (newest last)
 
@@ -75,6 +74,8 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Source review fixes (November 30): "softball glove emoji" corrected to the softball emoji 🥎; the Color Contrast note now points to the Web and Email Color System page by name (it said "next page," which broke when Photography moved); Content Standards lists Storm before Thunder and now includes Snack Shack; the Emoji Reference Programs table lists 🥎 before ⚾ (the design system's own table has ⚾ first). Avoid "next page" references; name the page instead.
 - Second review (November 30): Tee Ball logo restored (LL Secondary page, designer file, Which Logo to Use row, 1 in print / 2.5 in embroidery). Which Logo to Use has a Special Edition row. White World-Famous added to the Snack Shack page (on black). Clear space is now 15% of logo width, never under 16 px or 0.125 in. Embroidery and One-Color Printing section added to the Placement page (Lawrence L, Circle Patch, travel No Text). Logos Together moved to the Logo Misuse page to make room. CMYK proofing and Pantone note added to Brand Colors. Pantone and print minimums were already in place.
 - Follow-up (November 30, Paul): clear space is 20% of logo width (not 15%), never under 16 px or 0.125 in; the demo shows 18 px on a 90 px logo. The Lawrence L, Circle Patch, and travel No Text logos may be printed as a solid single-color version in one brand color, the only exception to never recolor. Embroidery is not limited to those three; the table keeps embroidery sizes for every logo.
+- One-color ink (November 30, Paul chose 1-b): keep "one brand color," meaning any of the 13 palette colors.
+- Full sync (November 30, 12:50 ET): all 16 masters staged from the drive. Fifteen matched the repo. Snack Shack Logo.ai differed but is still the unfixed version, so the repo copy was kept (open item 1). Every logo re-rendered with `--rebuild`; no designer PNG changed, and `logos/` matches the `logo_exports` list exactly (nothing missing, nothing extra). `docs/color-check.md` unchanged.
 
 ## What Exists
 

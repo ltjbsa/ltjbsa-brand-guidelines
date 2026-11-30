@@ -29,13 +29,14 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 
 ## The Rules That Matter Most
 
-1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 20.
-2. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them, except on uniforms.**
-3. **Softball comes before baseball,** in every list, headline, and graphic.
-4. **Special Edition logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
-5. **Little League marks follow Little League's rules** (page 11).
-6. **Content standards** (page 18): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
-7. **Write the name exactly:** Lawrence Township Junior Baseball Softball Association. Never use an ampersand or "and" between Baseball and Softball. The short form is LTJBSA.
+1. **Use only the logos in this repo, exactly as supplied.** Don't recolor, stretch, rotate, outline, add effects, or rebuild them. See Logo Misuse on page 20. The one exception: for one-color printing, the Lawrence L, the Circle Patch, and the travel No Text logos may be printed as a solid single color in one brand color (page 17).
+2. **Clear space is at least 20% of the logo's width** on every side, never less than 16 px on screen or 0.125 in in print (page 17).
+3. **Logos shown together must be the same size.** Any LTJBSA logo may appear with any other LTJBSA logo. **Sponsor logos never appear with them, except on uniforms.**
+4. **Softball comes before baseball,** in every list, headline, and graphic.
+5. **Special Edition logos need LTJBSA approval.** They are for one themed tournament or special event, one time only, and never replace a team's main logo.
+6. **Little League marks follow Little League's rules** (page 11).
+7. **Content standards** (page 18): no alcohol, tobacco, political, or adults-only content alongside our marks, and no discriminatory messages.
+8. **Write the name exactly:** Lawrence Township Junior Baseball Softball Association. Never use an ampersand or "and" between Baseball and Softball. The short form is LTJBSA.
 
 ## Colors
 
@@ -168,7 +169,7 @@ What `sync_artwork.py` does:
 `docs/color-check.md` lists the off-brand colors still in each master. A script applies the fixes inside Illustrator: `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx`.
 
 1. Open one master .ai file from the Drive in Illustrator.
-2. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
+3. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
 3. It lists every color it would change and asks first. Click **Yes** to apply.
 4. Check the artwork. To undo everything before saving, use **File > Revert**.
 5. Save, with **Create PDF Compatible File** on.

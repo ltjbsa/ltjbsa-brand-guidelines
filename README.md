@@ -100,7 +100,8 @@ tools/
   artwork_sources.json           Which Drive master feeds which repo file
   render_logos.py                Renders guide logos from source-artwork/
   build_pdf.py                   Builds the PDFs with headless Chrome
-  illustrator/LTJBSA_Brand_Color_Swap.jsx   Applies the brand color swaps inside Illustrator
+  illustrator/LTJBSA_Brand_Color_Swap.jsx   LTJBSA Color Mapper: lists every color in an Illustrator file and maps it to a brand color
+  illustrator/test_color_mapper.js          Tests for the Color Mapper (node tools/illustrator/test_color_mapper.js)
   ai_colors.py                   Lists the colors on each artboard of an .ai file
   ai_artboards.py                Reads artboard names from an .ai file
 ```
@@ -164,18 +165,24 @@ What `sync_artwork.py` does:
 | `--rebuild` | You want every logo re-rendered and the PDF rebuilt, even with no changes |
 | `--drive-root "H:\Shared drives\Branding and Artwork"` | The shared drive has a different letter on this computer |
 
-### 3a. Fixing Off-Brand Colors in an Illustrator Master
+### 3a. Fixing Off-Brand Colors in Illustrator (the Color Mapper)
 
-`docs/color-check.md` lists the off-brand colors still in each master. A script applies the fixes inside Illustrator: `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx`.
+`docs/color-check.md` lists the off-brand colors still in each master. The LTJBSA Color Mapper fixes them inside Illustrator, and works on any Illustrator file, not just the masters: `tools/illustrator/LTJBSA_Brand_Color_Swap.jsx`.
 
-1. Open one master .ai file from the Drive in Illustrator.
-3. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
-3. It lists every color it would change and asks first. Click **Yes** to apply.
-4. Check the artwork. To undo everything before saving, use **File > Revert**.
+1. Open the .ai file in Illustrator.
+2. **File > Scripts > Other Script...** and choose `LTJBSA_Brand_Color_Swap.jsx`.
+3. The window lists every color in the file, most used first: a swatch, its value, and where it is used (fill, stroke, text, swatch). Brand colors are hidden unless you clear **Hide brand colors**.
+   - Click the left swatch or **Show** to select the artwork that uses that color.
+   - Click the right swatch or **Pick** to choose an LTJBSA color from the palette, or **Keep original**.
+   - Old LTJBSA colors and colors you mapped before are filled in for you. **Suggest nearest** fills in the closest brand color for everything else. **Keep all** clears every choice.
+   - **Look in** switches between the whole document and the current selection, and which kinds of color to include.
+4. Click **Apply**. A summary lists what changed and any off-brand colors that are left. To undo everything before saving, use **File > Revert**.
 5. Save, with **Create PDF Compatible File** on.
-6. Run `python tools/sync_artwork.py`. The file should show "All brand colors." in `docs/color-check.md`.
+6. For a master, run `python tools/sync_artwork.py`. The file should show "All brand colors." in `docs/color-check.md`.
 
-The script changes fills and strokes on paths, live text, and process swatches. It leaves Special Logo files, gradients, and placed images alone. Layout fixes (the Est. 1952 outline and white version, the new black World-Famous artboard) are still done by hand; see `docs/color-swap-status.md`. Its swap table matches `MAP` in `tools/render_logos.py`, so update both together.
+It changes fills and strokes on paths (including inside groups and compound paths), live text, and swatches. A global or spot swatch is changed in the Swatches panel, which updates every use, and is renamed to the brand color. Locked or hidden items and layers are opened only while it runs. It does not change gradients, patterns, images, or artwork inside symbols; it counts them so you can check them by hand. In a CMYK file it uses the guide's CMYK values, and in an RGB file the hex values. Special Edition logo files ask before opening, since they keep their own colors.
+
+Choices are remembered (turn off **Remember my choices**) in `LTJBSA\color_map.txt` in your Adobe user data folder. The built-in list of old LTJBSA colors (`KNOWN`) matches `MAP` in `tools/render_logos.py`; update both together. `node tools/illustrator/test_color_mapper.js` checks that, along with the script's logic against a mock document.
 
 ### 4. Guide Text, Colors, or Page Layout Changed
 

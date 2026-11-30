@@ -39,7 +39,7 @@ MAP = {
     # Greys -> Dugout Grey
     ("rgb", 196, 199, 201): "#CCCCCC", ("rgb", 153, 153, 153): "#CCCCCC",
     ("rgb", 195, 197, 199): "#CCCCCC", ("rgb", 204, 203, 203): "#CCCCCC",
-    # Old pinks -> Storm Pink (keep in sync with tools/illustrator/LTJBSA_Brand_Color_Swap.jsx)
+    # Old pinks -> Storm Pink (keep in sync with KNOWN in tools/illustrator/LTJBSA_Brand_Color_Swap.jsx; test_color_mapper.js checks this)
     ("rgb", 234, 128, 176): "#FF1493", ("rgb", 255, 0, 153): "#FF1493",
 }
 # CMYK colors that stay as they are, given as the RGB Illustrator shows for them.

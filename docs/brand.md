@@ -31,7 +31,7 @@ Last updated: November 30, 2026 (Little League and Competitive Travel Uniforms p
 
 ## Page Order (27 pages)
 
-Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. Tile captions carry no color or field subtext ("Black field", "Red", "White on red", and so on were removed November 30, 2026); the Logo Suite's travel subtext reads Bolt, Thunderman, and Glove. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
+Each brand section runs Primary Logos, Secondary Logos, then Special Edition Logos. A brand with nothing for a page skips it. Logo pages carry a logo name label and a one-line intro only, with no rules text. Each logo page has one "Colors" strip under its intro, showing every palette color used on that page. Special Edition pages have none. Tile captions carry no color or field subtext ("Black field", "Red", "White on red", and so on were removed November 30, 2026); the Logo Suite's travel tiles show team names only. The Contents list is generated from the page titles, and the order is set by `ORDER` in `src/build_guide.py`.
 
 1. Cover
 2. About this guide and Contents (includes "LTJBSA Programs")

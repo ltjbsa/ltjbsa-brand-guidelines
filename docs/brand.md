@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: December 1, 2026, 21:30 ET (Thunder Beach uniform image replaced; jersey sizes note removed; guide at 27 pages)
+Last updated: December 1, 2026, 22:00 ET (Thunder Beach uniform replaced; jersey sizes note removed; repo and local clone renamed with hyphens; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -12,12 +12,12 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 | What | Where |
 |---|---|
-| GitHub repo (private) | `czaradio/ltjbsa_brand_guidelines`, branch `main` (GitHub reported on December 1, 2026 that it moved to `czaradio/ltjbsa-brand-guidelines`; the old address redirects). Paul created it; agents push to it. |
-| Paul's local clone | `D:\Code\ltjbsa_brand_guidelines` (Windows). He runs `git pull` there after each push. |
+| GitHub repo (private) | `czaradio/ltjbsa-brand-guidelines`, branch `main` (renamed from `ltjbsa_brand_guidelines`; the old address redirects, so `add_repo` may still use the old name). Paul created it; agents push to it. |
+| Paul's local clone | `D:\Code\ltjbsa-brand-guidelines` (Windows; renamed from `ltjbsa_brand_guidelines` by December 1, 2026, remote set to the new address). He runs `git pull` there after each push. |
 | Illustrator masters | Google shared drive `G:\Shared drives\Branding and Artwork`, folders `01 LTJBSA` to `07 Fonts`. The Drive copies are the masters; `source-artwork/` holds synced copies. |
 | Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot, last refreshed November 29, 2026), and a `fonts` folder. |
 | Project doc | The claude.ai Project "LTJBSA Brand Guidelines" holds a copy of this file as `claude/brand.md`. Keep it identical to `docs/brand.md`. |
-| Licensed fonts | `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
+| Licensed fonts | `D:\Code\ltjbsa-brand-guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
 | Illustrator scripts | Paul's own, brand-neutral repo `czaradio/czapps_illustrator` on GitHub, private; local clone `D:\Code\czapps_illustrator`. Four scripts: Color Mapper, Artboard Renamer, Palette Editor, Text Block (Sergey Osokin's MIT script, v0.4.1, copied as is). Nothing in the scripts may be named for LTJBSA. The LTJBSA and LTJBSA Core palettes ship in its `palettes\` folder (Paul, November 30: "the palette files can live with the Illustrator files"). Install: `git pull`, then `.\install.ps1` (no arguments), click Yes on the admin prompt, restart Illustrator. Palettes go to `%APPDATA%\czapps\palettes`; scripts to Illustrator's `Presets\<lang>\Scripts\czapps`. This repo still has `illustrator\*.palette.txt` and `tools/check_palette.py --write` (open item 12). |
 
 ### The routine after every change
@@ -40,7 +40,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 ### Agent environment notes (cloud session with the Claude desktop bridge)
 
-- **The repo** is attached with `add_repo` (push access) and cloned at `/home/claude/ltjbsa_brand_guidelines`. The licensed fonts are not in git: stage them from `D:\Code\ltjbsa_brand_guidelines\fonts\licensed` with `device_stage_files` and copy them into `fonts/licensed/`, or the Logo Fonts page falls back to default fonts.
+- **The repo** is attached with `add_repo` (push access) and cloned at `/home/claude/ltjbsa_brand_guidelines`. The licensed fonts are not in git: stage them from `D:\Code\ltjbsa-brand-guidelines\fonts\licensed` with `device_stage_files` and copy them into `fonts/licensed/`, or the Logo Fonts page falls back to default fonts.
 - **The G: drive is not mounted in `device_bash`.** Reach it only with `device_list_dir`, `device_stage_files`, and `device_commit_files`. No moves or deletes on G:, so cleanup there is done with a PowerShell script Paul runs. The Google Drive connector cannot see this shared drive.
 - **To sync masters:** stage the 16 `.ai` paths from `tools/artwork_sources.json` (they land in `/mnt/user-data/uploads/Branding and Artwork/...`), then run `python3 tools/sync_artwork.py --drive-root "/mnt/user-data/uploads/Branding and Artwork"`. Before committing, check any changed master with `tools/ai_colors.py` and a quick `pdftocairo` render, and compare any changed PNG in `logos/` with its previous version. If Paul says he fixed a file but it shows as unchanged, check its modified time with `device_list_dir`: Google Drive may still be uploading it.
 - **`device_commit_files`** takes at most 25 MB from a staged path. For bigger files, send them with `SendUserFile` first and commit by `fileUuid`.

@@ -462,7 +462,7 @@ page(f"""
       <tr><td>Cap front logo</td><td>Front, 3D embroidery</td><td>2.36 x 2.36 in</td></tr>
       <tr><td>Cap back flag</td><td>Back, flat embroidery</td><td>1.41 x 0.89 in</td></tr>
     </table>
-    <p class="note">Jersey sizes are from the Thunder Beach mockup (Alleson). Cap sizes are from the cap proof (Richardson).</p>
+    <p class="note">Cap sizes are from the cap proof (Richardson).</p>
   </div>
 </div>
 """, toc="Competitive Travel Uniforms")

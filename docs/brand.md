@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: November 30, 2026, 19:06 ET (SVG export folder; czapps_illustrator repo with 4 scripts; guide at 27 pages)
+Last updated: December 1, 2026, 19:20 ET (Thunder Beach uniform image replaced; guide at 27 pages)
 
 ## Handoff: Start Here
 
@@ -87,6 +87,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Short palettes (November 30, 5:50 PM ET, Paul: "5-8 colors max"; chose 1-a, 2-a, 3-a): every bundled czapps palette (Suite themes, Snack App, Schedule App) cut to 8 colors, and a czapps test enforces 8 or fewer. LTJBSA keeps its 13-color guide palette; `LTJBSA Core.palette.txt` (7: Lawrence Red, White, Black, Charcoal, Dugout Grey, LTJBSA Grey, Aluminum Grey; 16 of the 18 swaps, the Storm Pink ones dropped) was added beside it and is generated and checked by the same tool.
 - SVG export folder (November 30, 6:50 PM ET, Paul asked to move every guide SVG to `C:\Users\czaradio\OneDrive\Desktop\svgs`, renamed, in brand colors): 166 SVGs from the 16 masters' `SVG` folders copied there, renamed `PREFIX_Name_SUFFIX` (prefixes LLL, Storm, Thunder, MBC, Snack_Shack, LTJBSA; names from the guide labels, e.g. Bolt, Bolt_No_Text, Thunderman, Glove, Letters_and_Glove, Est_1952, Circle_Patch, World_Famous, Lawrence_L, Lawrence_L_Banner). 12 files recolored: #CBCBCA and #CCCCCB to Dugout Grey, #676767 and #221F1F to Charcoal, #231F20 to Black, #FF3333 to Red, #F2F2F2 to White, plus the small built-in picture in the Snack Shack Central Park logo. The 10 Special Edition SVGs keep their colors (`X` in the suffix). The originals stay on G: untouched (Paul chose 1-a, 6:55 PM ET: keep them; the `svgs` folder is a working set). The agent wrongly recommended deleting them with a script (`Remove-Original-SVGs.ps1`); Paul flagged that as a dangerous assumption. Never recommend deleting masters or originals; ask first. `svg_rename_map.csv` lists old and new names. Source problems noted, not fixed: both Snack Shack word logos use live text; the Thunderman wordmark artboards cut off "THUNDER".
 - Matching names (November 30, 6:48 PM ET, Paul chose 1-b): when names match, every file in the group gets a variant letter before the colors (`MBC_Glove_No_Text_A_KWR_t` to `_F_KWR_t`) instead of `_2` at the end. Built into the czapps Artboard Renamer (commit 935ad29, pushed to `czaradio/czapps_illustrator` when Paul created the repo) and applied to the 53 matching files in the svgs folder.
+- Thunder Beach uniform (December 1, 2026, Paul): the Beach image on the Competitive Travel Uniforms page (`src/build/uniforms/tu_beach.png`) now shows the front and back from page 5 of `69046151-18040_THUNDER_R5.pdf`, with the red callout lines removed. Only page 15 changed; it was spliced into the existing PDF because the licensed fonts were not available to this session. The Placement and Size table and its note ("Jersey sizes are from the Thunder Beach mockup (Alleson)") were left as is, pending Paul's decision.
 
 ## What Exists
 
@@ -224,10 +225,10 @@ Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Scri
 
 ## Competitive Travel Uniforms (page 15)
 
-- **Jerseys, front and back:** Lawrence Storm (red, grey sleeves), Lawrence Thunder (grey button-front, black sleeves), and Mercer Baseball Club (black, glove logo) are ProLook mockups Paul supplied as images on November 30, 2026; Thunder Beach (Special Edition, Columbia blue) is from the Alleson `Thunder_Beach` mockup PDF.
+- **Jerseys, front and back:** Lawrence Storm (red, grey sleeves), Lawrence Thunder (grey button-front, black sleeves), and Mercer Baseball Club (black, glove logo) are ProLook mockups Paul supplied as images on November 30, 2026; Thunder Beach (Special Edition) is now the all-over tropical print short-sleeve shirt from page 5 of `69046151-18040_THUNDER_R5.pdf` (item PR064, Option 5, dated 07/07/2022), front and back, replacing the Alleson `Thunder_Beach` Columbia blue jersey on December 1, 2026. The mockup's red callout lines (the number font leader and the 8 in x 10 in dimension line) were removed by patching from the print's own repeat.
 - **Cap:** Mercer Baseball Club cap, front and back views only (no side views), from the Richardson `CUSTOM ULTRA ON-FIELD TECH PACK` proof: black, red eyelets and button, glove logo front, US flag back.
 - **Cleanup:** the ProLook back views had the design tool's selection handles (close, rotate, move, resize) on them. These were removed by mirroring the matching patch from the other side of the jersey, and the Thunder back's "A" was rebuilt from its own left half. The images are in `src/build/uniforms/` (`tu_*.png`).
-- **Placement and Size table:** jersey sizes from the Thunder Beach mockup (team logo upper front 6 in, front number lower left 4 in, sleeve logos 3 in, player name upper back 2 in, back number center back 8 in); cap sizes from the Richardson proof (front 3D embroidery 2.36 x 2.36 in, back flag flat embroidery 1.41 x 0.89 in). The ProLook mockups had no size data.
+- **Placement and Size table:** jersey sizes from the earlier Alleson Thunder Beach mockup (team logo upper front 6 in, front number lower left 4 in, sleeve logos 3 in, player name upper back 2 in, back number center back 8 in); cap sizes from the Richardson proof (front 3D embroidery 2.36 x 2.36 in, back flag flat embroidery 1.41 x 0.89 in). The ProLook mockups had no size data.
 - **No rules text and no captions** on this page; Paul gave no rules for travel uniforms and asked for the team-name captions to be removed (November 30, 2026).
 
 ## Logo Source Map

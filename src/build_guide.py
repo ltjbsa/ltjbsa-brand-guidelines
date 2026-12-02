@@ -462,7 +462,6 @@ page(f"""
       <tr><td>Cap front logo</td><td>Front, 3D embroidery</td><td>2.36 x 2.36 in</td></tr>
       <tr><td>Cap back flag</td><td>Back, flat embroidery</td><td>1.41 x 0.89 in</td></tr>
     </table>
-    <p class="note">Cap sizes are from the cap proof (Richardson).</p>
   </div>
 </div>
 """, toc="Competitive Travel Uniforms")
@@ -473,14 +472,14 @@ page(f"""
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
 <h2>World-Famous</h2>
 <div class="grid4" style="grid-template-columns:repeat(2,1fr);gap:.15in">
-  {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
-  {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
-  {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', label='World-Famous', h='2.0in')}
-  {tile(logo('snack_wf_white', h='1.8in'), bg='#000000', label='World-Famous', h='2.0in', border=False)}
+  {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', h='2.0in')}
+  {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', h='2.0in')}
+  {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', h='2.0in')}
+  {tile(logo('snack_wf_white', h='1.8in'), bg='#000000', h='2.0in', border=False)}
 </div>
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('snack_word', w='88%'), bg='#FFFFFF', label='Word Logo', h='1.4in')}
+  {tile(logo('snack_word', w='88%'), bg='#FFFFFF', h='1.4in')}
 </div>
 """, toc="Snack Shack Primary Logos")
 

@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: December 1, 2026, 22:05 ET (Thunder Beach uniform replaced; size notes under the travel uniform table removed; Snack Shack tile labels removed; guide at 27 pages)
+Last updated: December 4, 2026, 15:45 ET (Drive masters renamed; artwork_sources.json updated; 4 masters synced with renamed artboards; guide unchanged at 27 pages)
 
 ## Handoff: Start Here
 
@@ -14,7 +14,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 |---|---|
 | GitHub repo (private) | `czaradio/ltjbsa-brand-guidelines`, branch `main` (renamed from `ltjbsa_brand_guidelines`; the old address redirects, so `add_repo` may still use the old name). Paul created it; agents push to it. |
 | Paul's local clone | `D:\Code\ltjbsa-brand-guidelines` (Windows; renamed from `ltjbsa_brand_guidelines` by December 1, 2026, remote set to the new address). He runs `git pull` there after each push. |
-| Illustrator masters | Google shared drive `G:\Shared drives\Branding and Artwork`, folders `01 LTJBSA` to `07 Fonts`. The Drive copies are the masters; `source-artwork/` holds synced copies. |
+| Illustrator masters | Google shared drive `G:\Shared drives\Branding and Artwork`, folders `01 LTJBSA` to `07 Fonts`. The Drive copies are the masters; `source-artwork/` holds synced copies under their older repo names. Since about December 3, 2026 the Drive folders and files use prefixed names (`LTJBSA-LawrenceLLogo`, `SS-Logo`, `LLL-1952Logo`, `ST-BoltLogo`, `TH-ThundermanLogo`, `MBC-LogoMain`, and so on; `Storm-Script` kept its name). `tools/artwork_sources.json` maps each Drive path to its repo name. |
 | Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot, last refreshed November 29, 2026), and a `fonts` folder. |
 | Project doc | The claude.ai Project "LTJBSA Brand Guidelines" holds a copy of this file as `claude/brand.md`. Keep it identical to `docs/brand.md`. |
 | Licensed fonts | `D:\Code\ltjbsa-brand-guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
@@ -89,6 +89,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Matching names (November 30, 6:48 PM ET, Paul chose 1-b): when names match, every file in the group gets a variant letter before the colors (`MBC_Glove_No_Text_A_KWR_t` to `_F_KWR_t`) instead of `_2` at the end. Built into the czapps Artboard Renamer (commit 935ad29, pushed to `czaradio/czapps_illustrator` when Paul created the repo) and applied to the 53 matching files in the svgs folder.
 - Thunder Beach uniform (December 1, 2026, Paul): the Beach image on the Competitive Travel Uniforms page (`src/build/uniforms/tu_beach.png`) now shows the front and back from page 5 of `69046151-18040_THUNDER_R5.pdf`, with the red callout lines removed. Only page 15 changed; it was spliced into the existing PDF because the licensed fonts were not available to this session. Paul then had the note under the Placement and Size table removed: first "Jersey sizes are from the Thunder Beach mockup (Alleson)." (21:25 ET), then "Cap sizes are from the cap proof (Richardson)." (21:59 ET), so the table has no note. The table values stay.
 - Snack Shack captions (December 1, 2026, 21:59 ET, Paul): all subtext under the logos on page 16 removed (the four "World-Famous" tiles and the "Word Logo" tile). Full rebuild with the licensed fonts; only pages 15 and 16 changed.
+- Drive sync check (December 4, 2026, 15:45 ET, Paul asked to confirm the repo has the latest G: files): every master had been renamed on the Drive, so `tools/artwork_sources.json` pointed at paths that no longer exist. All 16 were found under their new names and the file was updated. Twelve were byte-identical to the repo. Four differed (Lawrence L, Snack Shack, Storm-Script, Thunderman): only their artboard names changed (Paul's Artboard Renamer, e.g. `L_City_Red_Black` to `LTJBSA_LawrenceL_CRWLG_t`); artboard count and order are the same, so `JOBS` in `render_logos.py` still points at the right artboards. Re-rendered: every guide image and designer PNG is pixel-identical, so the PDF was not rebuilt. Only the 4 masters and `artwork_sources.json` were committed. Seen, not changed: the renamer gave an `X` (off-palette) code to Storm-Script artboard 3 (Storm Pink #FF1493, a brand color, so the run likely used the LTJBSA Core palette, which has no Storm Pink) and to Lawrence L artboards 4, 9, 13, 14, and 17 (#CBCBCA, and #676767 on 13; none are used in the guide). `07 Fonts\licensed` on the Drive holds only Brush Script Opti and Varsity Team (both match the repo's copies); the repo does not pull fonts from the Drive.
 
 ## What Exists
 

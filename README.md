@@ -17,7 +17,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 | Folder | What's in it |
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
-| [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, and the official Little League program logo |
+| [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, the official Little League program logo, and `Uniform-Arc-Wordmark/` (the Lawrence Arc Wordmark used on uniform fronts, one transparent PNG per Alleson uniform color, standard and @4x) |
 | [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |

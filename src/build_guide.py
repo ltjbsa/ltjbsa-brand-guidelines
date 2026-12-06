@@ -315,7 +315,7 @@ page(f"""
     <h2 style="margin-top:0">Placement and Size</h2>
     <table class="tbl sm">
       <tr><th>Element</th><th>Location</th><th>Height</th></tr>
-      <tr><td>LAWRENCE wordmark</td><td>Upper front</td><td>3 in</td></tr>
+      <tr><td>Lawrence Arc Wordmark</td><td>Upper front</td><td>3 in</td></tr>
       <tr><td>Front number</td><td>Lower right front</td><td>3 in</td></tr>
       <tr><td>Circle Patch</td><td>Left sleeve, mid</td><td>3 in</td></tr>
       <tr><td>Sponsor logo</td><td>Right sleeve, mid</td><td>3 in</td></tr>
@@ -323,7 +323,8 @@ page(f"""
       <tr><td>Sponsor logo</td><td>Upper back</td><td>3 in</td></tr>
       <tr><td>Back number</td><td>Center back</td><td>8 in</td></tr>
     </table>
-    <p class="note">From the Alleson uniform mockups. Numbers and sponsor names are set in Alleson's Elite font.</p>
+    <p class="note">Numbers and sponsor names are set in Alleson's Elite font.</p>
+    <p class="note">Art file: LLL-UniformArcWordmark, one version per Alleson uniform color.</p>
   </div>
 </div>
 """, toc="Lawrence Little League Uniforms")

@@ -74,34 +74,35 @@ def ink(h):
     return "#FFFFFF" if ratio(h, "#FFFFFF") >= ratio(h, "#000000") else "#000000"
 
 
-# ---------- design system digital tokens (REF-SHARED section 2, exact) ----------
+# ---------- web and email tokens, grouped like the brand palette (Core, Neutral, Accent) ----------
+# Each token is a brand color, or a brand color mixed with white (-tint, -line) or black (-deep, -press).
+# The one exception is --green #15803D, kept so a "complete" status still reads as green;
+# its text color, --green-deep, is Carroll Green.
 TOK = [
-    ("--red", "#FF0000", "H2 rule, masthead stripe, red status edge, red divider"),
-    ("--red-deep", "#CC0000", "prose links, primary button fill (white text)"),
-    ("--red-press", "#A60000", "primary button hover (white text), Track WEB only"),
-    ("--red-tint", "#FFF1F1", "red status card and notice background"),
-    ("--red-line", "#FFD1D1", "red notice border"),
-    ("--ice", "#66CCFF", "open accordion edge, info edge, nav chip hover fill (charcoal text only); masthead eyebrow"),
-    ("--ice-deep", "#006699", "ice pill, badge and toast text"),
-    ("--ice-tint", "#EAF7FF", "info notice background, ice button fill"),
-    ("--ice-line", "#B8E5FF", "info notice border"),
-    ("--charcoal-900", "#16181B", "headings, numerals' fill, dark button fill (white text), focus ring"),
-    ("--charcoal-800", "#1F2328", "masthead gradient, Track WEB only"),
-    ("--charcoal-700", "#2A2E33", "body text"),
-    ("--charcoal-500", "#5A616B", "muted text: meta lines, captions, footers"),
-    ("--charcoal-300", "#B9C0C8", "masthead intro, Track WEB only"),
-    ("--black", "#000000", "masthead gradient end, dark button hover, Track WEB only"),
-    ("--white", "#FFFFFF", "cards and page; text on red-deep, red-press, charcoal, green and navy fills"),
-    ("--surface", "#F4F6F8", "page and footer band, neutral notice, meta block"),
-    ("--line", "#D9DEE4", "card and table borders"),
-    ("--line-soft", "#EDF0F3", "heading underlines, row rules"),
-    ("--green", "#15803D", "complete or confirmed: green status edge, pill, badge, toast"),
-    ("--green-tint", "#ECFDF5", "green status card and notice background"),
-    ("--yellow", "#EAB308", "action required: yellow status edge and borders (charcoal text only as a fill)"),
-    ("--yellow-deep", "#854D0E", "yellow pill, badge, toast and email status badge text"),
-    ("--yellow-tint", "#FEF9C3", "yellow status card, notice and badge background"),
-    ("--navy", "#1E3A8A", "data: table headers (white text), data pills and stat numbers"),
-    ("--navy-tint", "#EFF6FF", "navy pill and badge background"),
+    ("Core", "--red", "#FF0000", "Lawrence Red. H2 rule, masthead stripe, red status edge, red divider"),
+    ("Core", "--red-deep", "#CC0000", "Lawrence Red, darkened. Prose links, primary button fill (white text)"),
+    ("Core", "--red-press", "#A60000", "Lawrence Red, darkened. Primary button hover (white text)"),
+    ("Core", "--red-tint", "#FFF1F1", "Red status card and notice background"),
+    ("Core", "--red-line", "#FFD1D1", "Red notice border"),
+    ("Core", "--black", "#000000", "Lawrence Black. Headings, numerals' fill, dark button fill (white text), focus ring, masthead gradient end"),
+    ("Core", "--white", "#FFFFFF", "Lawrence White. Cards and page; text on red-deep, red-press, black, charcoal, and navy fills"),
+    ("Neutral", "--charcoal", "#333333", "Charcoal. Body text, masthead gradient start, dark button hover"),
+    ("Neutral", "--charcoal-muted", "#5C5C5C", "Charcoal, lightened. Muted text: meta lines, captions, footers"),
+    ("Neutral", "--line", "#CCCCCC", "Dugout Grey. Card and table borders; masthead intro text on charcoal"),
+    ("Neutral", "--line-soft", "#EDEDED", "Dugout Grey, lightened. Heading underlines, row rules"),
+    ("Neutral", "--surface", "#F4F6F8", "Aluminum Grey. Page and footer band, neutral notice, meta block"),
+    ("Accent", "--ice", "#66CCFF", "Light Blue. Open accordion edge, info edge, nav chip hover fill (charcoal text only), masthead eyebrow"),
+    ("Accent", "--ice-deep", "#336680", "Light Blue, darkened. Ice pill, badge, and toast text"),
+    ("Accent", "--ice-tint", "#EAF7FF", "Info notice background, ice button fill"),
+    ("Accent", "--ice-line", "#B8E5FF", "Info notice border"),
+    ("Accent", "--green", "#15803D", "Web only. Complete or confirmed: green status edge"),
+    ("Accent", "--green-deep", "#2F4A53", "Carroll Green. Green pill, badge, and toast text"),
+    ("Accent", "--green-tint", "#ECFDF5", "Green status card and notice background"),
+    ("Accent", "--yellow", "#EAE71C", "Softball Yellow. Action required: yellow status edge and borders (charcoal text only as a fill)"),
+    ("Accent", "--yellow-deep", "#5E5C0B", "Softball Yellow, darkened. Yellow pill, badge, toast, and email status badge text"),
+    ("Accent", "--yellow-tint", "#FDFDED", "Yellow status card, notice, and badge background"),
+    ("Accent", "--navy", "#2B3073", "Ewing Blue. Data: table headers (white text), data pills, and stat numbers"),
+    ("Accent", "--navy-tint", "#EEEEF4", "Navy pill and badge background"),
 ]
 
 pages = []
@@ -722,17 +723,27 @@ page(f"""
 
 # ================= PAGE 11: DIGITAL COLOR SYSTEM =================
 def trow(t):
-    n, hx, use = t
-    bd = "border:1px solid #B9C0C8;" if hx.upper() in ("#FFFFFF", "#F4F6F8", "#EDF0F3", "#FFF1F1", "#EAF7FF", "#ECFDF5", "#FEF9C3", "#EFF6FF", "#D9DEE4", "#FFD1D1", "#B8E5FF") else ""
+    _, n, hx, use = t
+    bd = "border:1px solid #B9C0C8;" if hx.upper() in ("#FFFFFF", "#F4F6F8", "#EDEDED", "#FFF1F1", "#EAF7FF", "#ECFDF5", "#FDFDED", "#EEEEF4", "#FFD1D1", "#B8E5FF") else ""
     return f'<tr><td class="tk"><span class="dot" style="background:{hx};{bd}"></span> {n}</td><td class="hx">{hx}</td><td>{use}</td></tr>'
+
+
+def trows():
+    out, last = "", None
+    for t in TOK:
+        if t[0] != last:
+            last = t[0]
+            out += f'<tr class="tkg"><td colspan="3">{last}</td></tr>'
+        out += trow(t)
+    return out
 
 
 half = 13
 page(f"""
-{head('Color', 'Web and Email Color System', 'Web pages and emails are built from the LTJBSA Design System, which uses exactly these 26 values: three core families (red, ice, charcoal) and three secondary families (green, yellow, navy). The secondary families are for status, data, and alert components only.')}
+{head('Color', 'Web and Email Color System', 'Web pages and emails use exactly these 24 values, grouped like the brand palette. Each token is a brand color or a lighter or darker version of one. --green is the one web-only color, kept so a complete status still reads as green. Green, yellow, and navy are for status, data, and alert components only.')}
 <table class="tbl tk2">
 <tr><th>Token</th><th>Hex</th><th>Used For</th></tr>
-{''.join(trow(t) for t in TOK)}
+{trows()}
 </table>
 """, toc="Web and Email Color System")
 
@@ -915,6 +926,7 @@ ul.tight li{margin-bottom:.02in}
 .tbl.tk2{font-size:8.2pt}
 .tbl.tk2 td{padding:.034in .08in;vertical-align:top}
 .tk{white-space:nowrap;font-weight:700;color:#000000}
+.tkg td{font-family:'League Spartan';font-weight:700;color:#CC0000;padding-top:.08in;border-bottom:1px solid #D9DEE4}
 .hx{font-family:Consolas,monospace;white-space:nowrap}
 .dot{display:inline-block;width:.15in;height:.15in;border-radius:50%;vertical-align:-2px;margin-right:.04in}
 .mut{color:#5A616B;font-size:8.5pt}

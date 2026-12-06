@@ -254,8 +254,8 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Glove (main) / Glove No Text / Glove on black | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
 | Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
-| Not shown in the guide: Lawrence Arc Wordmark (uniform fronts, referenced on page 10) | LLL-UniformArcWordmark.ai | All 71 artboards; designer PNGs exported by Paul, in `logos/02-Little-League/Uniform-Arc-Wordmark/` |
 | Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
+| Not shown in the guide: Lawrence Arc Wordmark (uniform fronts, referenced on page 10) | LLL-UniformArcWordmark.ai | Not rendered; the 71 uniform-color PNGs Paul exported are in `logos/02-Little-League/Uniform-Arc-Wordmark/` |
 
 Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo (shown on the Using Little League Marks page), the softball and baseball wordmarks, and the We Are graphic.
 

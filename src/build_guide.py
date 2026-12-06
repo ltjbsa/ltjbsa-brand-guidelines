@@ -129,7 +129,7 @@ def logo(name, h=None, w=None, extra=""):
 
 
 def tile(inner, bg="#FFFFFF", label="", sub="", h="2.0in", border=True, labelcolor=None):
-    b = "border:1px solid #D9DEE4;" if border else ""
+    b = "border:1px solid #CCCCCC;" if border else ""
     lc = labelcolor or "#000000"
     cap = ""
     if label:
@@ -234,7 +234,7 @@ def chips(*names):
     out = '<div class="chips"><span class="chl">Colors</span>'
     for n in names:
         hx = PALHEX[n]
-        bd = "border:1px solid #D9DEE4;" if hx.upper() in ("#FFFFFF", "#F4F6F8") else ""
+        bd = "border:1px solid #CCCCCC;" if hx.upper() in ("#FFFFFF", "#F4F6F8") else ""
         out += f'<div class="chip"><i style="background:{hx};{bd}"></i><div><b>{n}</b><span>{hx}</span></div></div>'
     return out + "</div>"
 
@@ -499,7 +499,7 @@ PMS = {
 def sw(name, hx, grp):
     r, g, b = rgb(hx)
     ic = ink(hx)
-    bd = "border:1px solid #D9DEE4;" if hx.upper() in ("#FFFFFF",) else ""
+    bd = "border:1px solid #CCCCCC;" if hx.upper() in ("#FFFFFF",) else ""
     cm = f'<span style="display:block">CMYK {cmyk(hx)}</span><span style="display:block">Pantone {PMS[hx.upper()]}</span>'
     return f"""<div class="sw"><div class="swc" style="background:{hx};color:{ic};{bd}"><span>{name}</span></div>
     <div class="swt"><b>{hx}</b><span>RGB {r}, {g}, {b}</span>{cm}</div></div>"""
@@ -567,7 +567,7 @@ page(f"""
 
 # ================= PAGE 8: MISUSE =================
 def dont(inner, label, bg="#FFFFFF", border=True):
-    b = "border:1px solid #D9DEE4;" if border else ""
+    b = "border:1px solid #CCCCCC;" if border else ""
     return f'<div class="tilewrap"><div class="tile dont" style="background:{bg};height:1.75in;{b}overflow:hidden">{inner}<div class="x">&#10005;</div></div><div class="cap"><b>{label}</b></div></div>'
 
 
@@ -724,7 +724,7 @@ page(f"""
 # ================= PAGE 11: DIGITAL COLOR SYSTEM =================
 def trow(t):
     _, n, hx, use = t
-    bd = "border:1px solid #B9C0C8;" if hx.upper() in ("#FFFFFF", "#F4F6F8", "#EDEDED", "#FFF1F1", "#EAF7FF", "#ECFDF5", "#FDFDED", "#EEEEF4", "#FFD1D1", "#B8E5FF") else ""
+    bd = "border:1px solid #CCCCCC;" if hx.upper() in ("#FFFFFF", "#F4F6F8", "#EDEDED", "#FFF1F1", "#EAF7FF", "#ECFDF5", "#FDFDED", "#EEEEF4", "#FFD1D1", "#B8E5FF") else ""
     return f'<tr><td class="tk"><span class="dot" style="background:{hx};{bd}"></span> {n}</td><td class="hx">{hx}</td><td>{use}</td></tr>'
 
 
@@ -884,19 +884,19 @@ CSS = """
 @font-face{font-family:'Lato';font-weight:900;src:url(../../fonts/lato-latin-900-normal.woff2)}
 @page{size:8.5in 11in;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{font-family:'Lato',Arial,sans-serif;color:#2A2E33;font-size:10.5pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{font-family:'Lato',Arial,sans-serif;color:#333333;font-size:10.5pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;padding:.6in .7in .75in .7in;background:#fff}
 .page:last-child{page-break-after:auto}
-.pf{position:absolute;left:.7in;right:.7in;bottom:.35in;display:flex;justify-content:space-between;font-size:8pt;color:#5A616B;border-top:1px solid #D9DEE4;padding-top:.08in}
+.pf{position:absolute;left:.7in;right:.7in;bottom:.35in;display:flex;justify-content:space-between;font-size:8pt;color:#5C5C5C;border-top:1px solid #CCCCCC;padding-top:.08in}
 .kick{font-family:'League Spartan';font-weight:700;font-size:10pt;color:#CC0000;letter-spacing:.02em;margin-bottom:.04in}
 h1{font-family:'League Spartan';font-weight:800;font-size:27pt;line-height:1.1;color:#000000;border-bottom:3px solid #FF0000;padding-bottom:.08in;margin-bottom:.12in}
 h2{font-family:'League Spartan';font-weight:800;font-size:14pt;color:#000000;margin:.18in 0 .07in}
-.intro{font-size:11pt;color:#2A2E33;margin-bottom:.1in}
+.intro{font-size:11pt;color:#333333;margin-bottom:.1in}
 p{margin-bottom:.07in}
 ul{padding-left:.2in;margin-bottom:.05in}
 li{margin-bottom:.04in}
 ul.tight li{margin-bottom:.02in}
-.note{font-size:8.5pt;color:#5A616B}
+.note{font-size:8.5pt;color:#5C5C5C}
 .callout{border-left:4px solid #FF0000;background:#F4F6F8;padding:.1in .14in;font-size:11pt}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.35in}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.18in}
@@ -907,7 +907,7 @@ ul.tight li{margin-bottom:.02in}
 .chip{display:flex;align-items:center;gap:.06in;font-size:8pt;line-height:1.15}
 .chip i{display:block;width:.3in;height:.3in;border-radius:4px;flex:none}
 .chip b{display:block;color:#000000;font-size:8.5pt;white-space:nowrap}
-.chip span{display:block;font-family:Consolas,monospace;color:#5A616B;font-size:7.5pt}
+.chip span{display:block;font-family:Consolas,monospace;color:#5C5C5C;font-size:7.5pt}
 .lfgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.1in .12in}
 .lfc{margin-bottom:0;padding:.06in .13in}
 .lfc .fn{font-size:12pt;line-height:1.2}
@@ -917,43 +917,43 @@ ul.tight li{margin-bottom:.02in}
 .tile img{max-width:96%;max-height:96%;object-fit:contain}
 .cap{font-size:8.5pt;line-height:1.25;margin-top:.05in}
 .cap b{display:block;color:#000000;font-size:9pt}
-.cap span{color:#5A616B}
-.hero{display:flex;justify-content:center;align-items:center;padding:.2in;background:#fff;border:1px solid #D9DEE4;border-radius:6px;margin:.12in 0}
+.cap span{color:#5C5C5C}
+.hero{display:flex;justify-content:center;align-items:center;padding:.2in;background:#fff;border:1px solid #CCCCCC;border-radius:6px;margin:.12in 0}
 .tbl{width:100%;border-collapse:collapse;font-size:9.5pt}
 .tbl th{background:#000000;color:#fff;text-align:left;padding:.06in .1in;font-weight:700}
-.tbl td{padding:.06in .1in;border-bottom:1px solid #D9DEE4;vertical-align:middle}
+.tbl td{padding:.06in .1in;border-bottom:1px solid #CCCCCC;vertical-align:middle}
 .tbl.sm td,.tbl.sm th{padding:.035in .1in}
 .tbl.tk2{font-size:8.2pt}
 .tbl.tk2 td{padding:.034in .08in;vertical-align:top}
 .tk{white-space:nowrap;font-weight:700;color:#000000}
-.tkg td{font-family:'League Spartan';font-weight:700;color:#CC0000;padding-top:.08in;border-bottom:1px solid #D9DEE4}
+.tkg td{font-family:'League Spartan';font-weight:700;color:#CC0000;padding-top:.08in;border-bottom:1px solid #CCCCCC}
 .hx{font-family:Consolas,monospace;white-space:nowrap}
 .dot{display:inline-block;width:.15in;height:.15in;border-radius:50%;vertical-align:-2px;margin-right:.04in}
-.mut{color:#5A616B;font-size:8.5pt}
+.mut{color:#5C5C5C;font-size:8.5pt}
 .csdemo{padding:.15in 0}
 .csbox{display:inline-block;border:1px dashed #CC0000;padding:18px;background:#F4F6F8}
 .swgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:.14in}
 .swc{height:1.05in;border-radius:6px;padding:.08in;font-weight:700;font-size:9pt;display:flex;align-items:flex-end}
 .swt{margin-top:.05in;font-size:8.5pt;line-height:1.25}
 .swt b{display:block;font-family:Consolas,monospace;font-size:9.5pt;color:#000000}
-.swt span{color:#5A616B}
+.swt span{color:#5C5C5C}
 .ct td{font-size:9pt;padding:.045in .1in}
-.pv{padding:.05in .1in;border-radius:4px;font-weight:700;font-size:10pt;border:1px solid #D9DEE4}
+.pv{padding:.05in .1in;border-radius:4px;font-weight:700;font-size:10pt;border:1px solid #CCCCCC}
 .g{font-size:8pt;font-weight:700}
-.g.ok{color:#15803D}.g.lg{color:#854D0E}.g.no{color:#CC0000}
-.fontcard{border:1px solid #D9DEE4;border-radius:6px;padding:.08in .16in;margin-bottom:.09in}
+.g.ok{color:#2F4A53}.g.lg{color:#5E5C0B}.g.no{color:#CC0000}
+.fontcard{border:1px solid #CCCCCC;border-radius:6px;padding:.08in .16in;margin-bottom:.09in}
 .fl{font-family:'League Spartan';font-weight:700;color:#CC0000;font-size:9pt}
 .fn{font-size:18pt;color:#000000;line-height:1.15}
-.fs{font-size:12pt;color:#2A2E33;margin:.03in 0}
-.fg{font-size:9pt;color:#5A616B;margin-bottom:.04in}
-.fd{font-size:9pt;color:#2A2E33}
+.fs{font-size:12pt;color:#333333;margin:.03in 0}
+.fg{font-size:9pt;color:#5C5C5C;margin-bottom:.04in}
+.fd{font-size:9pt;color:#333333}
 .pair{font-size:54pt;text-align:center;margin:.3in 0 .05in;font-family:'Noto Color Emoji'}
 ul.big2 li{font-size:10.5pt;margin-bottom:.1in}
 ul.big li{font-size:13pt;font-weight:700;color:#000000;margin-bottom:.07in}
-.together{display:flex;gap:.15in;align-items:center;justify-content:space-between;border:1px solid #D9DEE4;border-radius:6px;padding:.12in .2in}
+.together{display:flex;gap:.15in;align-items:center;justify-content:space-between;border:1px solid #CCCCCC;border-radius:6px;padding:.12in .2in}
 .tg{flex:1;text-align:center}
 .em{width:100%;border-collapse:collapse;font-size:8.3pt}
-.em td{padding:.012in .06in;border-bottom:1px solid #EDF0F3;vertical-align:middle}
+.em td{padding:.012in .06in;border-bottom:1px solid #EDEDED;vertical-align:middle}
 .em .g1{font-family:'Noto Color Emoji';font-size:11.5pt;width:.4in;text-align:center;white-space:nowrap}
 .em .cat td{background:#000000;color:#fff;font-weight:700;padding:.03in .08in;font-size:8.3pt}
 .dont .x{position:absolute;top:.06in;right:.08in;background:#CC0000;color:#fff;width:.24in;height:.24in;border-radius:50%;font-size:10pt;display:flex;align-items:center;justify-content:center;font-weight:700}
@@ -966,11 +966,11 @@ ul.big li{font-size:13pt;font-weight:700;color:#000000;margin-bottom:.07in}
 .pairlogos{display:flex;justify-content:center;gap:.4in;margin:.2in 0}
 .pairlogos img{height:2.3in}
 .tocrow{display:flex;align-items:baseline;gap:.06in;margin-bottom:.06in;font-size:10.5pt}
-.tocrow i{flex:1;border-bottom:1px dotted #B9C0C8;transform:translateY(-3px)}
+.tocrow i{flex:1;border-bottom:1px dotted #CCCCCC;transform:translateY(-3px)}
 .qgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:.1in}
 .qs div{height:.5in;border-radius:4px}
 .qs b{display:block;font-size:8pt;color:#000000;margin-top:.03in;line-height:1.15}
-.qs span{font-family:Consolas,monospace;font-size:8pt;color:#5A616B}
+.qs span{font-family:Consolas,monospace;font-size:8pt;color:#5C5C5C}
 .coverpage{padding:0;background:#000000;color:#fff}
 .cover{width:100%;height:100%;position:relative}
 .cover .bar{position:absolute;top:0;left:0;right:0;height:.35in;background:#FF0000}
@@ -978,8 +978,8 @@ ul.big li{font-size:13pt;font-weight:700;color:#000000;margin-bottom:.07in}
 .covertxt{position:absolute;left:.9in;right:.9in;bottom:1.0in}
 .covertitle{font-family:'League Spartan';font-weight:800;font-size:44pt;line-height:1.05;border-bottom:4px solid #FF0000;padding-bottom:.14in;margin-bottom:.14in}
 .coversub{font-size:16pt;font-family:'League Spartan';font-weight:400}
-.coverorg{margin-top:.3in;font-size:11pt;color:#B9C0C8}
-.coverver{margin-top:.04in;font-size:10pt;color:#B9C0C8}
+.coverorg{margin-top:.3in;font-size:11pt;color:#CCCCCC}
+.coverver{margin-top:.04in;font-size:10pt;color:#CCCCCC}
 """
 
 out = ['<!doctype html><html><head><meta charset="utf-8"><title>LTJBSA Brand Guidelines</title><style>' + CSS + "</style></head><body>"]

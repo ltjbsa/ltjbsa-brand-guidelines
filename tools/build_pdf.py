@@ -1,8 +1,7 @@
-"""Build the brand guide PDF (and the Illustrator swap list) with headless Chrome.
+"""Build the brand guide PDF with headless Chrome.
 
 Usage (from the repo root):
     python tools/build_pdf.py            # brand guide -> LTJBSA_Brand_Guidelines.pdf
-    python tools/build_pdf.py --swaps    # also rebuild docs/LTJBSA_Illustrator_Color_Swaps.pdf
 
 Needs Python 3 and Google Chrome (or Chromium / Microsoft Edge). Set CHROME to a
 browser path if it isn't found automatically.
@@ -45,6 +44,3 @@ def print_pdf(html, pdf):
 if __name__ == "__main__":
     subprocess.run([sys.executable, str(ROOT / "src" / "build_guide.py")], check=True)
     print_pdf(ROOT / "src" / "build" / "index.html", ROOT / "LTJBSA_Brand_Guidelines.pdf")
-    if "--swaps" in sys.argv:
-        print_pdf(ROOT / "docs" / "swap-list-src" / "index.html",
-                  ROOT / "docs" / "LTJBSA_Illustrator_Color_Swaps.pdf")

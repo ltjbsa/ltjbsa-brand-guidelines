@@ -4,7 +4,7 @@ fonts/licensed/*
 
 # Build by-products
 src/build/index.html
-docs/swap-list-src/*.pdf
+docs/color-check.md
 __pycache__/
 *.pyc
 .venv/

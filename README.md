@@ -88,10 +88,6 @@ fonts/                           Open-licensed fonts used by the guide
   licensed/                      Commercial fonts: local only, not committed
 docs/
   brand.md                       Full decision log and maintainer notes
-  LTJBSA_Illustrator_Color_Swaps.pdf   Color fixes for the source files
-  color-swap-status.md           Which of those fixes are still open (hand-written)
-  color-check.md                 Off-brand colors still in each file (generated)
-  swap-list-src/                 Source for the swap-list PDF
 illustrator/
   LTJBSA.palette.txt             LTJBSA palette for Paul's Illustrator scripts (generated)
   LTJBSA Core.palette.txt        Short version: the 7 core and neutral colors (generated)
@@ -157,7 +153,7 @@ What `sync_artwork.py` does:
 
 - copies only the masters whose contents changed (dates are ignored, so Drive re-syncs don't count),
 - re-renders the guide logos from the changed files, refreshes `logos/`, and rebuilds the PDF,
-- writes `docs/color-check.md`, listing the off-brand colors still in each file,
+- writes `docs/color-check.md` (local only, not committed), listing the off-brand colors still in each file,
 - warns about any master it can't find. It never commits or pushes on its own.
 
 | Option | Use it when |
@@ -207,15 +203,7 @@ git push
 
 In `src/build_guide.py`, the palette is `PAL`, the CMYK overrides are `CMYK`, and the Pantone matches are `PMS`. Each page passes its Contents title as `toc=`, and the page order is the `ORDER` list near the end of the file. The Contents page builds itself from those, so to add or move a page, add its title to `ORDER`. Pages are fixed at 8.5 x 11 in, and anything that runs past the footer is cut off, so check every page you touched.
 
-### 5. The Illustrator Color-Swap List Changed
-
-```powershell
-python tools/build_pdf.py --swaps          # rebuilds docs/LTJBSA_Illustrator_Color_Swaps.pdf
-```
-
-Edit `docs/swap-list-src/index.html` first, and update `docs/color-swap-status.md` by hand.
-
-### 6. When Something Goes Wrong
+### 5. When Something Goes Wrong
 
 | Message | Fix |
 |---|---|

@@ -110,7 +110,7 @@ def color_check(cfg, render_logos, changed):
         "",
         "Off-brand colors still in each Illustrator file, with the brand color each should become.",
         "Special Logo files keep their own colors and are not checked.",
-        "Structural fixes (such as the Est. 1952 outline) are not detected here; see `color-swap-status.md`.",
+        "Structural fixes (such as the Est. 1952 outline) are not detected here.",
         "",
     ]
     flagged = 0

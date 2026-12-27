@@ -1015,5 +1015,5 @@ for i, (inner, cls, footer, style, _) in enumerate(pages, start=1):
         f = f'<div class="pf"><span>Lawrence Township Junior Baseball Softball Association (LTJBSA) &middot; Brand Guidelines</span><span>{i}</span></div>'
     out.append(f'<div class="page {cls}" style="{style}">{inner}{f}</div>')
 out.append("</body></html>")
-open(B + "/index.html", "w").write("\n".join(out))
+open(B + "/index.html", "w", encoding="utf-8").write("\n".join(out))
 print("pages", len(pages))

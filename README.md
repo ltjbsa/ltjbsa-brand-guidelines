@@ -6,7 +6,7 @@ If you are a designer working with us, start with the guide:
 
 ### 📘 [LTJBSA_Brand_Guidelines.pdf](LTJBSA_Brand_Guidelines.pdf)
 
-It is 27 pages and covers which logo to use where, uniforms and caps, clear space and print sizes, misuse, colors (hex, RGB, CMYK, and Pantone), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
+It is 28 pages and covers which logo to use where, uniforms and caps, clear space and print sizes, misuse, colors (hex, RGB, CMYK, and Pantone), fonts, photography, and social media. This README is a quick reference. When the two differ, the PDF wins.
 
 ---
 
@@ -18,7 +18,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
 | [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, the official Little League program logo, and `Uniform-Arc-Wordmark/` (the Lawrence Arc Wordmark used on uniform fronts, one transparent PNG per Alleson uniform color, standard and @4x) |
-| [`03-Snack-Shack`](logos/03-Snack-Shack) | World-Famous logos (white on red, white on black, black, white) and the Word Logo |
+| [`03-Snack-Shack`](logos/03-Snack-Shack) | Circle Logo (main), World-Famous square logos, the Word Logo, and the Got It artwork. The older stacked World-Famous files are not in the guide |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |
 | [`06-MBC`](logos/06-MBC) | Mercer Baseball Club Glove logo (main, on black, and no text) and Letters and Glove |

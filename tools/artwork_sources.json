@@ -11,6 +11,14 @@
       "repo": "02-Snack-Shack/Snack Shack Logo.ai"
     },
     {
+      "drive": "02 Snack Shack/Logos & Icons/SS-CircleLogo/SS-CircleLogo.ai",
+      "repo": "02-Snack-Shack/SS-CircleLogo.ai"
+    },
+    {
+      "drive": "02 Snack Shack/Logos & Icons/SS-World Famous/SS-World Famous.ai",
+      "repo": "02-Snack-Shack/SS-World Famous.ai"
+    },
+    {
       "drive": "03 LLL/Logos & Icons/LLL-1952Logo/LLL-1952Logo.ai",
       "repo": "03-LLL/LLL 1952 Logo.ai"
     },
@@ -95,7 +103,13 @@
       "snack_wf_kw": "Snack-Shack_World-Famous_White-on-Black",
       "snack_wf_black": "Snack-Shack_World-Famous_Black",
       "snack_wf_white": "Snack-Shack_World-Famous_White",
-      "snack_word": "Snack-Shack_Word-Logo"
+      "snack_word": "Snack-Shack_Word-Logo",
+      "ss_circle": "Snack-Shack_Circle_Red",
+      "ss_circle_outline": "Snack-Shack_Circle_Red-Outline",
+      "ss_wf_or": "Snack-Shack_World-Famous-Square_Red-Outline",
+      "ss_wf_kr": "Snack-Shack_World-Famous-Square_Red",
+      "ss_wf_ok": "Snack-Shack_World-Famous-Square_Black-Outline",
+      "ss_wf_kk": "Snack-Shack_World-Famous-Square_Black"
     },
     "04-Storm": {
       "storm_main": "Storm_Main",

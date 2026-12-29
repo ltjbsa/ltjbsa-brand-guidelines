@@ -219,10 +219,10 @@ page(f"""
 </div>
 <h2>Snack Shack</h2>
 <div class="grid3" style="gap:.15in">
-      {tile(logo('snack_wf_rw', h='.8in'), bg='#FFFFFF', label='World-Famous', h='1.0in')}
-      {tile(logo('snack_wf_black', h='.8in'), bg='#FFFFFF', label='World-Famous', h='1.0in')}
-      {tile(logo('snack_word', w='90%'), bg='#FFFFFF', label='Word Logo', h='1.0in')}
-    </div>
+  {tile(logo('ss_circle', h='.9in'), label='Circle Logo', h='1.0in')}
+  {tile(logo('ss_wf_kr', h='.9in'), label='World-Famous', h='1.0in')}
+  {tile(logo('snack_word', w='90%'), label='Word Logo', h='1.0in')}
+</div>
 """, toc="Logo Suite")
 
 
@@ -470,20 +470,36 @@ page(f"""
 
 # ================= SNACK SHACK =================
 page(f"""
-{head('Logos', 'Snack Shack Primary Logos', 'The Snack Shack logos, for Snack Shack signs, menus, and communications.')}
+{head('Logos', 'Snack Shack Primary Logos', 'The Circle Logo is the main Snack Shack logo. The World-Famous square logo and the Word Logo are also approved.')}
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
+<h2>Circle Logo</h2>
+<div class="grid3" style="grid-template-columns:2fr 1fr;gap:.15in">
+  {tile(logo('ss_circle', h='3.15in'), h='3.35in')}
+  {tile(logo('ss_circle_outline', h='1.9in'), h='3.35in')}
+</div>
 <h2>World-Famous</h2>
-<div class="grid4" style="grid-template-columns:repeat(2,1fr);gap:.15in">
-  {tile(logo('snack_wf_rw', h='1.8in'), bg='#FFFFFF', h='2.0in')}
-  {tile(logo('snack_wf_kw', h='1.8in'), bg='#FFFFFF', h='2.0in')}
-  {tile(logo('snack_wf_black', h='1.8in'), bg='#FFFFFF', h='2.0in')}
-  {tile(logo('snack_wf_white', h='1.8in'), bg='#000000', h='2.0in', border=False)}
+<div class="grid4">
+  {tile(logo('ss_wf_or', h='1.45in'), h='1.62in')}
+  {tile(logo('ss_wf_kr', h='1.45in'), h='1.62in')}
+  {tile(logo('ss_wf_ok', h='1.45in'), h='1.62in')}
+  {tile(logo('ss_wf_kk', h='1.45in'), h='1.62in')}
 </div>
 <h2>Word Logo</h2>
 <div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('snack_word', w='88%'), bg='#FFFFFF', h='1.4in')}
+  {tile(logo('snack_word', w='75%'), h='1.0in')}
 </div>
 """, toc="Snack Shack Primary Logos")
+
+def art(name, w, h):
+    return f'<img src="logos/{name}.png" style="width:{w};height:{h};display:block">'
+
+page(f"""
+{head('Logos', 'Snack Shack Secondary Logos', 'The "Got It" artwork, for promoting Snack Shack ordering.')}
+<h2>Got It Swoosh and Home Plate</h2>
+<div class="grid3" style="gap:.15in;grid-template-columns:repeat(3,minmax(0,1fr))">{art('ss_swoosh','100%','auto')}{art('ss_plate_ice','100%','auto')}{art('ss_plate_yellow','100%','auto')}</div>
+<h2 style="margin-top:.35in">Got It QR Code</h2>
+<div style="display:flex;justify-content:center;gap:.3in">{art('ss_qr_e','3.1in','4.65in')}{art('ss_qr_f','3.1in','4.65in')}</div>
+""", toc="Snack Shack Secondary Logos")
 
 
 
@@ -543,7 +559,7 @@ page(f"""
       <tr><td>The Lawrence L</td><td>0.75 in</td><td>2 in</td></tr>
       <tr><td>Little League main</td><td>1 in</td><td>2.5 in</td></tr>
       <tr><td>Travel main logos</td><td>1 in</td><td>2 in</td></tr>
-      <tr><td>Snack Shack World-Famous</td><td>1 in</td><td>2 in</td></tr>
+      <tr><td>Snack Shack Circle, Square</td><td>1 in</td><td>2 in</td></tr>
       <tr><td>Tee Ball</td><td>1 in</td><td>2.5 in</td></tr>
       <tr><td>Little League Est. 1952</td><td>1.25 in</td><td>2.5 in</td></tr>
       <tr><td>Storm Script, Thunder Wordmark,<br>MBC Letters and Glove</td><td>1.25 in</td><td>2 in</td></tr>
@@ -578,7 +594,7 @@ page(f"""
 <div class="grid4">
   {dont(M('lll1952', 'width:1.9in;height:1.0in'), "Don't stretch or squash")}
   {dont(M('storm_main', 'filter:hue-rotate(200deg)'), "Don't recolor")}
-  {dont(M('snack_wf_rw', 'transform:rotate(-22deg)', h='1.2in'), "Don't rotate")}
+  {dont(M('ss_wf_kr', 'transform:rotate(-22deg)', h='1.2in'), "Don't rotate")}
   {dont(M('storm_main', 'filter:drop-shadow(7px 7px 5px rgba(0,0,0,.65))'), "Don't add shadows or effects")}
 </div>
 <div class="grid4" style="margin-top:.15in">
@@ -792,6 +808,7 @@ def lf(label, name, style, specimen, desc):
 AZ = "ABCDEFGHIJKLM 12345"
 page(f"""
 {head('Fonts', 'Logo Fonts', 'The fonts used for the lettering in each logo, grouped by brand.')}
+<style>.tight2 ~ h2{{margin:.11in 0 .05in}}</style><span class="tight2"></span>
 <h2>LTJBSA</h2>
 <div class="lfgrid">
   {lf('The Lawrence L', 'Chomsky Regular', "font-family:'Chomsky'", 'L', 'The L in the LTJBSA logo is based on Chomsky Regular.')}
@@ -811,10 +828,14 @@ page(f"""
   {lf('MBC: MERCER', 'Boucherie Block Regular', "font-family:'Boucherie Block Regular'", AZ, 'Not italic.')}
   {lf('MBC: BASEBALL CLUB', 'League Gothic Regular', "font-family:'League Gothic';letter-spacing:.115em", AZ, 'Tracking +115.')}
 </div>
+<style>.ssf .fn.plain{{font-family:Lato!important;font-weight:700}}.ssf .lfc{{padding:.06in .07in!important}}.ssf .fn{{font-size:9pt!important;white-space:nowrap}}</style>
 <h2>Snack Shack</h2>
-<div class="lfgrid">
-  {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", AZ, 'The lettering in the World-Famous Snack Shack logo.')}
-  {lf('Word Logo', 'Varsity Team Bold', "font-family:'Varsity Team'", AZ, 'The block lettering in the Snack Shack Word Logo.')}
+<div class="lfgrid ssf" style="grid-template-columns:repeat(5,minmax(0,1fr));gap:.07in">
+  {lf('Circle Logo ring', 'Bahnschrift', "font-family:'Bahnschrift Logo'", 'PARK 08648', 'The curved lettering only.').replace('class="fn"', 'class="fn plain"')}
+  {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", 'ABCDE 123', 'SNACK SHACK in the Circle and World-Famous logos.')}
+  {lf('Word Logo', 'Varsity Team Bold', "font-family:'Varsity Team'", 'ABCDE 123', 'The Word Logo lettering.')}
+  {lf('Got It: script', 'Yellowtail', "font-family:'Yellowtail'", 'ABCDE 123', 'Snack Shack&#8217;s, and Scan the code and.')}
+  {lf('Got It: headline', 'Alfa Slab One', "font-family:'Alfa Slab One'", 'ABCDE 123', 'GOT IT and GO GET IT.')}
 </div>
 """, toc="Logo Fonts")
 
@@ -876,6 +897,9 @@ CSS = """
 @font-face{font-family:'Brush Script Opti';src:url(../../fonts/licensed/BrushScriptOpti-Regular.otf)}
 @font-face{font-family:'Varsity Team';src:url(../../fonts/licensed/VarsityTeam-Bold.otf)}
 @font-face{font-family:'Cubano';src:url(../../fonts/licensed/Cubano-Regular.otf)}
+@font-face{font-family:'Yellowtail';src:url(../../fonts/yellowtail-latin-400-normal.woff2)}
+@font-face{font-family:'Alfa Slab One';src:url(../../fonts/alfa-slab-one-latin-400-normal.woff2)}
+@font-face{font-family:'Bahnschrift Logo';src:local('Bahnschrift'),url(../../fonts/licensed/Bahnschrift.ttf)}
 @font-face{font-family:'Chomsky';src:url(../../fonts/Chomsky-Regular.otf)}
 @font-face{font-family:'Arial Specimen';src:url(../../fonts/LiberationSans-Regular.ttf)}
 @font-face{font-family:'Arial Specimen';font-weight:700;font-style:italic;src:url(../../fonts/LiberationSans-BoldItalic.ttf)}
@@ -993,7 +1017,7 @@ ORDER = [
     "Using Little League Marks",
     "Competitive Travel Primary Logos", "Competitive Travel Secondary Logos",
     "Competitive Travel Special Edition Logos", "Competitive Travel Uniforms",
-    "Snack Shack Primary Logos",
+    "Snack Shack Primary Logos", "Snack Shack Secondary Logos",
     "Placement, Size, and Clear Space", "Content Standards for Our Marks",
     "Softball Before Baseball", "Logo Misuse",
     "Fonts", "Logo Fonts", "Color Contrast", "Photography", "Web and Email Color System",

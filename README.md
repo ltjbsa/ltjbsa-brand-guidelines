@@ -18,7 +18,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
 | [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, the official Little League program logo, and `Uniform-Arc-Wordmark/` (the Lawrence Arc Wordmark used on uniform fronts, one transparent PNG per Alleson uniform color, standard and @4x) |
-| [`03-Snack-Shack`](logos/03-Snack-Shack) | Circle Logo (main), World-Famous square logos, the Word Logo, and the Got It artwork. The older stacked World-Famous files are not in the guide |
+| [`03-Snack-Shack`](logos/03-Snack-Shack) | Circle Logo (main), World-Famous square logos, the Word Logo, and the Got It artwork |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |
 | [`06-MBC`](logos/06-MBC) | Mercer Baseball Club Glove logo (main, on black, and no text) and Letters and Glove |
@@ -111,7 +111,7 @@ The guide is generated, not laid out by hand. Every page is defined in `src/buil
 All commands below are for Windows PowerShell, run from the repo folder:
 
 ```powershell
-cd D:\Code\ltjbsa_brand_guidelines
+cd D:\Code\ltjbsa-brand-guidelines
 ```
 
 ### 1. One-Time Setup
@@ -123,7 +123,7 @@ cd D:\Code\ltjbsa_brand_guidelines
 | Poppler | `winget install oschwartz10612.Poppler`, then open a new PowerShell window | Provides `pdftocairo`, which renders logos |
 | Chrome or Edge | Usually already installed. If not found, set it: `$env:CHROME = "C:\Program Files\Google\Chrome\Application\chrome.exe"` | Prints the guide to PDF |
 | Licensed fonts | Copy them into `fonts\licensed\` (see [`fonts/README.md`](fonts/README.md)) | Correct logo-font samples in the PDF. Without them the PDF still builds with a default font. |
-| Clone the repo | `git clone https://github.com/czaradio/ltjbsa_brand_guidelines.git` | Only on a new computer |
+| Clone the repo | `git clone https://github.com/ltjbsa/ltjbsa-brand-guidelines.git` | Only on a new computer |
 
 A pip message saying a newer pip version is available is only a notice, not an error.
 

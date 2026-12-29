@@ -101,7 +101,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 - **Primary (page 16):** Circle Logo, solid red as the main version with the red outline beside it (`SS-CircleLogo.ai` artboards 1 and 7); World-Famous square in red outline, red, black outline, and black (`SS-World Famous.ai` artboards 3, 6, 4, 7); Word Logo (rendered from the repo copy of `Snack Shack Logo.ai`; its Drive folder `SS-Logo` was not there on December 29).
 - **Secondary (page 17):** Got It Swoosh in navy and green (`SS_GotItSwoosh_Navy_W`, `SS_GotItSwoosh_KW_X`), Home Plate in ice and yellow (no green), QR versions E and F. These are Paul's exported PNGs, copied as is, so the sync script does not refresh them. No color strip.
-- The old stacked World-Famous artwork is out of the guide. Its designer PNGs are still in `logos/03-Snack-Shack/`.
+- The old stacked World-Famous artwork is out of the guide. Paul had its four designer PNGs, renders, and render jobs removed (December 29, 2026); the Illustrator source stays. The cover still reads "Version Nov 2026" at his choice.
 - Logo Fonts: Cubano, Varsity Team Bold, Yellowtail, Alfa Slab One, and Bahnschrift (Circle Logo curved lettering only).
 - Both QR codes still need a phone scan.
 
@@ -264,8 +264,9 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3 (artboard 3 fixed to #FF1493 on November 30, 2026) |
 | Glove (main) / Glove No Text / Glove on black | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
-| Snack Shack Word Logo / World-Famous white on red / World-Famous white | Snack Shack Logo.ai | 3 / 4 / 1 |
-| Snack Shack World-Famous white on black / black (transparent, for white backgrounds) | Snack Shack Logo.ai | 5 / 6 |
+| Snack Shack Word Logo | Snack Shack Logo.ai | 3 |
+| Snack Shack Circle Logo: solid red (main) / red outline | SS-CircleLogo.ai | 1 / 7 |
+| Snack Shack World-Famous square: red outline / black outline / red / black | SS-World Famous.ai | 3 / 4 / 6 / 7 |
 | Not shown in the guide: Lawrence Arc Wordmark (uniform fronts, referenced on page 10) | LLL-UniformArcWordmark.ai | Not rendered; the 71 uniform-color PNGs Paul exported are in `logos/02-Little-League/Uniform-Arc-Wordmark/` |
 
 Supplied as images, not Illustrator files: the Tee Ball logo, the official Little League logo (shown on the Using Little League Marks page), the softball and baseball wordmarks, and the We Are graphic.

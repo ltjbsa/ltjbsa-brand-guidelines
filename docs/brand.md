@@ -103,7 +103,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - **Secondary (page 17):** Got It Swoosh in navy and green (`SS_GotItSwoosh_Navy_W`, `SS_GotItSwoosh_KW_X`), Home Plate in ice and yellow (no green), QR versions E and F. These are Paul's exported PNGs, copied as is, so the sync script does not refresh them. No color strip.
 - The old stacked World-Famous artwork is out of the guide. Paul had its four designer PNGs, renders, and render jobs removed (December 29, 2026); the Illustrator source stays. The cover still reads "Version Nov 2026" at his choice.
 - Logo Fonts: Cubano, Varsity Team Bold, Yellowtail, Alfa Slab One, and Bahnschrift (Circle Logo curved lettering only).
-- Both QR codes still need a phone scan.
+- Both QR codes work (Paul confirmed, December 29, 2026).
 
 ## What Exists
 

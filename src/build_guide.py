@@ -496,7 +496,7 @@ def art(name, w, h):
 page(f"""
 {head('Logos', 'Snack Shack Secondary Logos', 'The "Got It" artwork, for promoting Snack Shack ordering.')}
 <h2>Got It Swoosh and Home Plate</h2>
-<div class="grid3" style="gap:.15in;grid-template-columns:repeat(3,minmax(0,1fr))">{art('ss_swoosh','100%','auto')}{art('ss_plate_ice','100%','auto')}{art('ss_plate_yellow','100%','auto')}</div>
+<div class="grid4" style="gap:.14in;grid-template-columns:repeat(4,minmax(0,1fr))">{art('ss_swoosh_navy','100%','auto')}{art('ss_swoosh','100%','auto')}{art('ss_plate_ice','100%','auto')}{art('ss_plate_yellow','100%','auto')}</div>
 <h2 style="margin-top:.35in">Got It QR Code</h2>
 <div style="display:flex;justify-content:center;gap:.3in">{art('ss_qr_e','3.1in','4.65in')}{art('ss_qr_f','3.1in','4.65in')}</div>
 """, toc="Snack Shack Secondary Logos")

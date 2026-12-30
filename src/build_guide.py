@@ -831,11 +831,12 @@ page(f"""
 </div>
 <style>.ssf .fn.plain{{font-family:Lato!important;font-weight:700}}.ssf .lfc{{padding:.06in .07in!important}}.ssf .fn{{font-size:9pt!important;white-space:nowrap}}</style>
 <h2>Snack Shack</h2>
-<div class="lfgrid ssf" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:.07in">
+<div class="lfgrid ssf" style="grid-template-columns:repeat(5,minmax(0,1fr));gap:.07in">
   {lf('Circle Logo ring', 'Bahnschrift', "font-family:'Bahnschrift Logo'", 'PARK 08648', 'The curved lettering only.').replace('class="fn"', 'class="fn plain"')}
-  {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", 'ABCDE 123', 'SNACK SHACK in the Circle and World-Famous logos.')}
-  {lf('Got It: script', 'Yellowtail', "font-family:'Yellowtail'", 'ABCDE 123', 'Snack Shack&#8217;s, and Scan the code and.')}
-  {lf('Got It: headline', 'Alfa Slab One', "font-family:'Alfa Slab One'", 'ABCDE 123', 'GOT IT and GO GET IT.')}
+  {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", 'ABCDE 123', 'SNACK SHACK in the Circle and World-Famous logos and the Store Front Sign.')}
+  {lf('Script', 'Yellowtail', "font-family:'Yellowtail'", 'ABCDE 123', 'The Script and Retro logos, and Snack Shack&#8217;s in Got It.')}
+  {lf('Retro tagline', 'League Gothic Regular', "font-family:'League Gothic'", 'ABCDE 123', 'THE WORLD FAMOUS in the Retro Logo.')}
+  {lf('Got It: headline', 'Alfa Slab One', "font-family:'Alfa Slab One'", 'ABCDE 123', 'GOT IT.')}
 </div>
 """, toc="Logo Fonts")
 

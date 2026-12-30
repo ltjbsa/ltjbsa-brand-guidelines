@@ -15,7 +15,7 @@ Read this section first if you are picking up this work in a new chat. Everythin
 | GitHub repo (private) | `ltjbsa/ltjbsa-brand-guidelines`, branch `main` (moved from the `czaradio` account by December 29, 2026; earlier name `ltjbsa_brand_guidelines`; old addresses redirect). Attach it with `add_repo` as `ltjbsa/ltjbsa-brand-guidelines`; agents push to it. |
 | Paul's local clone | `D:\Code\ltjbsa-brand-guidelines` (Windows; renamed from `ltjbsa_brand_guidelines` by December 1, 2026, remote set to the new address). He runs `git pull` there after each push. |
 | Illustrator masters | Google shared drive `G:\Shared drives\Branding and Artwork`, folders `01 LTJBSA` to `07 Fonts`. The Drive copies are the masters; `source-artwork/` holds synced copies under their older repo names. Since about December 3, 2026 the Drive folders and files use prefixed names (`LTJBSA-LawrenceLLogo`, `SS-Logo`, `LLL-1952Logo`, `ST-BoltLogo`, `TH-ThundermanLogo`, `MBC-LogoMain`, and so on; `Storm-Script` kept its name). `tools/artwork_sources.json` maps each Drive path to its repo name. |
-| Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot made with `git archive`, last refreshed December 27, 2026), and a `fonts` folder. Copy all three files after each pushed change. An older `LTJBSA_Illustrator_Color_Swaps.pdf` is still there; it left the repo on December 6, 2026 and is no longer updated. |
+| Published copy for Paul | `G:\Shared drives\Branding and Artwork\00 Brand Guidelines`: `LTJBSA_Brand_Guidelines.pdf`, `brand.md`, `LTJBSA_Brand_Guidelines_Source.zip` (repo snapshot made with `git archive`, last refreshed December 30, 2026), and a `fonts` folder. Copy all three files after each pushed change. An older `LTJBSA_Illustrator_Color_Swaps.pdf` is still there; it left the repo on December 6, 2026 and is no longer updated. |
 | Project doc | The claude.ai Project "LTJBSA Brand Guidelines" holds a copy of this file as `brand.md` at the top level of its Context (it was `claude/brand.md` until December 6, 2026). Keep it identical to `docs/brand.md`. |
 | Licensed fonts | `D:\Code\ltjbsa-brand-guidelines\fonts\licensed` and `00 Brand Guidelines\fonts\licensed`. Not in git. |
 | Illustrator scripts | Paul's own, brand-neutral repo `czaradio/czapps_illustrator` on GitHub, private; local clone `D:\Code\czapps_illustrator`. Four scripts: Color Mapper, Artboard Renamer, Palette Editor, Text Block (Sergey Osokin's MIT script, v0.4.1, copied as is). Nothing in the scripts may be named for LTJBSA. The LTJBSA and LTJBSA Core palettes ship in its `palettes\` folder (Paul, November 30: "the palette files can live with the Illustrator files"). Install: `git pull`, then `.\install.ps1` (no arguments), click Yes on the admin prompt, restart Illustrator. Palettes go to `%APPDATA%\czapps\palettes`; scripts to Illustrator's `Presets\<lang>\Scripts\czapps`. This repo still has `illustrator\*.palette.txt` and `tools/check_palette.py --write` (open item 12). |
@@ -54,7 +54,6 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 | # | Item | Owner | Notes |
 |---|---|---|---|
-| 1 | Snack Shack Logo.ai still has #221F1F (old charcoal) on artboards 2 and 3. | Paul, optional | Swap it to Charcoal #333333. Cosmetic only: `MAP` in `render_logos.py` already renders it as #333333, so the guide and `logos/` are correct. |
 | 4 | Player names on the Competitive Travel uniform backs: "PEZZICOLA" (Storm, Thunder) and "HUGHES" (MBC). | Paul to decide | Recommended: Paul re-exports the three ProLook backs with "PLAYER NAME" and nothing selected, then swap them into `src/build/uniforms/tu_*.png` (front and back pair, transparent background). Not yet answered. |
 | 5 | Rules text for the Competitive Travel Uniforms page. | Paul to decide | Recommended: none. Not yet answered. |
 | 6 | Thunder and LTJBSA Flag outline artboards. | Paul | Not created yet. The MBC Flag outline has since been removed from the guide, so ask whether these are still wanted. |
@@ -101,10 +100,10 @@ Read this section first if you are picking up this work in a new chat. Everythin
 
 - **Primary (page 16):** Circle Logo, solid red as the main version with the red outline beside it (`SS-CircleLogo.ai` artboards 1 and 7); World-Famous square in red outline, red, black outline, and black (`SS-World Famous.ai` artboards 3, 6, 4, 7); Script, the vertical versions without the star, black outline and ice outline (`SS-Script.ai` artboards 2 and 5).
 - **Secondary (page 17):** Got It artwork in one row, labeled "Swoosh" (navy, green) and "Home Plate" (ice, yellow); Store Front Sign (`SS-BuildingSign.ai` artboard 3; not the older `Snack_Shack_*` sign files); Retro Logo, Paul's name for the Diner Sign (`SS-Diner Sign.ai` artboard 1). Intro, approved by Paul: "The Store Front sign, the Retro Logo, and the "Got It" artwork for promoting Snack Shack ordering."
-- **Removed December 30 (Paul):** the Word Logo (from pages 5, 16, the minimum print width table, and Logo Fonts) and the QR posters E and F, including their designer PNGs, renders, and the render job. `source-artwork/02-Snack-Shack/Snack Shack Logo.ai` stays in the repo: its Drive folder `SS-Logo` no longer exists, so ask before deleting it.
+- **Removed December 30 (Paul):** the Word Logo (from pages 5, 16, the minimum print width table, and Logo Fonts) and the QR posters E and F, including their designer PNGs, renders, and the render job. Paul then had `source-artwork/02-Snack-Shack/Snack Shack Logo.ai` deleted from the repo (December 30); it is still in git history.
 - **Off-palette, left as drawn:** the Retro Logo ice fill #B8E5FF and the Script ice outline #34C6F4.
 - The old stacked World-Famous artwork is out of the guide. The cover still reads "Version Nov 2026" at Paul's choice.
-- Logo Fonts: Cubano, Yellowtail, Alfa Slab One, and Bahnschrift (Circle Logo curved lettering only).
+- Logo Fonts: Cubano (Circle, World-Famous, and Store Front Sign), Yellowtail (Script, Retro, and Got It), League Gothic (Retro tagline), Alfa Slab One (Got It headline), and Bahnschrift (listed for the Circle Logo curved lettering).
 - **Fonts on Paul's PC:** `S:\Fonts` holds all his fonts, one folder per family (Paul, December 30, 2026). Bahnschrift comes from Windows; a copy is in `D:\Code\ltjbsa-brand-guidelines\fonts\licensed\Bahnschrift.ttf` for cloud rebuilds.
 
 ## What Exists
@@ -290,7 +289,6 @@ The swap-list PDF, its source, `color-swap-status.md`, and `color-check.md` left
 Other changes:
 - **LLL 1952 Logo.ai:** remove the outline on artboard 1, make artboard 2 solid white with no red outline, and change artboard 3 from charcoal to black. (done)
 - **Storm-Script.ai:** delete the stray teal line; change artboard 3 to Storm Pink. (done November 30, 2026)
-- **Snack Shack Logo.ai:** add a black World-Famous artboard (done: artboards 5 and 6).
 
 The guide's images were already recolored to these values, so they show the target colors before Paul updates his files.
 

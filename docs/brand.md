@@ -2,7 +2,7 @@
 
 Use this file to start a new chat about the LTJBSA brand guidelines. It records what was built, every decision made, and how to rebuild the PDF.
 
-Last updated: December 29, 2026 (Snack Shack pages rebuilt around the new Circle Logo and World-Famous logos; new Snack Shack Secondary Logos page; 19 masters; guide is 28 pages)
+Last updated: December 30, 2026 (Snack Shack pages: vertical Script logos, Store Front Sign, and Retro Logo added; Word Logo and QR posters removed; 21 masters; guide is 28 pages)
 
 ## Handoff: Start Here
 
@@ -97,13 +97,15 @@ Read this section first if you are picking up this work in a new chat. Everythin
 - Drive copy (December 6, 2026, Paul): the guide PDF and brand.md copied to `00 Brand Guidelines`, the color-swap PDF added there for the first time, and the source zip rebuilt from `main` with `git archive`. Open item 10 closed; later items keep their numbers.
 - LAWRENCE wordmark refresh (December 27, 2026, Paul chose wordmark only): synced the two masters that had changed on the Drive, LLL LAWRENCE Wordmark.ai (letter spacing and outlines adjusted) and Storm Bolt Logo.ai (its five guide logos render identically). The three wordmark PNGs in `logos/` were refreshed and only page 9 of the PDF changed. The Snack Shack circle logo (`SS-CircleLogo.ai`) and the other new Drive logos were not added to the guide. `src/build_guide.py` now writes its HTML as UTF-8; the build had failed on Windows because of the emoji.
 
-## Snack Shack (pages 16 and 17, December 29, 2026)
+## Snack Shack (pages 16 and 17, December 30, 2026)
 
-- **Primary (page 16):** Circle Logo, solid red as the main version with the red outline beside it (`SS-CircleLogo.ai` artboards 1 and 7); World-Famous square in red outline, red, black outline, and black (`SS-World Famous.ai` artboards 3, 6, 4, 7); Word Logo (rendered from the repo copy of `Snack Shack Logo.ai`; its Drive folder `SS-Logo` was not there on December 29).
-- **Secondary (page 17):** Got It Swoosh in navy and green (`SS_GotItSwoosh_Navy_W`, `SS_GotItSwoosh_KW_X`), Home Plate in ice and yellow (no green), QR versions E and F. These are Paul's exported PNGs, copied as is, so the sync script does not refresh them. No color strip.
-- The old stacked World-Famous artwork is out of the guide. Paul had its four designer PNGs, renders, and render jobs removed (December 29, 2026); the Illustrator source stays. The cover still reads "Version Nov 2026" at his choice.
-- Logo Fonts: Cubano, Varsity Team Bold, Yellowtail, Alfa Slab One, and Bahnschrift (Circle Logo curved lettering only).
-- Both QR codes work (Paul confirmed, December 29, 2026).
+- **Primary (page 16):** Circle Logo, solid red as the main version with the red outline beside it (`SS-CircleLogo.ai` artboards 1 and 7); World-Famous square in red outline, red, black outline, and black (`SS-World Famous.ai` artboards 3, 6, 4, 7); Script, the vertical versions without the star, black outline and ice outline (`SS-Script.ai` artboards 2 and 5).
+- **Secondary (page 17):** Got It artwork in one row, labeled "Swoosh" (navy, green) and "Home Plate" (ice, yellow); Store Front Sign (`SS-BuildingSign.ai` artboard 3; not the older `Snack_Shack_*` sign files); Retro Logo, Paul's name for the Diner Sign (`SS-Diner Sign.ai` artboard 1). Intro, approved by Paul: "The Store Front sign, the Retro Logo, and the "Got It" artwork for promoting Snack Shack ordering."
+- **Removed December 30 (Paul):** the Word Logo (from pages 5, 16, the minimum print width table, and Logo Fonts) and the QR posters E and F, including their designer PNGs, renders, and the render job. `source-artwork/02-Snack-Shack/Snack Shack Logo.ai` stays in the repo: its Drive folder `SS-Logo` no longer exists, so ask before deleting it.
+- **Off-palette, left as drawn:** the Retro Logo ice fill #B8E5FF and the Script ice outline #34C6F4.
+- The old stacked World-Famous artwork is out of the guide. The cover still reads "Version Nov 2026" at Paul's choice.
+- Logo Fonts: Cubano, Yellowtail, Alfa Slab One, and Bahnschrift (Circle Logo curved lettering only).
+- **Fonts on Paul's PC:** `S:\Fonts` holds all his fonts, one folder per family (Paul, December 30, 2026). Bahnschrift comes from Windows; a copy is in `D:\Code\ltjbsa-brand-guidelines\fonts\licensed\Bahnschrift.ttf` for cloud rebuilds.
 
 ## What Exists
 
@@ -147,7 +149,7 @@ Each brand section runs Primary Logos, Secondary Logos, then Special Edition Log
 13. Competitive Travel Secondary Logos (Storm Script red, black, Storm Pink; Thunder Wordmark grey shadow, black field, red field; MBC Letters and Glove red, black, white)
 14. Competitive Travel Special Edition Logos (Storm Pink main and no text; Thunder Flag Hat, Beach, Beach Script; MBC Flag, Wave blue and pink). The MBC Flag outline was removed from the page and from the designer `logos/` folder on November 30, 2026.
 15. Competitive Travel Uniforms (added November 30, 2026; see Competitive Travel Uniforms below)
-16. Snack Shack Primary Logos (World-Famous white on red, white on black, black, white on black field; Word Logo). Rebuilt December 29, 2026: see Snack Shack below.
+16. Snack Shack Primary Logos (Circle Logo; World-Famous; Script), followed by Snack Shack Secondary Logos (Got It Swoosh and Home Plate; Store Front Sign; Retro Logo) on the next page. See Snack Shack below.
 17. Placement, Size, and Clear Space (clear space 20% of width; Size; Logo Files; Embroidery and One-Color Printing; Minimum Print Width; Which Logo to Use)
 18. Content Standards for Our Marks
 19. Softball Before Baseball
@@ -187,7 +189,7 @@ Notes:
 - **LTJBSA Grey #B2B3B2** appears only in the Lawrence L ribbon. Every grey in the LTJBSA file keeps its original value.
 - **Aluminum Grey #F4F6F8** is a light background color. In web and email it is the `--surface` token.
 - **Pantone:** coated matches approved by Paul on November 29, 2026. Red is Warm Red C (he chose it over Bright Red C, the closest match, and 485 C). Dugout Grey is Cool Gray 3 C (over Cool Gray 2 C). The rest were the closest non-metallic match by CIEDE2000, measured against Pantone's published sRGB values.
-- **Minimum print width (Placement page, Paul approved November 29, 2026):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Snack Shack Word Logo 1.5 in; Tee Ball 1 in. Embroidery 2 in, or 2.5 in for the Little League main logo, Est. 1952, and Tee Ball.
+- **Minimum print width (Placement page, Paul approved November 29, 2026):** no-text icons 0.5 in; Lawrence L 0.75 in; Little League main, travel main, and World-Famous 1 in; Est. 1952, Storm Script, Thunder Wordmark, MBC Letters and Glove 1.25 in; Tee Ball 1 in. Embroidery 2 in, or 2.5 in for the Little League main logo, Est. 1952, and Tee Ball.
 - **Designer file names:** the no-text logos are `Storm_No-Text`, `Thunder_No-Text`, `Thunder_No-Text_Reverse`, and `Storm_Pink_No-Text` (renamed from "Alternate" on November 29, 2026).
 - **Removed from the palette:** Charcoal 900 #16181B (replaced by Black #000000 everywhere in the guide), Medium Grey #666666, Blue Grey #353A4A, and the old Storm Pink #EA80B0.
 - **Web and email tokens follow the palette (December 6, 2026, Paul chose option 2 with a Carroll Green text color):** the Web and Email Color System page now lists 24 tokens grouped Core, Neutral, Accent. Each is a brand color or a brand color mixed with white (`-tint`, `-line`) or black (`-deep`, `-press`). Changes from the design system's 26: `--charcoal-900 #16181B` dropped (headings use `--black`); `--charcoal-800`, `--charcoal-700`, `--charcoal-500`, `--charcoal-300` replaced by `--charcoal #333333` and `--charcoal-muted #5C5C5C`; `--line` is Dugout Grey #CCCCCC and `--line-soft` #EDEDED; `--ice-deep` #336680; `--navy` is Ewing Blue #2B3073 (tint #EEEEF4); `--yellow` is Softball Yellow #EAE71C (deep #5E5C0B, tint #FDFDED); new `--green-deep` is Carroll Green #2F4A53 for green pill, badge, and toast text. `--green #15803D` stays as the one web-only color so a complete status still reads as green. Every text pair passes 4.5:1. The design system matches: `ltjbsa-designer` and `ltjbsa-validator` moved to Design System 20261206 with the same 24 tokens (czaradio/czapps-skills#9, merged December 6, 2026); the installed copies update once the rebuilt packages are uploaded to claude.ai. The guide's own page styling uses the same tokens (December 6, 2026): body text #333333 (was #2A2E33), muted #5C5C5C (was #5A616B), borders and rules #CCCCCC (was #D9DEE4 and #B9C0C8), soft rules #EDEDED (was #EDF0F3), and the Color Contrast grades #2F4A53 and #5E5C0B (were #15803D and #854D0E). The Illustrator Color Swaps PDF (`docs/swap-list-src`) uses them too: headings and table headers #000000, body #333333, muted #5C5C5C, rules #CCCCCC, swatch outlines #5C5C5C. Its LTJBSA Grey entries now read #B2B3B2, matching the guide (they said #B3B4B3).
@@ -213,9 +215,9 @@ There is no approved-background rule. Paul removed it from the guide on November
 | MBC: MERCER | Boucherie Block Regular | Not italic |
 | MBC: BASEBALL CLUB | League Gothic Regular | Tracking +115 |
 | Snack Shack World-Famous | Cubano Regular | |
-| Snack Shack Word Logo | Varsity Team Bold | Juan Miguel Castillo. File: `VarsityTeam-Bold.otf` |
+| Snack Shack Script and Got It script | Yellowtail | |
 
-Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy, Varsity Team) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
+Open-licensed fonts are in `fonts/`. Licensed fonts (Boucherie Block, Brush Script Opti, Cubano, Franklin Gothic Heavy) go in `fonts/licensed/`, which git ignores. See `fonts/README.md`.
 
 ## Special Edition Logos (pages 7 and 14)
 
@@ -264,7 +266,9 @@ The originals live in `source-artwork/` in this repo. The working copies are in 
 | Storm Script black / red / Storm Pink | Storm-Script.ai | 1 / 2 / 3 (artboard 3 fixed to #FF1493 on November 30, 2026) |
 | Glove (main) / Glove No Text / Glove on black | MBC Logo Main.ai | 45 / 25 / 40 |
 | MBC Letters and Glove: white / black / red | MBC Letters and Glove.ai | 1 / 2 / 3 |
-| Snack Shack Word Logo | Snack Shack Logo.ai | 3 |
+| Snack Shack Script, vertical: black outline / ice outline | SS-Script.ai | 2 / 5 |
+| Snack Shack Store Front Sign | SS-BuildingSign.ai | 3 |
+| Snack Shack Retro Logo | SS-Diner Sign.ai | 1 |
 | Snack Shack Circle Logo: solid red (main) / red outline | SS-CircleLogo.ai | 1 / 7 |
 | Snack Shack World-Famous square: red outline / black outline / red / black | SS-World Famous.ai | 3 / 4 / 6 / 7 |
 | Not shown in the guide: Lawrence Arc Wordmark (uniform fronts, referenced on page 10) | LLL-UniformArcWordmark.ai | Not rendered; the 71 uniform-color PNGs Paul exported are in `logos/02-Little-League/Uniform-Arc-Wordmark/` |

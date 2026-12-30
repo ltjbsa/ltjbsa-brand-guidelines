@@ -7,16 +7,24 @@
       "repo": "01-LTJBSA/Lawrence L Logo.ai"
     },
     {
-      "drive": "02 Snack Shack/Logos & Icons/SS-Logo/SS-Logo.ai",
-      "repo": "02-Snack-Shack/Snack Shack Logo.ai"
-    },
-    {
       "drive": "02 Snack Shack/Logos & Icons/SS-CircleLogo/SS-CircleLogo.ai",
       "repo": "02-Snack-Shack/SS-CircleLogo.ai"
     },
     {
       "drive": "02 Snack Shack/Logos & Icons/SS-World Famous/SS-World Famous.ai",
       "repo": "02-Snack-Shack/SS-World Famous.ai"
+    },
+    {
+      "drive": "02 Snack Shack/Logos & Icons/SS-Script/SS-Script.ai",
+      "repo": "02-Snack-Shack/SS-Script.ai"
+    },
+    {
+      "drive": "02 Snack Shack/Logos & Icons/SS-Diner Sign/SS-Diner Sign.ai",
+      "repo": "02-Snack-Shack/SS-Diner Sign.ai"
+    },
+    {
+      "drive": "02 Snack Shack/Signs, Banners & Labels/SS-BuildingSign/SS-BuildingSign.ai",
+      "repo": "02-Snack-Shack/SS-BuildingSign.ai"
     },
     {
       "drive": "03 LLL/Logos & Icons/LLL-1952Logo/LLL-1952Logo.ai",
@@ -99,13 +107,16 @@
       "ll_official": "Little-League-Official_Program-Logo"
     },
     "03-Snack-Shack": {
-      "snack_word": "Snack-Shack_Word-Logo",
       "ss_circle": "Snack-Shack_Circle_Red",
       "ss_circle_outline": "Snack-Shack_Circle_Red-Outline",
       "ss_wf_or": "Snack-Shack_World-Famous-Square_Red-Outline",
       "ss_wf_kr": "Snack-Shack_World-Famous-Square_Red",
       "ss_wf_ok": "Snack-Shack_World-Famous-Square_Black-Outline",
-      "ss_wf_kk": "Snack-Shack_World-Famous-Square_Black"
+      "ss_wf_kk": "Snack-Shack_World-Famous-Square_Black",
+      "ss_script_red": "Snack-Shack_Script-Vertical_Red",
+      "ss_script_ice": "Snack-Shack_Script-Vertical_Ice",
+      "ss_storefront": "Snack-Shack_Store-Front-Sign",
+      "ss_retro": "Snack-Shack_Retro-Logo"
     },
     "04-Storm": {
       "storm_main": "Storm_Main",

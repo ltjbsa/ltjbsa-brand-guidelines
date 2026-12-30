@@ -221,7 +221,6 @@ page(f"""
 <div class="grid3" style="gap:.15in">
   {tile(logo('ss_circle', h='.9in'), label='Circle Logo', h='1.0in')}
   {tile(logo('ss_wf_kr', h='.9in'), label='World-Famous', h='1.0in')}
-  {tile(logo('snack_word', w='90%'), label='Word Logo', h='1.0in')}
 </div>
 """, toc="Logo Suite")
 
@@ -470,12 +469,12 @@ page(f"""
 
 # ================= SNACK SHACK =================
 page(f"""
-{head('Logos', 'Snack Shack Primary Logos', 'The Circle Logo is the main Snack Shack logo. The World-Famous square logo and the Word Logo are also approved.')}
+{head('Logos', 'Snack Shack Primary Logos', 'The Circle Logo is the main Snack Shack logo. The World-Famous square logo and the Script logo are also approved.')}
 {chips('Lawrence Red', 'Charcoal', 'Lawrence Black', 'Lawrence White')}
 <h2>Circle Logo</h2>
 <div class="grid3" style="grid-template-columns:2fr 1fr;gap:.15in">
-  {tile(logo('ss_circle', h='3.15in'), h='3.35in')}
-  {tile(logo('ss_circle_outline', h='1.9in'), h='3.35in')}
+  {tile(logo('ss_circle', h='2.7in'), h='2.85in')}
+  {tile(logo('ss_circle_outline', h='1.9in'), h='2.85in')}
 </div>
 <h2>World-Famous</h2>
 <div class="grid4">
@@ -484,9 +483,10 @@ page(f"""
   {tile(logo('ss_wf_ok', h='1.45in'), h='1.62in')}
   {tile(logo('ss_wf_kk', h='1.45in'), h='1.62in')}
 </div>
-<h2>Word Logo</h2>
-<div class="grid3" style="grid-template-columns:repeat(2,1fr)">
-  {tile(logo('snack_word', w='75%'), h='1.0in')}
+<h2>Script</h2>
+<div class="grid3" style="grid-template-columns:repeat(2,1fr);gap:.15in">
+  {tile(logo('ss_script_red', h='1.55in'), h='1.7in')}
+  {tile(logo('ss_script_ice', h='1.55in'), h='1.7in')}
 </div>
 """, toc="Snack Shack Primary Logos")
 
@@ -494,11 +494,13 @@ def art(name, w, h):
     return f'<img src="logos/{name}.png" style="width:{w};height:{h};display:block">'
 
 page(f"""
-{head('Logos', 'Snack Shack Secondary Logos', 'The "Got It" artwork, for promoting Snack Shack ordering.')}
-<h2>Got It Swoosh and Home Plate</h2>
+{head('Logos', 'Snack Shack Secondary Logos', 'The Store Front sign, the Retro Logo, and the "Got It" artwork for promoting Snack Shack ordering.')}
+<div class="grid4" style="gap:.14in;grid-template-columns:repeat(4,minmax(0,1fr))"><h2 style="grid-column:1 / span 2">Swoosh</h2><h2 style="grid-column:3 / span 2">Home Plate</h2></div>
 <div class="grid4" style="gap:.14in;grid-template-columns:repeat(4,minmax(0,1fr))">{art('ss_swoosh_navy','100%','auto')}{art('ss_swoosh','100%','auto')}{art('ss_plate_ice','100%','auto')}{art('ss_plate_yellow','100%','auto')}</div>
-<h2 style="margin-top:.35in">Got It QR Code</h2>
-<div style="display:flex;justify-content:center;gap:.3in">{art('ss_qr_e','3.1in','4.65in')}{art('ss_qr_f','3.1in','4.65in')}</div>
+<h2 style="margin-top:.3in">Store Front Sign</h2>
+{tile(logo('ss_storefront', w='96%'), h='1.7in')}
+<h2 style="margin-top:.3in">Retro Logo</h2>
+{tile(logo('ss_retro', h='2.8in'), h='3.0in')}
 """, toc="Snack Shack Secondary Logos")
 
 
@@ -563,7 +565,6 @@ page(f"""
       <tr><td>Tee Ball</td><td>1 in</td><td>2.5 in</td></tr>
       <tr><td>Little League Est. 1952</td><td>1.25 in</td><td>2.5 in</td></tr>
       <tr><td>Storm Script, Thunder Wordmark,<br>MBC Letters and Glove</td><td>1.25 in</td><td>2 in</td></tr>
-      <tr><td>Snack Shack Word Logo</td><td>1.5 in</td><td>2 in</td></tr>
     </table>
     <h2>Which Logo to Use</h2>
     <table class="tbl sm">
@@ -830,10 +831,9 @@ page(f"""
 </div>
 <style>.ssf .fn.plain{{font-family:Lato!important;font-weight:700}}.ssf .lfc{{padding:.06in .07in!important}}.ssf .fn{{font-size:9pt!important;white-space:nowrap}}</style>
 <h2>Snack Shack</h2>
-<div class="lfgrid ssf" style="grid-template-columns:repeat(5,minmax(0,1fr));gap:.07in">
+<div class="lfgrid ssf" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:.07in">
   {lf('Circle Logo ring', 'Bahnschrift', "font-family:'Bahnschrift Logo'", 'PARK 08648', 'The curved lettering only.').replace('class="fn"', 'class="fn plain"')}
   {lf('World-Famous', 'Cubano Regular', "font-family:'Cubano'", 'ABCDE 123', 'SNACK SHACK in the Circle and World-Famous logos.')}
-  {lf('Word Logo', 'Varsity Team Bold', "font-family:'Varsity Team'", 'ABCDE 123', 'The Word Logo lettering.')}
   {lf('Got It: script', 'Yellowtail', "font-family:'Yellowtail'", 'ABCDE 123', 'Snack Shack&#8217;s, and Scan the code and.')}
   {lf('Got It: headline', 'Alfa Slab One', "font-family:'Alfa Slab One'", 'ABCDE 123', 'GOT IT and GO GET IT.')}
 </div>
@@ -895,7 +895,6 @@ CSS = """
 @font-face{font-family:'Boucherie Block Regular';src:url(../../fonts/licensed/BoucherieBlock-Regular.otf)}
 @font-face{font-family:'League Gothic';src:url(../../fonts/league-gothic-latin-400-normal.woff2)}
 @font-face{font-family:'Brush Script Opti';src:url(../../fonts/licensed/BrushScriptOpti-Regular.otf)}
-@font-face{font-family:'Varsity Team';src:url(../../fonts/licensed/VarsityTeam-Bold.otf)}
 @font-face{font-family:'Cubano';src:url(../../fonts/licensed/Cubano-Regular.otf)}
 @font-face{font-family:'Yellowtail';src:url(../../fonts/yellowtail-latin-400-normal.woff2)}
 @font-face{font-family:'Alfa Slab One';src:url(../../fonts/alfa-slab-one-latin-400-normal.woff2)}

@@ -18,7 +18,7 @@ Every approved logo is in [`logos/`](logos) as a transparent PNG in the correct 
 |---|---|
 | [`01-LTJBSA`](logos/01-LTJBSA) | The LTJBSA logo, also called "The Lawrence L." This is the default for anything from the league as a whole. |
 | [`02-Little-League`](logos/02-Little-League) | The Lawrence Little League Circle Patch (main logo), the Est. 1952 logos, the LAWRENCE wordmark, the script logos, the Tee Ball logo, the official Little League program logo, and `Uniform-Arc-Wordmark/` (the Lawrence Arc Wordmark used on uniform fronts, one transparent PNG per Alleson uniform color, standard and @4x) |
-| [`03-Snack-Shack`](logos/03-Snack-Shack) | Circle Logo (main), World-Famous square logos, the Word Logo, and the Got It artwork |
+| [`03-Snack-Shack`](logos/03-Snack-Shack) | Circle Logo (main), World-Famous square logos, the vertical Script logos, the Store Front Sign, the Retro Logo, and the Got It artwork |
 | [`04-Storm`](logos/04-Storm) | Lawrence Storm Bolt logo (main, on black, and no text) and Storm Script |
 | [`05-Thunder`](logos/05-Thunder) | Lawrence Thunder Thunderman logo (main, on black, and no text) and three Thunder Wordmarks |
 | [`06-MBC`](logos/06-MBC) | Mercer Baseball Club Glove logo (main, on black, and no text) and Letters and Glove |
@@ -74,7 +74,7 @@ File names say what each logo is, for example `Thunder_Wordmark_Red-Field.png` o
 | Body text | Lato | Free, [Google Fonts](https://fonts.google.com/specimen/Lato) |
 | Web and email | Arial | System font |
 
-The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, Cubano, and Varsity Team) are listed with their tracking on the Logo Fonts page (page 22). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
+The fonts used inside each logo (Boucherie Block, Brush Script Opti, Franklin Gothic Heavy Italic, League Gothic, Open Sans ExtraBold, Chomsky, Arial, and Cubano) are listed with their tracking on the Logo Fonts page (page 22). You only need them to set new lettering in a logo style. **Never retype the lettering in a logo. Use the logo files.** Some of these fonts are commercial, so see [`fonts/README.md`](fonts/README.md) for licensing.
 
 ---
 
